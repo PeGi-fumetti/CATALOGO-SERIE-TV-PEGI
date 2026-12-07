@@ -1,0 +1,2934 @@
+<!DOCTYPE html>
+<html lang="it" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogo Serie TV PeGi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap');
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #020617;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    .pegi-futuristic-frame {
+      background: linear-gradient(155deg, rgba(15, 23, 42, 0.94), rgba(2, 6, 23, 0.98));
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      box-shadow: 0 12px 32px -12px rgba(2, 132, 199, 0.22);
+    }
+
+    .pegi-brand-title {
+      font-family: 'Orbitron', 'Inter', sans-serif;
+    }
+
+    .pegi-series-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      line-height: 1.3;
+      color: #f8fafc;
+    }
+
+    .pegi-modal-series-title {
+      font-size: 1.15rem;
+      font-weight: 900;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    @keyframes tickerScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .pegi-ticker-track {
+      display: inline-flex;
+      gap: 2.5rem;
+      white-space: nowrap;
+      animation: tickerScroll 36s linear infinite;
+    }
+
+    .pegi-ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #020617;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- SCHERMATA DI BLOCCO ACCESSO ABBONATI -->
+  <div id="lock-screen" style="display: flex;" class="min-h-screen items-center justify-center p-4 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-sky-950/60 via-slate-950 to-slate-950">
+    <div class="w-full max-w-md pegi-futuristic-frame rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col items-center text-center space-y-3">
+        <div class="w-20 h-20 rounded-2xl overflow-hidden border border-sky-400/40 bg-slate-900 shadow-lg shadow-sky-500/10">
+          <img
+            src="assets/logo.jpg"
+            data-asset-idx="0"
+            onerror="handleAssetError(this, 'logo')"
+            alt="Logo PeGi"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div>
+          <span class="px-2.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-[10px] font-black uppercase tracking-widest text-amber-300">
+            Area Riservata Abbonati
+          </span>
+          <h1 class="pegi-brand-title text-2xl font-black text-white mt-2">CATALOGO SERIE TV PEGI</h1>
+          <p class="text-xs text-slate-400 mt-1">Inserisci il codice di accesso annuale per sbloccare l'archivio.</p>
+        </div>
+      </div>
+
+      <form onsubmit="handleUnlock(event)" class="space-y-4">
+        <div class="space-y-1.5">
+          <label for="password-input" class="block text-xs font-bold uppercase tracking-wider text-slate-300">
+            Codice Accesso
+          </label>
+          <div class="relative">
+            <input
+              id="password-input"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Inserisci codice..."
+              class="w-full rounded-2xl bg-slate-900/90 border border-slate-700 focus:border-sky-400 focus:outline-none pl-4 pr-11 py-3 text-sm text-white placeholder-slate-500"
+            />
+            <button
+              type="button"
+              onclick="togglePasswordVisibility()"
+              aria-label="Mostra o nascondi password"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white p-1"
+            >
+              <i id="eye-icon" class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p id="lock-error" class="hidden text-xs font-bold text-rose-400 pt-1">
+            <i class="fa-solid fa-circle-exclamation mr-1"></i>Codice non valido. Riprova.
+          </p>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition shadow-lg shadow-sky-500/20"
+        >
+          <i class="fa-solid fa-unlock-keyhole mr-2"></i>Sblocca Catalogo
+        </button>
+      </form>
+
+      <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
+        <span>Anno Solare • PeGi</span>
+        <button type="button" onclick="contactSubscriptionInfo()" class="text-sky-400 hover:text-sky-300 font-semibold">
+          <i class="fa-brands fa-telegram mr-1"></i>Info &amp; Assistenza
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHELL APPLICAZIONE PRINCIPALE -->
+  <div id="app-shell" style="display: none;" class="min-h-screen flex flex-col">
+
+    <!-- BARRA SUPERIORE CONTROLLI -->
+    <div class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 flex-wrap">
+          <button type="button" onclick="showHome()" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs font-extrabold text-white transition">
+            <i class="fa-solid fa-house text-sky-400"></i>
+            <span class="hidden sm:inline">Home</span>
+          </button>
+          <button type="button" onclick="openRandomSeries()" class="px-3 py-1.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-xs font-extrabold text-amber-300 transition">
+            <i class="fa-solid fa-shuffle mr-1"></i>Sorprendimi
+          </button>
+          <button type="button" onclick="openCatalogHealthModal()" class="px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 text-xs font-extrabold text-emerald-200 transition flex items-center gap-1.5" title="Controlla stato e salute del catalogo">
+            <i class="fa-solid fa-heart-pulse text-emerald-300"></i>
+            <span>Salute Catalogo</span>
+            <span id="health-topbar-badge" class="px-1.5 py-0.5 rounded-md bg-emerald-400/20 text-[10px] font-black text-emerald-200">OK</span>
+          </button>
+          <button type="button" onclick="openGuideModal()" class="px-3 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/35 text-xs font-extrabold text-sky-200 transition">
+            <i class="fa-solid fa-icons mr-1"></i>Tutorial &amp; Simboli
+          </button>
+          <button type="button" onclick="openSubscriptionModal()" class="px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-xs font-extrabold text-amber-200 transition">
+            <i class="fa-solid fa-id-card mr-1"></i>Info Abbonamento
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Selettore Viewport Anteprima -->
+          <div class="hidden md:flex items-center bg-slate-900 border border-slate-800 rounded-xl p-0.5">
+            <button id="vp-desktop" type="button" onclick="setViewport('desktop')" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Vista Desktop">
+              <i class="fa-solid fa-desktop"></i>
+            </button>
+            <button id="vp-tablet" type="button" onclick="setViewport('tablet')" class="px-3 py-1.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Vista Tablet">
+              <i class="fa-solid fa-tablet-screen-button"></i>
+            </button>
+            <button id="vp-mobile" type="button" onclick="setViewport('mobile')" class="px-3 py-1.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Vista Mobile">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </button>
+          </div>
+
+          <label class="cursor-pointer px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-300 transition" title="Carica un file JSON personalizzato">
+            <i class="fa-solid fa-file-import text-emerald-400 mr-1"></i>
+            <span class="hidden sm:inline">JSON</span>
+            <input type="file" accept=".json,application/json" onchange="handleJsonUpload(event)" class="hidden" />
+          </label>
+
+          <button type="button" onclick="downloadDiagnosticLog()" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-emerald-300 transition" title="Scarica file .log di diagnostica">
+            <i class="fa-solid fa-file-lines mr-1"></i>
+            <span class="hidden sm:inline">Log</span>
+          </button>
+
+          <button type="button" onclick="lockApp()" class="px-3 py-1.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-400/40 text-xs font-bold text-rose-300 transition" title="Blocca sessione">
+            <i class="fa-solid fa-lock"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Ticker Serie in Evidenza -->
+      <div class="border-t border-slate-800/70 bg-slate-950/75 py-1.5 overflow-hidden">
+        <div id="news-ticker" class="pegi-ticker-track text-xs"></div>
+      </div>
+    </div>
+
+    <!-- CONTENITORE VIEWPORT DINAMICO -->
+    <main id="viewport-container" class="flex-1 w-full mx-auto transition-all duration-300">
+
+      <!-- ==================== LIVELLO 1: VISTA HOME (10 MACRO SEZIONI) ==================== -->
+      <section id="home-view" style="display: block;" class="max-w-7xl mx-auto px-4 py-6 space-y-6">
+
+        <!-- HERO BANNER -->
+        <div class="pegi-futuristic-frame rounded-3xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+              <div class="space-y-2.5">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/35 text-[11px] font-extrabold text-sky-200">
+                  <i class="fa-solid fa-sparkles text-amber-300"></i>
+                  Archivio Digitale Serie TV • Firmato PeGi
+                </div>
+                <h2 class="pegi-brand-title text-2xl sm:text-4xl font-black text-white leading-tight">
+                  Esplora l'Universo Serie TV
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl">
+                  Naviga direttamente tra le 10 macro sezioni, controlla stagioni ed episodi, gestisci lo stato di visione, salva i tuoi preferiti e apri subito i canali dedicati.
+                </p>
+              </div>
+
+              <!-- Ricerca Globale Rapida in Home -->
+              <div class="space-y-2">
+                <div class="relative flex items-center">
+                  <i class="fa-solid fa-magnifying-glass absolute left-4 text-slate-400 text-sm"></i>
+                  <input
+                    id="home-search-input"
+                    type="search"
+                    oninput="handleHomeSearchInput()"
+                    onkeydown="if(event.key==='Enter'){event.preventDefault();runHomeGlobalSearch();}"
+                    placeholder="Cerca una serie TV, stagione o macro sezione..."
+                    class="w-full rounded-2xl bg-slate-900/95 border border-slate-700 focus:border-sky-400 focus:outline-none pl-11 pr-24 py-3 text-xs sm:text-sm text-white placeholder-slate-500"
+                  />
+                  <button
+                    id="home-search-clear"
+                    type="button"
+                    onclick="clearHomeSearch()"
+                    class="hidden absolute right-20 text-xs text-slate-400 hover:text-white px-2 py-1"
+                    title="Cancella ricerca"
+                  >
+                    <i class="fa-solid fa-xmark"></i>
+                  </button>
+                  <button
+                    type="button"
+                    onclick="runHomeGlobalSearch()"
+                    class="absolute right-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs hover:brightness-110 transition"
+                  >
+                    Cerca
+                  </button>
+                </div>
+
+                <!-- Banner Avviso Omonimie in Home -->
+                <div id="home-homonym-banner" class="hidden rounded-2xl bg-amber-400/12 border border-amber-400/45 p-3.5 text-xs text-amber-100 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="font-extrabold text-amber-300 flex items-center gap-2">
+                      <i class="fa-solid fa-triangle-exclamation"></i>
+                      <span id="home-homonym-title">Omonimia rilevata</span>
+                    </div>
+                    <button type="button" onclick="openHomonymPopupFromBanner()" class="px-2.5 py-1 rounded-lg bg-amber-400/25 hover:bg-amber-400/35 border border-amber-300/50 text-[11px] font-black text-amber-200 transition">
+                      Dettaglio Sezioni
+                    </button>
+                  </div>
+                  <p id="home-homonym-desc" class="text-slate-200 leading-relaxed"></p>
+                  <div id="home-homonym-chips" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <!-- Anteprima Risultati Ricerca Home -->
+                <div id="home-search-results" class="hidden rounded-2xl bg-slate-900/85 border border-slate-800 p-3.5 space-y-2.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span id="home-search-count" class="font-extrabold text-sky-300"></span>
+                    <span id="home-search-sections-pill" class="text-[11px] text-slate-400"></span>
+                  </div>
+                  <div id="home-search-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                <button type="button" onclick="openDirectCatalog('tutti')" class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition">
+                  <i class="fa-solid fa-border-all mr-1.5"></i>Sfoglia Tutte le Serie
+                </button>
+                <a href="https://t.me/DREAM_TEAM_PEGI" target="_blank" rel="noopener noreferrer" onclick="registerLinkClick()" class="px-4 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-extrabold text-sky-300 transition">
+                  <i class="fa-brands fa-telegram mr-1.5"></i>Canale Principale
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 relative min-h-[220px] lg:min-h-full bg-slate-900 border-t lg:border-t-0 lg:border-l border-slate-800/80">
+              <img
+                src="assets/banner.jpg"
+                data-asset-idx="0"
+                onerror="handleAssetError(this, 'banner')"
+                alt="Banner Catalogo PeGi"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent flex items-end p-5">
+                <div class="flex items-center gap-3">
+                  <img
+                    src="assets/qrcode.jpg"
+                    data-asset-idx="0"
+                    onerror="handleQrFallback(this)"
+                    alt="QR Code PeGi"
+                    class="w-14 h-14 rounded-xl border border-white/20 bg-white p-0.5 shrink-0"
+                  />
+                  <div class="text-xs">
+                    <div class="font-black text-white">Accesso Rapido Mobile</div>
+                    <div class="text-slate-300 text-[11px]">Inquadra o visita il canale PeGi</div>
+                    <div class="text-[11px] text-amber-300 font-bold mt-0.5">
+                      Link aperti: <span id="link-clicks-count">0</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOX INFO ABBONAMENTO RAPIDO -->
+        <div class="pegi-futuristic-frame rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-amber-400/40">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-amber-400/15 border border-amber-400/35 flex items-center justify-center text-amber-300 text-xl shrink-0">
+              <i class="fa-solid fa-id-card"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h4 class="text-sm font-black text-white uppercase tracking-wider">Info Abbonamento &amp; Rinnovo</h4>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-extrabold">Anno Solare Active</span>
+              </div>
+              <p class="text-xs text-slate-300 mt-0.5">
+                Validità standard: <strong>1° Gennaio — 31 Dicembre</strong>. Per rinnovo, attivazione o info serie scrivi a <strong>@Dream_Team_PeGi</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 w-full sm:w-auto">
+            <button type="button" onclick="openGuideModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-sky-300 transition whitespace-nowrap">
+              <i class="fa-solid fa-book-open mr-1"></i>Dettagli Piano
+            </button>
+            <button type="button" onclick="contactSubscriptionInfo()" class="flex-1 sm:flex-none px-4 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition whitespace-nowrap shadow-md shadow-amber-500/20">
+              <i class="fa-brands fa-telegram mr-1"></i>Contatta @Dream_Team_PeGi
+            </button>
+          </div>
+        </div>
+
+        <!-- STATISTICHE SINTETICHE -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3">
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-sky-300">Totale Serie</div>
+            <div id="stat-total-series" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Stagioni Totali</div>
+            <div id="stat-total-seasons" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-emerald-300">Episodi Totali</div>
+            <div id="stat-total-episodes" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-cyan-300">Poliziesco &amp; Thriller</div>
+            <div id="stat-poliziesco-thriller" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-indigo-300">Sci-Fi &amp; Fantasy</div>
+            <div id="stat-scifi-fantasy" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-pink-300">Commedia &amp; Storico</div>
+            <div id="stat-commedia-storico" class="text-xl font-black text-white mt-1">0</div>
+          </div>
+        </div>
+
+        <!-- RIEPILOGO GLOBALE DI VISIONE SU TUTTO L'ARCHIVIO -->
+        <div class="pegi-futuristic-frame rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-sky-400/35">
+          <div class="space-y-1">
+            <div class="text-[10px] font-black uppercase tracking-wider text-sky-300 flex items-center gap-1.5">
+              <i class="fa-solid fa-chart-line text-emerald-300"></i>Progresso Globale Archivio
+            </div>
+            <div id="global-reading-summary" class="text-xs sm:text-sm font-extrabold text-white">
+              0 viste • 0 in visione su 0 serie totali
+            </div>
+          </div>
+          <div class="w-full sm:w-64 space-y-1">
+            <div class="flex justify-between text-[11px] font-bold">
+              <span class="text-slate-400">Completamento totale</span>
+              <span id="global-reading-pct" class="text-emerald-300">0%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-900 overflow-hidden border border-slate-800">
+              <div id="global-reading-bar" class="h-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-300" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10 MACRO SEZIONI (LIVELLO 1 -> LIVELLO 2) -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+              <i class="fa-solid fa-layer-group text-sky-400"></i>10 Macro Sezioni del Catalogo
+            </h3>
+            <span class="text-xs text-slate-400">Seleziona una macro sezione per aprire direttamente le serie</span>
+          </div>
+
+          <div id="macro-sections-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+        </div>
+
+        <!-- CONTINUA A GUARDARE & CONSULTATE DI RECENTE -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs font-black uppercase tracking-wider text-amber-300 flex items-center gap-2">
+                <i class="fa-solid fa-tv"></i>Continua a Guardare
+              </h4>
+              <span id="continue-reading-count" class="text-[11px] font-bold text-slate-400">0 serie in visione</span>
+            </div>
+            <div id="continue-reading-container" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs font-black uppercase tracking-wider text-sky-300 flex items-center gap-2">
+                <i class="fa-solid fa-clock-rotate-left"></i>Consultate di Recente
+              </h4>
+              <button type="button" onclick="clearRecentViews()" class="text-[11px] font-bold text-slate-400 hover:text-rose-300 transition">
+                Svuota
+              </button>
+            </div>
+            <div id="recent-views-container" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- MODULI INTERATTIVI: SONDAGGIO, PREFERENZE & SEGNALAZIONI -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
+            <h4 class="text-xs font-black uppercase tracking-wider text-sky-300">
+              <i class="fa-solid fa-square-poll-vertical mr-1.5"></i>Sondaggio Sezione Preferita
+            </h4>
+            <div id="poll-options" class="space-y-1.5"></div>
+          </div>
+
+          <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
+            <h4 class="text-xs font-black uppercase tracking-wider text-amber-300">
+              <i class="fa-solid fa-tags mr-1.5"></i>I Tuoi Tag Rapidi
+            </h4>
+            <p class="text-[11px] text-slate-400">Seleziona i generi o stati che preferisci:</p>
+            <div id="pref-chips" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-black uppercase tracking-wider text-emerald-300">
+                  <i class="fa-solid fa-paper-plane mr-1.5"></i>Richieste &amp; Segnalazioni
+                </h4>
+                <button type="button" onclick="exportUserRequests()" class="text-[10px] font-bold text-emerald-300 hover:text-emerald-200" title="Esporta file segnalazioni">
+                  <i class="fa-solid fa-download mr-1"></i>Esporta
+                </button>
+              </div>
+
+              <div class="flex gap-2">
+                <input
+                  id="request-input"
+                  type="text"
+                  placeholder="Es. Segnala link, serie mancante o info abbonamento..."
+                  class="flex-1 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none px-3 py-2 text-xs text-white placeholder-slate-500"
+                />
+                <button type="button" onclick="submitUserRequest()" class="px-3 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-xs font-extrabold text-emerald-200 transition">
+                  Invia
+                </button>
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                <button type="button" onclick="fillSubscriptionInfoRequest()" class="px-2.5 py-1 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/35 text-[11px] font-bold text-amber-300 transition">
+                  <i class="fa-solid fa-circle-info mr-1"></i>Chiedi Info Abbonamento
+                </button>
+                <button type="button" onclick="contactSubscriptionInfo()" class="px-2.5 py-1 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/35 text-[11px] font-bold text-sky-200 transition">
+                  <i class="fa-brands fa-telegram mr-1"></i>Scrivi a @Dream_Team_PeGi
+                </button>
+              </div>
+
+              <div id="request-list" class="space-y-1.5 text-xs text-slate-300 max-h-36 overflow-y-auto"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== LIVELLO 2: VISTA CATALOGO SERIE ==================== -->
+      <section id="catalog-view" style="display: none;" class="flex-col pb-10 space-y-4">
+        <div class="max-w-7xl mx-auto w-full px-4 pt-5 space-y-3">
+          <div class="pegi-futuristic-frame rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <button type="button" onclick="showHome()" class="font-bold text-sky-300 hover:text-sky-200 inline-flex items-center gap-1">
+                    <i class="fa-solid fa-arrow-left"></i>Torna alle 10 Macro Sezioni
+                  </button>
+                  <span class="text-slate-600">/</span>
+                  <span id="catalog-header-scope" class="font-bold text-amber-300">Sezione</span>
+                </div>
+                <h2 id="catalog-header-title" class="pegi-brand-title text-xl sm:text-2xl font-black text-white">Tutte le Serie TV</h2>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="catalog-header-series" class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-200">
+                  <i class="fa-solid fa-layer-group mr-1.5 text-sky-300"></i>0 serie
+                </span>
+                <span id="catalog-header-seasons" class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-sky-300">
+                  <i class="fa-solid fa-clapperboard mr-1.5 text-sky-300"></i>0 stagioni
+                </span>
+                <span id="catalog-header-episodes" class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-amber-300">
+                  <i class="fa-solid fa-film mr-1.5 text-amber-300"></i>0 episodi
+                </span>
+                <span id="count-badge" class="px-3 py-1.5 rounded-xl bg-sky-500/20 border border-sky-400/40 text-xs font-black text-sky-200">0</span>
+              </div>
+            </div>
+
+            <div class="space-y-1 pt-1">
+              <div class="flex items-center justify-between text-[11px]">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-slate-400 font-semibold">Progresso visione vista corrente</span>
+                  <span id="catalog-global-reading-pill" class="px-2 py-0.5 rounded-md bg-slate-900 border border-slate-700 text-[10px] font-bold text-sky-300">Globale: 0 viste • 0 in visione</span>
+                </div>
+                <span id="catalog-progress-text" class="font-extrabold text-emerald-300">0% (0/0 viste)</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-slate-900 overflow-hidden border border-slate-800">
+                <div id="catalog-progress-bar" class="h-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-300" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pegi-futuristic-frame rounded-2xl p-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 items-center">
+            <div class="lg:col-span-4 relative">
+              <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+              <input
+                id="search-input"
+                type="search"
+                oninput="applyFilters()"
+                placeholder="Cerca titolo, stagione, sezione..."
+                class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-400 focus:outline-none pl-9 pr-8 py-2 text-xs text-white placeholder-slate-500"
+              />
+              <button id="catalog-search-clear" type="button" onclick="clearCatalogSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <div class="lg:col-span-2">
+              <select id="section-filter" onchange="handleSectionFilterChange()" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs text-slate-200 focus:outline-none">
+                <option value="tutti">Sezione: Tutte (10)</option>
+                <option value="ASIATICO">ASIATICO</option>
+                <option value="AVVENTURA">AVVENTURA</option>
+                <option value="COMMEDIA">COMMEDIA</option>
+                <option value="FANTASCIENZA">FANTASCIENZA</option>
+                <option value="FANTASY">FANTASY</option>
+                <option value="HORROR">HORROR</option>
+                <option value="POLIZIESCO GIALLO">POLIZIESCO GIALLO</option>
+                <option value="STORICO">STORICO</option>
+                <option value="THRILLER DRAMMATICO">THRILLER DRAMMATICO</option>
+                <option value="WESTERN">WESTERN</option>
+              </select>
+            </div>
+
+            <div class="lg:col-span-2">
+              <select id="read-filter" onchange="applyFilters()" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs text-slate-200 focus:outline-none">
+                <option value="all">Visione: Tutti</option>
+                <option value="da_leggere">📌 Da vedere</option>
+                <option value="in_lettura">📺 In visione</option>
+                <option value="letto">✅ Vista</option>
+              </select>
+            </div>
+
+            <div class="lg:col-span-2">
+              <select id="link-filter" onchange="applyFilters()" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs text-slate-200 focus:outline-none">
+                <option value="all">Link: Tutti</option>
+                <option value="with-link">Con link attivo</option>
+                <option value="no-link">Senza link</option>
+              </select>
+            </div>
+
+            <div class="lg:col-span-2 flex items-center gap-1.5">
+              <select id="sort-select" onchange="applyFilters()" class="flex-1 rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs text-slate-200 focus:outline-none">
+                <option value="az">A → Z</option>
+                <option value="za">Z → A</option>
+                <option value="ep-desc">Più episodi</option>
+                <option value="seasons-desc">Più stagioni</option>
+              </select>
+
+              <button id="saved-filter-btn" type="button" onclick="toggleSavedFilter()" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-300 transition" title="Solo serie salvate">
+                <i class="fa-regular fa-star"></i>
+              </button>
+
+              <button type="button" onclick="resetFilters()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-bold text-amber-300 transition" title="Reimposta filtri">
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-slate-400">
+            <span>Densità griglia:</span>
+            <div class="flex items-center gap-1.5">
+              <button id="grid-mode-standard" type="button" onclick="setGridDensity('standard')" class="px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Griglia standard">
+                <i class="fa-solid fa-grip"></i>
+              </button>
+              <button id="grid-mode-compact" type="button" onclick="setGridDensity('compact')" class="px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Griglia compatta">
+                <i class="fa-solid fa-table-cells"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full px-4 pt-1">
+          <div id="quick-filter-chips" class="flex flex-wrap items-center gap-2 text-xs">
+            <button type="button" data-qchip="all" onclick="applyQuickChip('all')" class="px-3 py-1.5 rounded-xl bg-sky-500/20 border border-sky-400/45 text-sky-200 font-bold transition">
+              Tutti
+            </button>
+            <button type="button" data-qchip="multi-season" onclick="applyQuickChip('multi-season')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-amber-400/50 hover:text-amber-200 font-bold transition">
+              🎬 Multi-Stagione
+            </button>
+            <button type="button" data-qchip="with-link" onclick="applyQuickChip('with-link')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-emerald-400/50 hover:text-emerald-200 font-bold transition">
+              🔗 Con Link
+            </button>
+            <button type="button" data-qchip="no-link" onclick="applyQuickChip('no-link')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-rose-400/50 hover:text-rose-200 font-bold transition">
+              ⚠️ Senza Link
+            </button>
+            <button type="button" data-qchip="in_lettura" onclick="applyQuickChip('in_lettura')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-sky-400/50 hover:text-sky-200 font-bold transition">
+              📺 In Visione
+            </button>
+            <button type="button" data-qchip="letto" onclick="applyQuickChip('letto')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-emerald-400/50 hover:text-emerald-200 font-bold transition">
+              ✅ Vista
+            </button>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full px-4 pt-2">
+          <div id="catalog-homonym-banner" class="hidden rounded-2xl bg-amber-400/12 border border-amber-400/45 p-3.5 text-xs text-amber-100 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="font-extrabold text-amber-300 flex items-center gap-2">
+                <i class="fa-solid fa-circle-info"></i>
+                <span id="catalog-homonym-title">Corrispondenze in altre macro sezioni</span>
+              </div>
+              <button type="button" onclick="openHomonymPopupFromBanner()" class="px-2.5 py-1 rounded-lg bg-amber-400/25 hover:bg-amber-400/35 border border-amber-300/50 text-[11px] font-black text-amber-200 transition">
+                Apri Pop-up Dettaglio
+              </button>
+            </div>
+            <p id="catalog-homonym-desc" class="text-slate-200 leading-relaxed"></p>
+            <div id="catalog-homonym-chips" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full px-4 pt-3">
+          <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800/80 bg-slate-950 py-6 px-4 text-center text-xs text-slate-400 space-y-2">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="font-extrabold text-slate-200">Catalogo Serie TV PeGi</span>
+          <span class="px-2 py-0.5 rounded-md bg-amber-400/20 border border-amber-400/40 text-[10px] font-black text-amber-300">v2.6 • 10 Macro Sezioni</span>
+        </div>
+        <div class="flex items-center gap-4 text-xs font-semibold">
+          <button type="button" onclick="openCatalogHealthModal()" class="text-emerald-300 hover:text-emerald-200 transition flex items-center gap-1">
+            <i class="fa-solid fa-heart-pulse"></i> Salute Catalogo
+          </button>
+          <span>•</span>
+          <a href="https://t.me/DREAM_TEAM_PEGI" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 transition flex items-center gap-1">
+            <i class="fa-brands fa-telegram"></i> Community Telegram
+          </a>
+          <span>•</span>
+          <button type="button" onclick="contactSubscriptionInfo()" class="text-amber-300 hover:text-amber-200 transition">
+            Info Abbonamento @Dream_Team_PeGi
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODALE SALUTE DEL CATALOGO -->
+  <div id="health-modal" style="display: none;" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="w-full max-w-4xl pegi-futuristic-frame rounded-3xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 px-6 py-4 border-b border-slate-800 bg-slate-900/85">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-300 text-lg">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-black text-white">Salute del Catalogo Serie TV</h3>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Audit Link, Locandine, Stagioni &amp; Episodi</span>
+          </div>
+        </div>
+        <button type="button" onclick="closeCatalogHealthModal()" aria-label="Chiudi salute catalogo" class="p-2 rounded-xl bg-slate-800 text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <div id="health-modal-body" class="p-6 overflow-y-auto space-y-5 text-xs sm:text-sm text-slate-200"></div>
+
+      <div class="px-6 py-4 border-t border-slate-800 bg-slate-900/85 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="copyHealthReportToClipboard()" class="px-3.5 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-xs font-extrabold text-sky-200 transition">
+            <i class="fa-regular fa-copy mr-1.5"></i>Copia Report
+          </button>
+          <button type="button" onclick="exportHealthReportTxt()" class="px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-xs font-extrabold text-emerald-200 transition">
+            <i class="fa-solid fa-file-lines mr-1.5"></i>Esporta .TXT
+          </button>
+          <button type="button" onclick="exportHealthReportJson()" class="px-3.5 py-2 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/40 text-xs font-extrabold text-amber-200 transition">
+            <i class="fa-solid fa-file-code mr-1.5"></i>Esporta .JSON
+          </button>
+        </div>
+        <button type="button" onclick="closeCatalogHealthModal()" class="px-5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-black text-white transition">
+          Chiudi
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE TUTORIAL, GUIDA RAPIDA E LEGENDA SIMBOLI COMPLETA -->
+  <div id="guide-modal" style="display: none;" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="w-full max-w-3xl pegi-futuristic-frame rounded-3xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 px-6 py-4 border-b border-slate-800 bg-slate-900/80">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-300 text-lg">
+            <i class="fa-solid fa-icons"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-black text-white">Tutorial, Guida &amp; Legenda Simboli</h3>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-sky-300">Navigazione a 2 Livelli, 10 Macro Sezioni, Stagioni &amp; Episodi</span>
+          </div>
+        </div>
+        <button type="button" onclick="closeGuideModal()" aria-label="Chiudi guida" class="p-2 rounded-xl bg-slate-800 text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-6 text-xs sm:text-sm text-slate-300">
+        <!-- TUTORIAL RAPIDO A 2 LIVELLI -->
+        <div class="rounded-2xl bg-slate-900/80 border border-sky-400/30 p-4 space-y-2.5">
+          <h4 class="text-sm font-black uppercase tracking-wider text-sky-300 flex items-center gap-2">
+            <i class="fa-solid fa-graduation-cap"></i>Tutorial Rapido (2 Livelli)
+          </h4>
+          <ol class="list-decimal list-inside space-y-1.5 text-xs text-slate-300 leading-relaxed">
+            <li><strong class="text-white">Livello 1 — Home &amp; 10 Macro Sezioni:</strong> clicca su una delle 10 macro sezioni (<em>ASIATICO, AVVENTURA, COMMEDIA, FANTASCIENZA, FANTASY, HORROR, POLIZIESCO GIALLO, STORICO, THRILLER DRAMMATICO, WESTERN</em>) oppure usa la ricerca globale.</li>
+            <li><strong class="text-white">Livello 2 — Catalogo Serie:</strong> filtra per titolo, stagione, stato di visione, link o ordinamento (A-Z, Z-A, Più episodi, Più stagioni).</li>
+            <li><strong class="text-white">Stagioni ed Episodi:</strong> nei titoli tra parentesi come <code class="text-amber-300">(Stagione 01-01)</code> o <code class="text-amber-300">(Stagioni 01-06)</code> è indicato il numero di stagioni complete; il totale episodi arriva dalla colonna C del file Excel.</li>
+          </ol>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-sm font-black uppercase tracking-wider text-sky-300 flex items-center gap-2">
+            <i class="fa-solid fa-layer-group"></i>Simboli &amp; Tasti Principali
+          </h4>
+
+          <div class="rounded-2xl border border-slate-800 overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs border-collapse">
+                <thead>
+                  <tr class="bg-slate-900/90 text-slate-300 border-b border-slate-800 uppercase font-black tracking-wider text-[10px]">
+                    <th class="py-3 px-3.5">Icona / Badge</th>
+                    <th class="py-3 px-3.5">Nome Funzione</th>
+                    <th class="py-3 px-3.5">Azione &amp; Significato</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800/60 text-slate-300">
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-emerald-300 whitespace-nowrap">
+                      <i class="fa-solid fa-heart-pulse text-base"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Salute del Catalogo</td>
+                    <td class="py-3 px-3.5 text-slate-400">Analizza l'integrità dei dati: link attivi/mancanti, locandine non trovate, stagioni ed episodi nelle 10 macro sezioni.</td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-amber-300 whitespace-nowrap">
+                      <i class="fa-solid fa-shuffle text-base"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Sorprendimi</td>
+                    <td class="py-3 px-3.5 text-slate-400">Apre casualmente la scheda di una serie TV dall'intero archivio.</td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-amber-300 whitespace-nowrap">
+                      <i class="fa-solid fa-star text-base"></i> / <i class="fa-regular fa-star text-base text-slate-400"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Preferiti (Salva)</td>
+                    <td class="py-3 px-3.5 text-slate-400">Salva la serie nei preferiti. Usa il filtro con la stella per mostrare solo quelle salvate.</td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold whitespace-nowrap">
+                      📌 / 📺 / ✅
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Stato Visione Personale</td>
+                    <td class="py-3 px-3.5 text-slate-400">
+                      <strong>📌 Da vedere:</strong> serie salvata per dopo.<br/>
+                      <strong>📺 In visione:</strong> compare nel blocco <em>Continua a guardare</em>.<br/>
+                      <strong>✅ Vista:</strong> incrementa le barre di completamento.
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-sky-400 whitespace-nowrap">
+                      <i class="fa-brands fa-telegram text-base"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Link Telegram Direct</td>
+                    <td class="py-3 px-3.5 text-slate-400">Apre direttamente il canale o il post dedicato alla serie TV su Telegram.</td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-sky-300 whitespace-nowrap">
+                      <i class="fa-solid fa-grip text-base"></i> / <i class="fa-solid fa-table-cells text-base"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Densità Griglia (Standard / Compatta)</td>
+                    <td class="py-3 px-3.5 text-slate-400">Alterna tra griglia <strong>Standard</strong> e <strong>Compatta</strong> nel catalogo.</td>
+                  </tr>
+                  <tr class="hover:bg-slate-900/40">
+                    <td class="py-3 px-3.5 font-bold text-emerald-300 whitespace-nowrap">
+                      <i class="fa-solid fa-file-import text-base"></i> / <i class="fa-solid fa-file-lines text-base"></i>
+                    </td>
+                    <td class="py-3 px-3.5 font-extrabold text-white">Import / Export Diagnostica</td>
+                    <td class="py-3 px-3.5 text-slate-400">Carica un JSON personalizzato (es. <code>catalogo_serie.json</code>) o scarica il file <code>.log</code> diagnostico.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 border-t border-slate-800 bg-slate-900/80 flex justify-end">
+        <button type="button" onclick="closeGuideModal()" class="px-6 py-3 rounded-2xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition">
+          Ho Capito, Torna al Catalogo!
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE DETTAGLIATO INFO ABBONAMENTO -->
+  <div id="subscription-modal" style="display: none;" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="w-full max-w-2xl pegi-futuristic-frame rounded-3xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 px-6 py-4 border-b border-slate-800 bg-slate-900/80">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-400/20 border border-amber-400/40 flex items-center justify-center text-amber-300 text-lg">
+            <i class="fa-solid fa-id-card"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-black text-white">Informazioni Abbonamento &amp; Rinnovo</h3>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Dettagli Piano Abbonati • Catalogo PeGi</span>
+          </div>
+        </div>
+        <button type="button" onclick="closeSubscriptionModal()" aria-label="Chiudi abbonamento" class="p-2 rounded-xl bg-slate-800 text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 text-xs sm:text-sm text-slate-300">
+        <div class="rounded-2xl bg-gradient-to-r from-sky-950/70 via-slate-900 to-amber-950/40 border border-amber-400/40 p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+            <span class="font-black text-white uppercase tracking-wider text-xs sm:text-sm">Stato Attuale del Piano</span>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-extrabold text-xs uppercase tracking-wider">
+              <i class="fa-solid fa-circle-check mr-1"></i>Anno Solare Attivo
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <span class="text-slate-400 text-[10px] uppercase font-bold block">Tipologia Accesso</span>
+              <span class="font-extrabold text-sky-200">Abbonamento Annuale Solare</span>
+            </div>
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <span class="text-slate-400 text-[10px] uppercase font-bold block">Periodo Validità</span>
+              <span class="font-extrabold text-amber-300">1° Gennaio — 31 Dicembre</span>
+            </div>
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <span class="text-slate-400 text-[10px] uppercase font-bold block">Assistenza Diretta</span>
+              <span class="font-extrabold text-emerald-300">@Dream_Team_PeGi</span>
+            </div>
+          </div>
+
+          <div class="space-y-2 text-slate-300 text-xs leading-relaxed">
+            <p>
+              <strong class="text-white">Come funziona l'abbonamento:</strong> L'accesso copre l'intero anno solare con aggiornamenti costanti dei canali e dell'archivio delle serie TV.
+            </p>
+            <p>
+              Per richiedere la proroga, il rinnovo per il nuovo anno, verificare la scadenza del tuo profilo o fare richieste su nuove serie, contatta direttamente il supporto ufficiale su Telegram.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 border-t border-slate-800 bg-slate-900/80 flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="contactSubscriptionInfo()" class="px-5 py-2.5 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition shadow-md shadow-amber-500/20">
+          <i class="fa-brands fa-telegram mr-1.5"></i>Contatta @Dream_Team_PeGi su Telegram
+        </button>
+        <button type="button" onclick="closeSubscriptionModal()" class="px-5 py-2.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-black text-white transition">
+          Chiudi
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE DETTAGLIO SERIE TV -->
+  <div id="detail-modal" style="display: none;" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="w-full max-w-2xl pegi-futuristic-frame rounded-3xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-800 bg-slate-900/70">
+        <h3 id="modal-title" class="pegi-modal-series-title truncate"></h3>
+        <button type="button" onclick="closeModal()" aria-label="Chiudi modale" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition shrink-0">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-start">
+          <div class="sm:col-span-5">
+            <img id="modal-cover" src="" alt="Locandina serie" class="w-full aspect-[3/4] object-cover rounded-2xl border border-slate-700 bg-slate-900 shadow-lg" />
+          </div>
+          <div class="sm:col-span-7 space-y-3">
+            <div class="flex flex-wrap gap-2" id="modal-badges"></div>
+
+            <div class="space-y-2 text-xs sm:text-sm text-slate-300 bg-slate-900/70 border border-slate-800 rounded-2xl p-3.5">
+              <div><span class="text-slate-400">Macro Sezione:</span> <span id="modal-category" class="font-bold text-white"></span></div>
+              <div><span class="text-slate-400">Stagioni:</span> <span id="modal-seasons" class="font-bold text-sky-200"></span></div>
+              <div><span class="text-slate-400">Episodi:</span> <span id="modal-episodes" class="font-bold text-amber-300"></span></div>
+              <div><span class="text-slate-400">Foglio / Origine:</span> <span id="modal-sheet" class="font-medium text-slate-400"></span></div>
+
+              <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
+                <span class="text-slate-400 font-semibold">Stato Visione:</span>
+                <select id="modal-read-select" onchange="changeModalReadStatus(event)" class="rounded-xl bg-slate-950 border border-slate-700 text-xs px-2.5 py-1.5 text-amber-300 focus:outline-none">
+                  <option value="da_leggere">📌 Da vedere</option>
+                  <option value="in_lettura">📺 In visione</option>
+                  <option value="letto">✅ Vista</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-3 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <label for="modal-series-note" class="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                  <i class="fa-solid fa-note-sticky mr-1"></i>Nota Personale
+                </label>
+                <span class="text-[10px] text-slate-500">Salvata in locale</span>
+              </div>
+              <textarea
+                id="modal-series-note"
+                rows="2"
+                oninput="saveModalSeriesNote(event)"
+                placeholder="Es. Arrivato alla S02E05, bellissima fotografia..."
+                class="w-full rounded-xl bg-slate-950/90 border border-slate-800 focus:border-amber-400 focus:outline-none p-2 text-xs text-white placeholder-slate-500"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" id="modal-copy-btn" onclick="copyModalSeriesData()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-sky-300 transition">
+                <i class="fa-regular fa-copy mr-1.5"></i>Copia Scheda
+              </button>
+              <button type="button" id="modal-save-btn" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-amber-300 transition">
+                <i class="fa-regular fa-star mr-1.5"></i>Salva
+              </button>
+              <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition">
+                <i class="fa-brands fa-telegram mr-1.5"></i>Apri Canale
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE POP-UP OMONIMIE TRA MACRO SEZIONI -->
+  <div id="homonym-modal" style="display: none;" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="w-full max-w-2xl pegi-futuristic-frame rounded-3xl overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-800 bg-slate-900/75">
+        <div>
+          <span class="block text-[10px] font-black uppercase tracking-[0.2em] text-amber-300">Avviso Omonimia Catalogo</span>
+          <h3 id="homonym-modal-title" class="pegi-modal-series-title mt-0.5">Serie trovata in più macro sezioni</h3>
+        </div>
+        <button type="button" onclick="closeHomonymModal()" aria-label="Chiudi pop-up omonimie" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition shrink-0">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-200">
+        <p id="homonym-modal-summary" class="text-slate-300 bg-slate-900/75 border border-slate-800 rounded-2xl p-3.5 leading-relaxed"></p>
+        <div id="homonym-modal-groups" class="space-y-3"></div>
+      </div>
+
+      <div class="px-5 py-3.5 border-t border-slate-800 bg-slate-900/75 flex justify-end">
+        <button type="button" onclick="closeHomonymModal()" class="px-4 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition">
+          Chiudi
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm pegi-futuristic-frame rounded-2xl px-4 py-3 text-xs sm:text-sm font-semibold text-white"></div>
+
+  <script>
+    const ACCESS_CODE = "DREAMTEAMPEGI2027";
+    const STORAGE_KEY_UNLOCKED = "pegi_tv_unlocked_v1";
+    const STORAGE_KEY_SAVED = "pegi_tv_saved_series_v1";
+    const STORAGE_KEY_PREFS = "pegi_tv_prefs_v1";
+    const STORAGE_KEY_POLL = "pegi_tv_poll_v1";
+    const STORAGE_KEY_READ_STATUS = "pegi_tv_read_status_v1";
+    const STORAGE_KEY_RECENT = "pegi_tv_recent_views_v1";
+    const STORAGE_KEY_REQUESTS = "pegi_tv_user_requests_v1";
+    const STORAGE_KEY_NOTES = "pegi_tv_series_notes_v1";
+    const STORAGE_KEY_GRID_DENSITY = "pegi_tv_grid_density_v1";
+
+    const MACRO_SEZIONI = [
+      { id: "ASIATICO", title: "ASIATICO", icon: "fa-dragon", thumb: "https://placehold.co/120x160/0f172a/38bdf8?text=ASIATICO" },
+      { id: "AVVENTURA", title: "AVVENTURA", icon: "fa-compass", thumb: "https://placehold.co/120x160/0f172a/34d399?text=AVVENTURA" },
+      { id: "COMMEDIA", title: "COMMEDIA", icon: "fa-face-laugh-beam", thumb: "https://placehold.co/120x160/1e1b4b/fbbf24?text=COMMEDIA" },
+      { id: "FANTASCIENZA", title: "FANTASCIENZA", icon: "fa-rocket", thumb: "https://placehold.co/120x160/083344/22d3ee?text=SCI-FI" },
+      { id: "FANTASY", title: "FANTASY", icon: "fa-wand-sparkles", thumb: "https://placehold.co/120x160/172554/93c5fd?text=FANTASY" },
+      { id: "HORROR", title: "HORROR", icon: "fa-ghost", thumb: "https://placehold.co/120x160/2e1065/f472b6?text=HORROR" },
+      { id: "POLIZIESCO GIALLO", title: "POLIZIESCO GIALLO", icon: "fa-magnifying-glass", thumb: "https://placehold.co/120x160/0f172a/60a5fa?text=GIALLO" },
+      { id: "STORICO", title: "STORICO", icon: "fa-landmark", thumb: "https://placehold.co/120x160/451a03/fcd34d?text=STORICO" },
+      { id: "THRILLER DRAMMATICO", title: "THRILLER DRAMMATICO", icon: "fa-masks-theater", thumb: "https://placehold.co/120x160/1e1b4b/c084fc?text=THRILLER" },
+      { id: "WESTERN", title: "WESTERN", icon: "fa-hat-cowboy", thumb: "https://placehold.co/120x160/451a03/fb923c?text=WESTERN" }
+    ];
+
+    const DIAGNOSTIC_LOGS = [];
+    const LOCANDINA_MISSING_LOG = new Set();
+
+    function pushDiagnosticLog(level, source, message, extra = null) {
+      const entry = {
+        time: new Date().toISOString(),
+        level: String(level || "INFO").toUpperCase(),
+        source: String(source || "APP"),
+        message: String(message || ""),
+        extra: extra ?? null
+      };
+      DIAGNOSTIC_LOGS.push(entry);
+      if (DIAGNOSTIC_LOGS.length > 2000) {
+        DIAGNOSTIC_LOGS.shift();
+      }
+      if (entry.level === "ERROR") {
+        console.error(`[PeGi TV Diag][${entry.source}]`, entry.message, entry.extra || "");
+      } else if (entry.level === "WARN") {
+        console.warn(`[PeGi TV Diag][${entry.source}]`, entry.message, entry.extra || "");
+      }
+    }
+
+    function downloadDiagnosticLog() {
+      const headerLines = [
+        "==========================================================",
+        "CATALOGO SERIE TV PEGI - REPORT DIAGNOSTICO SCRIPT & LOCANDINE",
+        `Generato il: ${new Date().toLocaleString("it-IT")}`,
+        `URL: ${window.location.href}`,
+        `Protocollo: ${window.location.protocol}`,
+        `User-Agent: ${navigator.userAgent}`,
+        `Voci catalogo caricate: ${catalogData.length}`,
+        `Voci totali log: ${DIAGNOSTIC_LOGS.length}`,
+        `Locandine non trovate (uniche): ${LOCANDINA_MISSING_LOG.size}`,
+        "==========================================================",
+        ""
+      ];
+
+      const bodyLines = DIAGNOSTIC_LOGS.map((l) => {
+        const extraStr = l.extra ? ` | Dati: ${typeof l.extra === "string" ? l.extra : JSON.stringify(l.extra)}` : "";
+        return `[${l.time}] [${l.level}] [${l.source}] ${l.message}${extraStr}`;
+      });
+
+      const content = headerLines.concat(bodyLines).join("\n");
+      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, "-");
+      a.href = url;
+      a.download = `pegi-tv-diagnostica-${stamp}.log`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast("File di diagnostica .log scaricato!");
+    }
+
+    window.addEventListener("error", (event) => {
+      const target = event?.target;
+      if (target && target.tagName === "IMG") {
+        const src = target.getAttribute("src") || "";
+        if (src.includes("locandina") && !LOCANDINA_MISSING_LOG.has(src)) {
+          LOCANDINA_MISSING_LOG.add(src);
+          pushDiagnosticLog("WARN", "LOCANDINA", `Immagine non trovata: ${src}`, {
+            alt: target.alt || ""
+          });
+        }
+        return;
+      }
+      pushDiagnosticLog("ERROR", "WINDOW_ERROR", event.message || "Errore JavaScript non gestito", {
+        filename: event.filename || "",
+        lineno: event.lineno || 0,
+        colno: event.colno || 0
+      });
+    }, true);
+
+    window.addEventListener("unhandledrejection", (event) => {
+      const reason = event?.reason;
+      pushDiagnosticLog("ERROR", "PROMISE_REJECTION", reason?.message || String(reason || "Promise rifiutata"), {
+        stack: reason?.stack || ""
+      });
+    });
+
+    const FALLBACK_CATALOG = [
+      {
+        id: "tv_0001",
+        title: "Stranger Things (Stagioni 01-04)",
+        category: "FANTASCIENZA",
+        episodes: 34,
+        seasons: "4 Stagioni",
+        totalSeasons: 4,
+        link: "https://t.me/DREAM_TEAM_PEGI"
+      },
+      {
+        id: "tv_0002",
+        title: "The Office US (Stagioni 01-09)",
+        category: "COMMEDIA",
+        episodes: 201,
+        seasons: "9 Stagioni",
+        totalSeasons: 9,
+        link: "https://t.me/DREAM_TEAM_PEGI"
+      },
+      {
+        id: "tv_0003",
+        title: "Breaking Bad (Stagioni 01-05)",
+        category: "THRILLER DRAMMATICO",
+        episodes: 62,
+        seasons: "5 Stagioni",
+        totalSeasons: 5,
+        link: "https://t.me/DREAM_TEAM_PEGI"
+      },
+      {
+        id: "tv_0004",
+        title: "Yellowstone (Stagioni 01-05)",
+        category: "WESTERN",
+        episodes: 53,
+        seasons: "5 Stagioni",
+        totalSeasons: 5,
+        link: "https://t.me/DREAM_TEAM_PEGI"
+      }
+    ];
+
+    let catalogData = [];
+    let currentCategory = "tutti";
+    let onlySavedFilter = false;
+    let savedIds = new Set();
+    let readStatuses = {};
+    let recentViews = [];
+    let seriesNotes = {};
+    let gridDensity = "standard";
+    let activeQuickChip = "all";
+    let linkClicksCount = 0;
+    let activeModalIndex = null;
+    let lastHomonymReport = null;
+    let shownHomonymSignature = "";
+    let lastHealthReport = null;
+
+    function formatSeriesTitle(item) {
+      const raw = item?.title ?? item?.titolo ?? "";
+      const str = String(raw || "").trim();
+      return str || "Titolo non disponibile";
+    }
+
+    function parseEpisodesCount(item) {
+      const raw = item?.episodes ?? item?.episodi ?? 0;
+      if (typeof raw === "number" && Number.isFinite(raw)) return Math.max(0, Math.round(raw));
+      const digits = String(raw || "").replace(/[^\d]/g, "");
+      return digits ? parseInt(digits, 10) || 0 : 0;
+    }
+
+    function parseSeasonsMeta(item) {
+      const title = formatSeriesTitle(item);
+      if (typeof item?.totalSeasons === "number" && item.totalSeasons > 0) {
+        const c = Math.round(item.totalSeasons);
+        return {
+          count: c,
+          label: item.seasons || (c === 1 ? "1 Stagione" : `${c} Stagioni`)
+        };
+      }
+      const match = title.match(/\(([^()]*stagion[ei][^()]*)\)/i);
+      if (match) {
+        const nums = match[1].match(/\b0*(\d+)\b/g);
+        if (nums && nums.length >= 2) {
+          const endS = parseInt(nums[nums.length - 1], 10);
+          if (endS > 0) {
+            return { count: endS, label: endS === 1 ? "1 Stagione" : `${endS} Stagioni` };
+          }
+        } else if (nums && nums.length === 1) {
+          const c = parseInt(nums[0], 10);
+          if (c > 0) {
+            return { count: c, label: c === 1 ? "1 Stagione" : `${c} Stagioni` };
+          }
+        }
+      }
+      return {
+        count: 1,
+        label: item?.seasons || "1 Stagione"
+      };
+    }
+
+    function getSeriesLink(item) {
+      return String(item?.link ?? item?.link_telegram ?? "").trim();
+    }
+
+    function classifyCategory(item) {
+      const rawCat = String(item?.category ?? item?.categoria ?? item?.sheet ?? "").trim().toUpperCase();
+      const found = MACRO_SEZIONI.find((m) => m.id === rawCat);
+      if (found) return found.id;
+
+      if (rawCat.includes("ASIAT")) return "ASIATICO";
+      if (rawCat.includes("AVVENT")) return "AVVENTURA";
+      if (rawCat.includes("COMMED")) return "COMMEDIA";
+      if (rawCat.includes("FANTASC") || rawCat.includes("SCI-FI")) return "FANTASCIENZA";
+      if (rawCat.includes("FANTASY")) return "FANTASY";
+      if (rawCat.includes("HORROR")) return "HORROR";
+      if (rawCat.includes("POLIZ") || rawCat.includes("GIALL")) return "POLIZIESCO GIALLO";
+      if (rawCat.includes("STORIC")) return "STORICO";
+      if (rawCat.includes("THRILL") || rawCat.includes("DRAMM")) return "THRILLER DRAMMATICO";
+      if (rawCat.includes("WEST")) return "WESTERN";
+      return "THRILLER DRAMMATICO";
+    }
+
+    function getCategoryLabel(category) {
+      if (category === "tutti") return "Tutte le Serie TV";
+      const found = MACRO_SEZIONI.find((m) => m.id === category);
+      return found ? found.title : category;
+    }
+
+    function getCategorySlugFolder(category) {
+      return String(category || "altro")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "");
+    }
+
+    function getSeriesUniqueKey(item, idx) {
+      return `${formatSeriesTitle(item)}__${classifyCategory(item)}__${item?.id || idx}`;
+    }
+
+    function getFallbackCover(category, title) {
+      const cleanTitle = formatSeriesTitle({ title });
+      const shortLabel = encodeURIComponent(String(cleanTitle || "PeGi TV").slice(0, 22));
+      return `https://placehold.co/420x560/0f172a/38bdf8?text=${shortLabel}`;
+    }
+
+    const ASSET_CANDIDATES = {
+      logo: [
+        "assets/logo.jpg",
+        "./assets/logo.jpg",
+        "assets/logo.png"
+      ],
+      banner: [
+        "assets/banner.jpg",
+        "./assets/banner.jpg",
+        "assets/banner.png"
+      ],
+      qr: [
+        "assets/qrcode.jpg",
+        "./assets/qrcode.jpg",
+        "assets/qr.png"
+      ]
+    };
+
+    function handleAssetError(imgEl, kind) {
+      if (!imgEl) return;
+      const list = ASSET_CANDIDATES[kind] || [];
+      const currentIdx = parseInt(imgEl.dataset.assetIdx || "0", 10);
+      const nextIdx = currentIdx + 1;
+
+      if (nextIdx < list.length) {
+        imgEl.dataset.assetIdx = String(nextIdx);
+        imgEl.src = list[nextIdx];
+        return;
+      }
+
+      imgEl.onerror = null;
+      imgEl.src = buildFallbackQrSvgDataUrl("https://t.me/DREAM_TEAM_PEGI");
+    }
+
+    function buildFallbackQrSvgDataUrl(textValue = "https://t.me/DREAM_TEAM_PEGI") {
+      const cells = 21;
+      const moduleSize = 10;
+      const rects = [];
+      let seed = 0;
+      for (let i = 0; i < textValue.length; i++) {
+        seed = (seed * 31 + textValue.charCodeAt(i)) % 100000;
+      }
+
+      const isFinder = (r, c) =>
+        (r < 7 && c < 7) || (r < 7 && c >= cells - 7) || (r >= cells - 7 && c < 7);
+
+      for (let r = 0; r < cells; r++) {
+        for (let c = 0; c < cells; c++) {
+          if (isFinder(r, c)) continue;
+          const hash = ((r + 3) * 73 + (c + 11) * 137 + seed) % 11;
+          if (hash < 5) {
+            rects.push(`<rect x="${c * moduleSize}" y="${r * moduleSize}" width="${moduleSize}" height="${moduleSize}" rx="1.5" fill="#0f172a"/>`);
+          }
+        }
+      }
+
+      const drawFinder = (ox, oy) => `
+        <rect x="${ox}" y="${oy}" width="${7 * moduleSize}" height="${7 * moduleSize}" rx="8" fill="none" stroke="#0f172a" stroke-width="${moduleSize}"/>
+        <rect x="${ox + 2 * moduleSize}" y="${oy + 2 * moduleSize}" width="${3 * moduleSize}" height="${3 * moduleSize}" rx="3" fill="#0284c7"/>
+      `;
+
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${cells * moduleSize} ${cells * moduleSize}" width="220" height="220">
+          <rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+          ${rects.join("")}
+          ${drawFinder(0, 0)}
+          ${drawFinder((cells - 7) * moduleSize, 0)}
+          ${drawFinder(0, (cells - 7) * moduleSize)}
+          <rect x="${8 * moduleSize}" y="${8 * moduleSize}" width="${5 * moduleSize}" height="${5 * moduleSize}" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+          <text x="${10.5 * moduleSize}" y="${11.2 * moduleSize}" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="16" font-weight="900">PG</text>
+        </svg>
+      `.trim();
+
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    function handleQrFallback(imgEl) {
+      if (!imgEl) return;
+      const list = ASSET_CANDIDATES.qr || [];
+      const currentIdx = parseInt(imgEl.dataset.assetIdx || "0", 10);
+      const nextIdx = currentIdx + 1;
+
+      if (nextIdx < list.length) {
+        imgEl.dataset.assetIdx = String(nextIdx);
+        imgEl.src = list[nextIdx];
+        return;
+      }
+
+      imgEl.onerror = null;
+      imgEl.src = buildFallbackQrSvgDataUrl("https://t.me/DREAM_TEAM_PEGI");
+    }
+
+    const LOCANDINA_DIR_NAME = "locandina";
+    const LOCANDINA_EXTS = [".jpg", ".jpeg", ".png", ".webp", ".JPG", ".JPEG", ".PNG", ".WEBP"];
+
+    function slugifyCoverTitle(text) {
+      const cleaned = String(text || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+      return cleaned || "senza-titolo";
+    }
+
+    function underscoreCoverTitle(text) {
+      const cleaned = String(text || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "");
+      return cleaned || "senza_titolo";
+    }
+
+    function buildLocandinaCandidates(item, idx = null) {
+      const candidates = [];
+      const addCand = (p) => {
+        const clean = String(p || "").trim().replace(/\\/g, "/");
+        if (clean && !candidates.includes(clean)) {
+          candidates.push(clean);
+        }
+      };
+
+      const cat = classifyCategory(item);
+      const subFolder = getCategorySlugFolder(cat);
+      const orderedFolders = [
+        `${LOCANDINA_DIR_NAME}/${subFolder}`,
+        LOCANDINA_DIR_NAME
+      ];
+
+      const rawId = item?.id !== undefined && item?.id !== null && String(item.id).trim() !== ""
+        ? String(item.id).trim()
+        : (typeof idx === "number" && idx >= 0 ? String(idx + 1) : "");
+      const rawTitle = formatSeriesTitle(item);
+      const slugDash = slugifyCoverTitle(rawTitle);
+      const slugUnder = underscoreCoverTitle(rawTitle);
+
+      const bases = [];
+      if (slugDash) bases.push(slugDash);
+      if (slugUnder && slugUnder !== slugDash) bases.push(slugUnder);
+      if (rawId && slugDash) bases.push(`${rawId}_${slugDash}`);
+      if (rawId) bases.push(rawId);
+
+      orderedFolders.forEach((folder) => {
+        bases.forEach((b) => {
+          LOCANDINA_EXTS.forEach((ext) => {
+            addCand(`${folder}/${b}${ext}`);
+          });
+        });
+      });
+
+      return candidates;
+    }
+
+    function applyCoverImageFallback(imgEl, item, fallbackUrl) {
+      if (!imgEl) return;
+      const queueRaw = imgEl.dataset.coverQueue || "";
+      let queue = [];
+      try {
+        queue = JSON.parse(queueRaw.startsWith("%5B") || queueRaw.startsWith("%22") ? decodeURIComponent(queueRaw) : queueRaw);
+      } catch (e) {
+        queue = [];
+      }
+      const nextIdx = parseInt(imgEl.dataset.coverIdx || "0", 10) + 1;
+      imgEl.dataset.coverIdx = String(nextIdx);
+
+      if (nextIdx < queue.length) {
+        imgEl.src = queue[nextIdx];
+        return;
+      }
+
+      const triedQueue = Array.isArray(queue) ? queue : [];
+      if (triedQueue.length > 0) {
+        const firstTried = triedQueue[0];
+        if (!LOCANDINA_MISSING_LOG.has(firstTried)) {
+          LOCANDINA_MISSING_LOG.add(firstTried);
+          pushDiagnosticLog("WARN", "LOCANDINA", `Nessun match trovato per '${formatSeriesTitle(item)}' (provati ${triedQueue.length} percorsi)`, {
+            primoTentativo: firstTried
+          });
+        }
+      }
+      imgEl.onerror = null;
+      imgEl.src = fallbackUrl;
+    }
+
+    function resolveCoverUrl(item, idx = null) {
+      const candidates = buildLocandinaCandidates(item, idx);
+      if (candidates.length > 0) return candidates[0];
+      return getFallbackCover(classifyCategory(item), formatSeriesTitle(item));
+    }
+
+    function showToast(message) {
+      const box = document.getElementById("toast-box");
+      if (!box) return;
+      box.textContent = message;
+      box.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        box.classList.add("hidden");
+      }, 3200);
+    }
+
+    function contactSubscriptionInfo(customMessage = "") {
+      const text = customMessage || "Ciao @Dream_Team_PeGi, vorrei maggiori informazioni sul mio abbonamento al Catalogo Serie TV PeGi.";
+      const url = `https://t.me/Dream_Team_PeGi?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank");
+    }
+
+    function fillSubscriptionInfoRequest() {
+      const input = document.getElementById("request-input");
+      if (input) {
+        input.value = "Richiesta informazioni abbonamento annuale Serie TV e rinnovo per @Dream_Team_PeGi";
+        input.focus();
+        showToast("Messaggio precompilato nel campo segnalazioni.");
+      }
+    }
+
+    function togglePasswordVisibility() {
+      const input = document.getElementById("password-input");
+      const icon = document.getElementById("eye-icon");
+      if (!input || !icon) return;
+      if (input.type === "password") {
+        input.type = "text";
+        icon.className = "fa-solid fa-eye-slash";
+      } else {
+        input.type = "password";
+        icon.className = "fa-solid fa-eye";
+      }
+    }
+
+    function handleUnlock(event) {
+      event.preventDefault();
+      const input = document.getElementById("password-input");
+      const err = document.getElementById("lock-error");
+      const val = (input?.value || "").trim();
+
+      if (val === ACCESS_CODE) {
+        sessionStorage.setItem(STORAGE_KEY_UNLOCKED, "1");
+        if (err) err.classList.add("hidden");
+        showApp();
+      } else {
+        if (err) err.classList.remove("hidden");
+      }
+    }
+
+    function lockApp() {
+      sessionStorage.removeItem(STORAGE_KEY_UNLOCKED);
+      document.getElementById("app-shell").style.display = "none";
+      document.getElementById("lock-screen").style.display = "flex";
+      const input = document.getElementById("password-input");
+      if (input) input.value = "";
+    }
+
+    function showApp() {
+      document.getElementById("lock-screen").style.display = "none";
+      document.getElementById("app-shell").style.display = "flex";
+      showHome();
+    }
+
+    function openSubscriptionModal() {
+      document.getElementById("subscription-modal").style.display = "flex";
+    }
+
+    function closeSubscriptionModal() {
+      document.getElementById("subscription-modal").style.display = "none";
+    }
+
+    function openGuideModal() {
+      document.getElementById("guide-modal").style.display = "flex";
+    }
+
+    function closeGuideModal() {
+      document.getElementById("guide-modal").style.display = "none";
+    }
+
+    function setViewport(mode) {
+      const container = document.getElementById("viewport-container");
+      const buttons = {
+        desktop: document.getElementById("vp-desktop"),
+        tablet: document.getElementById("vp-tablet"),
+        mobile: document.getElementById("vp-mobile")
+      };
+
+      Object.entries(buttons).forEach(([k, btn]) => {
+        if (!btn) return;
+        if (k === mode) {
+          btn.className = "px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition";
+        } else {
+          btn.className = "px-3 py-1.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition";
+        }
+      });
+
+      if (!container) return;
+      if (mode === "tablet") container.style.maxWidth = "780px";
+      else if (mode === "mobile") container.style.maxWidth = "430px";
+      else container.style.maxWidth = "100%";
+    }
+
+    function getCatalogHealthReport() {
+      const totalSeries = catalogData.length;
+      let withLink = 0;
+      let withoutLink = 0;
+      let zeroEpisodes = 0;
+      let totalEpisodes = 0;
+      let totalSeasons = 0;
+
+      const byCategory = {};
+      MACRO_SEZIONI.forEach((sec) => {
+        byCategory[sec.id] = { label: sec.title, total: 0, seasons: 0, episodes: 0, withLink: 0, noLink: 0 };
+      });
+
+      const problemSeries = [];
+
+      catalogData.forEach((item, idx) => {
+        const cat = classifyCategory(item);
+        const title = formatSeriesTitle(item);
+        const epNum = parseEpisodesCount(item);
+        const sMeta = parseSeasonsMeta(item);
+        const link = getSeriesLink(item);
+        const hasLink = Boolean(link);
+
+        totalEpisodes += epNum;
+        totalSeasons += sMeta.count;
+
+        if (byCategory[cat]) {
+          byCategory[cat].total += 1;
+          byCategory[cat].seasons += sMeta.count;
+          byCategory[cat].episodes += epNum;
+          if (hasLink) byCategory[cat].withLink += 1;
+          else byCategory[cat].noLink += 1;
+        }
+
+        if (hasLink) withLink += 1;
+        else withoutLink += 1;
+
+        const reasons = [];
+        if (!hasLink) reasons.push("Senza link Telegram");
+        if (!title || title === "Titolo non disponibile") reasons.push("Titolo mancante");
+        if (epNum <= 0) {
+          zeroEpisodes += 1;
+          reasons.push("Episodi pari a 0");
+        }
+
+        if (reasons.length > 0) {
+          problemSeries.push({ idx, title, cat, catLabel: getCategoryLabel(cat), reasons });
+        }
+      });
+
+      const linkCoveragePct = totalSeries > 0 ? Math.round((withLink / totalSeries) * 100) : 0;
+      const missingCoversLogged = LOCANDINA_MISSING_LOG.size;
+
+      let score = 100;
+      if (totalSeries > 0) {
+        const noLinkRatio = withoutLink / totalSeries;
+        const zeroEpRatio = zeroEpisodes / totalSeries;
+        const missingCoverPenalty = Math.min(20, missingCoversLogged * 2);
+        score = Math.max(0, Math.min(100, Math.round(100 - noLinkRatio * 45 - zeroEpRatio * 20 - missingCoverPenalty)));
+      } else {
+        score = 0;
+      }
+
+      const report = {
+        generatedAt: new Date().toLocaleString("it-IT"),
+        totalSeries,
+        totalSeasons,
+        totalEpisodes,
+        withLink,
+        withoutLink,
+        linkCoveragePct,
+        zeroEpisodes,
+        missingCoversLogged,
+        score,
+        byCategory,
+        problemSeries
+      };
+      lastHealthReport = report;
+      return report;
+    }
+
+    function updateHealthTopbarBadge() {
+      const badge = document.getElementById("health-topbar-badge");
+      if (!badge) return;
+      const r = getCatalogHealthReport();
+      badge.textContent = `${r.score}/100`;
+      if (r.score >= 80) {
+        badge.className = "px-1.5 py-0.5 rounded-md bg-emerald-400/20 text-[10px] font-black text-emerald-200";
+      } else if (r.score >= 50) {
+        badge.className = "px-1.5 py-0.5 rounded-md bg-amber-400/20 text-[10px] font-black text-amber-200";
+      } else {
+        badge.className = "px-1.5 py-0.5 rounded-md bg-rose-500/20 text-[10px] font-black text-rose-200";
+      }
+    }
+
+    function openCatalogHealthModal() {
+      const modal = document.getElementById("health-modal");
+      const body = document.getElementById("health-modal-body");
+      if (!modal || !body) return;
+
+      const r = getCatalogHealthReport();
+      updateHealthTopbarBadge();
+
+      const scoreTone = r.score >= 80
+        ? "text-emerald-300 border-emerald-400/40 bg-emerald-500/10"
+        : (r.score >= 50 ? "text-amber-300 border-amber-400/40 bg-amber-400/10" : "text-rose-300 border-rose-400/40 bg-rose-500/10");
+
+      const categoryRows = Object.entries(r.byCategory).map(([key, c]) => {
+        const pct = c.total > 0 ? Math.round((c.withLink / c.total) * 100) : 0;
+        return `
+          <tr class="hover:bg-slate-900/50">
+            <td class="py-2.5 px-3 font-bold text-white">${c.label}</td>
+            <td class="py-2.5 px-3 text-slate-200">${c.total.toLocaleString("it-IT")}</td>
+            <td class="py-2.5 px-3 text-sky-300 font-semibold">${c.seasons.toLocaleString("it-IT")}</td>
+            <td class="py-2.5 px-3 text-amber-300 font-semibold">${c.episodes.toLocaleString("it-IT")}</td>
+            <td class="py-2.5 px-3 text-emerald-300 font-bold">${c.withLink.toLocaleString("it-IT")} (${pct}%)</td>
+            <td class="py-2.5 px-3 text-right">
+              <button type="button" onclick="closeCatalogHealthModal(); openDirectCatalog('${key.replace(/'/g, "\\'")}');" class="px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-[11px] font-bold text-sky-200 transition">
+                Apri Sezione
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      body.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border p-4 ${scoreTone}">
+          <div>
+            <div class="text-[11px] font-black uppercase tracking-wider opacity-80">Indice Complessivo Salute Catalogo</div>
+            <div class="text-2xl font-black mt-0.5">${r.score} / 100</div>
+            <div class="text-xs opacity-85 mt-0.5">Ultimo audit: ${r.generatedAt} • ${r.totalSeries.toLocaleString("it-IT")} serie • ${r.totalSeasons.toLocaleString("it-IT")} stagioni • ${r.totalEpisodes.toLocaleString("it-IT")} episodi</div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="closeCatalogHealthModal(); openDirectCatalog('tutti'); applyQuickChip('no-link');" class="px-3 py-2 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/45 text-xs font-extrabold text-rose-200 transition">
+              <i class="fa-solid fa-link-slash mr-1"></i>Senza Link (${r.withoutLink})
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-emerald-300">Copertura Link</div>
+            <div class="text-xl font-black text-white mt-1">${r.linkCoveragePct}%</div>
+            <div class="text-[11px] text-slate-400">${r.withLink} attivi / ${r.withoutLink} mancanti</div>
+          </div>
+          <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-sky-300">Stagioni Totali</div>
+            <div class="text-xl font-black text-white mt-1">${r.totalSeasons.toLocaleString("it-IT")}</div>
+            <div class="text-[11px] text-slate-400">Su ${r.totalSeries} serie</div>
+          </div>
+          <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Episodi Totali</div>
+            <div class="text-xl font-black text-white mt-1">${r.totalEpisodes.toLocaleString("it-IT")}</div>
+            <div class="text-[11px] text-slate-400">${r.zeroEpisodes} serie a 0 episodi</div>
+          </div>
+          <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5">
+            <div class="text-[10px] font-black uppercase tracking-wider text-rose-300">Locandine Mancanti</div>
+            <div class="text-xl font-black text-white mt-1">${r.missingCoversLogged}</div>
+            <div class="text-[11px] text-slate-400">Rilevate in sessione</div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 overflow-hidden">
+          <div class="px-4 py-2.5 bg-slate-900/90 border-b border-slate-800 text-xs font-black uppercase tracking-wider text-sky-300">
+            Dettaglio per Macro Sezione (10)
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-950/70 text-slate-400 border-b border-slate-800 uppercase font-black tracking-wider text-[10px]">
+                  <th class="py-2.5 px-3">Macro Sezione</th>
+                  <th class="py-2.5 px-3">Serie</th>
+                  <th class="py-2.5 px-3">Stagioni</th>
+                  <th class="py-2.5 px-3">Episodi</th>
+                  <th class="py-2.5 px-3">Link Attivi</th>
+                  <th class="py-2.5 px-3 text-right">Azione</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/60">${categoryRows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+
+      modal.style.display = "flex";
+    }
+
+    function closeCatalogHealthModal() {
+      const modal = document.getElementById("health-modal");
+      if (modal) modal.style.display = "none";
+    }
+
+    function buildHealthReportText(r) {
+      const lines = [
+        "==========================================================",
+        "CATALOGO SERIE TV PEGI - REPORT SALUTE DEL CATALOGO",
+        `Data audit: ${r.generatedAt}`,
+        `Indice salute: ${r.score}/100`,
+        `Serie totali: ${r.totalSeries} | Stagioni totali: ${r.totalSeasons} | Episodi totali: ${r.totalEpisodes}`,
+        `Link attivi: ${r.withLink} (${r.linkCoveragePct}%) | Senza link: ${r.withoutLink}`,
+        `Locandine mancanti loggate: ${r.missingCoversLogged}`,
+        "==========================================================",
+        "",
+        "RIEPILOGO PER MACRO SEZIONE:"
+      ];
+
+      Object.values(r.byCategory).forEach((c) => {
+        lines.push(`- ${c.label}: ${c.total} serie | ${c.seasons} stagioni | ${c.episodes} episodi | Link attivi: ${c.withLink}`);
+      });
+
+      return lines.join("\n");
+    }
+
+    function copyHealthReportToClipboard() {
+      const r = lastHealthReport || getCatalogHealthReport();
+      navigator.clipboard.writeText(buildHealthReportText(r)).then(() => {
+        showToast("Report Salute del Catalogo copiato negli appunti!");
+      }).catch(() => {
+        showToast("Impossibile copiare automaticamente il report.");
+      });
+    }
+
+    function exportHealthReportTxt() {
+      const r = lastHealthReport || getCatalogHealthReport();
+      const blob = new Blob([buildHealthReportText(r)], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `pegi-tv-salute-catalogo-${new Date().toISOString().slice(0, 10)}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast("Report Salute (.TXT) scaricato!");
+    }
+
+    function exportHealthReportJson() {
+      const r = lastHealthReport || getCatalogHealthReport();
+      const blob = new Blob([JSON.stringify(r, null, 2)], { type: "application/json;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `pegi-tv-salute-catalogo-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast("Report Salute (.JSON) scaricato!");
+    }
+
+    function updateStatsAndCounts() {
+      const totalSeries = catalogData.length;
+      let totalSeasons = 0;
+      let totalEpisodes = 0;
+
+      const counts = {};
+      const epByCat = {};
+      MACRO_SEZIONI.forEach((m) => {
+        counts[m.id] = 0;
+        epByCat[m.id] = 0;
+      });
+
+      catalogData.forEach((item) => {
+        const c = classifyCategory(item);
+        const sMeta = parseSeasonsMeta(item);
+        const epNum = parseEpisodesCount(item);
+        totalSeasons += sMeta.count;
+        totalEpisodes += epNum;
+        if (c in counts) {
+          counts[c] += 1;
+          epByCat[c] += epNum;
+        }
+      });
+
+      document.getElementById("stat-total-series").textContent = totalSeries.toLocaleString("it-IT");
+      document.getElementById("stat-total-seasons").textContent = totalSeasons.toLocaleString("it-IT");
+      document.getElementById("stat-total-episodes").textContent = totalEpisodes.toLocaleString("it-IT");
+      document.getElementById("stat-poliziesco-thriller").textContent = ((counts["POLIZIESCO GIALLO"] || 0) + (counts["THRILLER DRAMMATICO"] || 0)).toLocaleString("it-IT");
+      document.getElementById("stat-scifi-fantasy").textContent = ((counts["FANTASCIENZA"] || 0) + (counts["FANTASY"] || 0)).toLocaleString("it-IT");
+      document.getElementById("stat-commedia-storico").textContent = ((counts["COMMEDIA"] || 0) + (counts["STORICO"] || 0)).toLocaleString("it-IT");
+
+      const macroGrid = document.getElementById("macro-sections-grid");
+      if (macroGrid) {
+        macroGrid.innerHTML = MACRO_SEZIONI.map((sec) => {
+          const sCount = counts[sec.id] || 0;
+          const eCount = epByCat[sec.id] || 0;
+          return `
+            <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame rounded-2xl p-4 text-left hover:border-sky-400/70 transition flex flex-col justify-between gap-3 group">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 group-hover:scale-110 transition">
+                  <i class="fa-solid ${sec.icon}"></i>
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full bg-sky-500/20 text-[11px] font-black text-sky-200">${sCount} serie</span>
+              </div>
+              <div class="space-y-0.5">
+                <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Macro Sezione</div>
+                <h4 class="pegi-series-title group-hover:text-sky-300 transition">${sec.title}</h4>
+                <div class="text-[11px] text-slate-400">${eCount.toLocaleString("it-IT")} episodi</div>
+              </div>
+            </button>
+          `;
+        }).join("");
+      }
+
+      buildTicker();
+      renderRecentViewsUI();
+      renderContinueReadingUI();
+      renderUserRequestsUI();
+      updateHealthTopbarBadge();
+      updateGlobalReadingUI();
+    }
+
+    function buildTicker() {
+      const ticker = document.getElementById("news-ticker");
+      if (!ticker) return;
+      const sample = catalogData.slice(0, 18);
+      if (!sample.length) {
+        ticker.innerHTML = "<span>Carica catalogo_serie.json per visualizzare le serie TV in evidenza.</span>";
+        return;
+      }
+      const itemsHtml = sample
+        .map((it) => {
+          const cleanTitle = formatSeriesTitle(it);
+          const ep = parseEpisodesCount(it);
+          return `<span class="font-semibold text-sky-200">✦ ${cleanTitle} <em class="not-italic text-amber-300/90">[${classifyCategory(it)} • ${ep} ep.]</em></span>`;
+        })
+        .join("");
+      ticker.innerHTML = `${itemsHtml}${itemsHtml}`;
+    }
+
+    function initInteractiveModules() {
+      const pollContainer = document.getElementById("poll-options");
+      const prefContainer = document.getElementById("pref-chips");
+      const pollChoices = ["Thriller Drammatico", "Poliziesco Giallo", "Fantascienza", "Commedia", "Fantasy & Storico"];
+      const prefChoices = ["Multi-Stagione", "Serie Brevi", "Con Link Attivo", "Da Vedere", "In Visione"];
+
+      let savedPoll = "";
+      let savedPrefs = [];
+      try {
+        savedPoll = localStorage.getItem(STORAGE_KEY_POLL) || "";
+        savedPrefs = JSON.parse(localStorage.getItem(STORAGE_KEY_PREFS) || "[]");
+        const sList = JSON.parse(localStorage.getItem(STORAGE_KEY_SAVED) || "[]");
+        savedIds = new Set(Array.isArray(sList) ? sList : []);
+        readStatuses = JSON.parse(localStorage.getItem(STORAGE_KEY_READ_STATUS) || "{}");
+        recentViews = JSON.parse(localStorage.getItem(STORAGE_KEY_RECENT) || "[]");
+        seriesNotes = JSON.parse(localStorage.getItem(STORAGE_KEY_NOTES) || "{}");
+        gridDensity = localStorage.getItem(STORAGE_KEY_GRID_DENSITY) || "standard";
+      } catch (e) {
+        savedPoll = "";
+        savedPrefs = [];
+        readStatuses = {};
+        recentViews = [];
+      }
+
+      if (pollContainer) {
+        pollContainer.innerHTML = pollChoices.map((choice) => {
+          const active = savedPoll === choice;
+          return `
+            <button type="button" onclick="selectPollOption('${choice.replace(/'/g, "\\'")}')" class="w-full text-left px-3.5 py-2 rounded-xl border text-xs font-bold transition ${
+              active
+                ? "bg-sky-500/25 border-sky-400 text-white"
+                : "bg-slate-900/80 border-slate-800 text-slate-300 hover:border-slate-700"
+            }">
+              <i class="fa-solid ${active ? "fa-circle-check text-amber-300" : "fa-circle text-slate-600"} mr-2"></i>${choice}
+            </button>
+          `;
+        }).join("");
+      }
+
+      if (prefContainer) {
+        prefContainer.innerHTML = prefChoices.map((chip) => {
+          const active = savedPrefs.includes(chip);
+          return `
+            <button type="button" onclick="togglePrefChip('${chip.replace(/'/g, "\\'")}')" class="px-3 py-1.5 rounded-xl border text-xs font-bold transition ${
+              active
+                ? "bg-amber-400/20 border-amber-400 text-amber-200"
+                : "bg-slate-900/80 border-slate-800 text-slate-400 hover:text-white"
+            }">
+              ${chip}
+            </button>
+          `;
+        }).join("");
+      }
+    }
+
+    function selectPollOption(choice) {
+      try {
+        localStorage.setItem(STORAGE_KEY_POLL, choice);
+      } catch (e) {}
+      initInteractiveModules();
+      showToast(`Voto registrato: ${choice}`);
+    }
+
+    function togglePrefChip(chip) {
+      let arr = [];
+      try {
+        arr = JSON.parse(localStorage.getItem(STORAGE_KEY_PREFS) || "[]");
+      } catch (e) {
+        arr = [];
+      }
+      if (!Array.isArray(arr)) arr = [];
+      if (arr.includes(chip)) arr = arr.filter((x) => x !== chip);
+      else arr.push(chip);
+      try {
+        localStorage.setItem(STORAGE_KEY_PREFS, JSON.stringify(arr));
+      } catch (e) {}
+      initInteractiveModules();
+    }
+
+    function registerLinkClick() {
+      linkClicksCount += 1;
+      const el = document.getElementById("link-clicks-count");
+      if (el) el.textContent = String(linkClicksCount);
+    }
+
+    function addRecentView(idx) {
+      const item = catalogData[idx];
+      if (!item) return;
+      const key = getSeriesUniqueKey(item, idx);
+      const cleanTitle = formatSeriesTitle(item);
+      recentViews = recentViews.filter((rv) => rv.key !== key);
+      recentViews.unshift({ key, idx, title: cleanTitle });
+      if (recentViews.length > 8) recentViews.pop();
+      try {
+        localStorage.setItem(STORAGE_KEY_RECENT, JSON.stringify(recentViews));
+      } catch (e) {}
+      renderRecentViewsUI();
+    }
+
+    function renderRecentViewsUI() {
+      const box = document.getElementById("recent-views-container");
+      if (!box) return;
+      if (!recentViews.length) {
+        box.innerHTML = `<span class="text-xs text-slate-500 italic">Nessuna serie consultata in questa sessione.</span>`;
+        return;
+      }
+      box.innerHTML = recentViews.map((rv) => `
+        <button type="button" onclick="openModal(${rv.idx})" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-sky-200 transition truncate max-w-[200px]">
+          <i class="fa-solid fa-clock-rotate-left text-[10px] mr-1.5 text-amber-300"></i>${rv.title}
+        </button>
+      `).join("");
+    }
+
+    function clearRecentViews() {
+      recentViews = [];
+      try {
+        localStorage.removeItem(STORAGE_KEY_RECENT);
+      } catch (e) {}
+      renderRecentViewsUI();
+      showToast("Cronologia consultazioni pulita.");
+    }
+
+    function submitUserRequest() {
+      const input = document.getElementById("request-input");
+      const val = (input?.value || "").trim();
+      if (!val) {
+        showToast("Inserisci prima il testo della segnalazione.");
+        return;
+      }
+      let reqs = [];
+      try {
+        reqs = JSON.parse(localStorage.getItem(STORAGE_KEY_REQUESTS) || "[]");
+      } catch (e) {
+        reqs = [];
+      }
+      reqs.unshift({ text: val, date: new Date().toLocaleDateString("it-IT") });
+      try {
+        localStorage.setItem(STORAGE_KEY_REQUESTS, JSON.stringify(reqs));
+      } catch (e) {}
+      input.value = "";
+      renderUserRequestsUI();
+      showToast("Segnalazione registrata con successo!");
+    }
+
+    function renderUserRequestsUI() {
+      const list = document.getElementById("request-list");
+      if (!list) return;
+      let reqs = [];
+      try {
+        reqs = JSON.parse(localStorage.getItem(STORAGE_KEY_REQUESTS) || "[]");
+      } catch (e) {
+        reqs = [];
+      }
+      if (!reqs.length) {
+        list.innerHTML = `<span class="italic text-slate-500">Nessuna segnalazione inserita.</span>`;
+        return;
+      }
+      list.innerHTML = reqs.map((r, i) => `
+        <div class="flex items-start justify-between gap-2 border-b border-slate-800/60 pb-1.5 pt-1">
+          <div class="min-w-0 flex-1">
+            <span class="text-[10px] text-emerald-300 font-bold">${r.date}:</span>
+            <span class="text-slate-200">${r.text}</span>
+          </div>
+          <button type="button" onclick="sendSingleRequestToTelegram(${i})" class="text-[10px] font-bold text-sky-300 hover:text-sky-200 shrink-0 ml-1" title="Invia su Telegram a @Dream_Team_PeGi">
+            <i class="fa-brands fa-telegram mr-0.5"></i>Invia
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function sendSingleRequestToTelegram(index) {
+      let reqs = [];
+      try {
+        reqs = JSON.parse(localStorage.getItem(STORAGE_KEY_REQUESTS) || "[]");
+      } catch (e) {
+        reqs = [];
+      }
+      const item = reqs[index];
+      if (!item) return;
+      const msg = `Ciao @Dream_Team_PeGi, invio segnalazione dal Catalogo Serie TV PeGi (${item.date}): "${item.text}"`;
+      contactSubscriptionInfo(msg);
+    }
+
+    function exportUserRequests() {
+      let reqs = [];
+      try {
+        reqs = JSON.parse(localStorage.getItem(STORAGE_KEY_REQUESTS) || "[]");
+      } catch (e) {
+        reqs = [];
+      }
+      if (!reqs.length) {
+        showToast("Nessuna segnalazione da esportare.");
+        return;
+      }
+      const lines = [
+        "=========================================",
+        "CATALOGO SERIE TV PEGI - LISTA RICHIESTE E SEGNALAZIONI",
+        `Esportato il: ${new Date().toLocaleString("it-IT")}`,
+        "=========================================",
+        ""
+      ];
+      reqs.forEach((r, idx) => {
+        lines.push(`${idx + 1}. [${r.date}] ${r.text}`);
+      });
+      const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `pegi-tv-segnalazioni-${new Date().toISOString().slice(0, 10)}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast("File segnalazioni esportato!");
+    }
+
+    function updateGlobalReadingUI() {
+      const total = catalogData.length;
+      let readTotal = 0;
+      let inReadingTotal = 0;
+
+      catalogData.forEach((item, idx) => {
+        const key = getSeriesUniqueKey(item, idx);
+        const st = readStatuses[key];
+        if (st === "letto") readTotal += 1;
+        else if (st === "in_lettura") inReadingTotal += 1;
+      });
+
+      const pct = total > 0 ? Math.round((readTotal / total) * 100) : 0;
+      const sumEl = document.getElementById("global-reading-summary");
+      const pctEl = document.getElementById("global-reading-pct");
+      const barEl = document.getElementById("global-reading-bar");
+      const catPill = document.getElementById("catalog-global-reading-pill");
+
+      if (sumEl) {
+        sumEl.textContent = `${readTotal.toLocaleString("it-IT")} viste • ${inReadingTotal.toLocaleString("it-IT")} in visione su ${total.toLocaleString("it-IT")} serie totali`;
+      }
+      if (pctEl) pctEl.textContent = `${pct}%`;
+      if (barEl) barEl.style.width = `${pct}%`;
+      if (catPill) {
+        catPill.textContent = `Globale: ${readTotal.toLocaleString("it-IT")} viste • ${inReadingTotal.toLocaleString("it-IT")} in visione (${pct}%)`;
+      }
+    }
+
+    function renderContinueReadingUI() {
+      updateGlobalReadingUI();
+      const box = document.getElementById("continue-reading-container");
+      const countEl = document.getElementById("continue-reading-count");
+      if (!box) return;
+
+      const inReadingList = [];
+      catalogData.forEach((item, idx) => {
+        const key = getSeriesUniqueKey(item, idx);
+        if (readStatuses[key] === "in_lettura") {
+          inReadingList.push({ idx, title: formatSeriesTitle(item) });
+        }
+      });
+
+      if (countEl) {
+        countEl.textContent = `${inReadingList.length} ${inReadingList.length === 1 ? "serie" : "serie"} in visione`;
+      }
+
+      if (!inReadingList.length) {
+        box.innerHTML = `<span class="text-xs text-slate-500 italic">Nessuna serie segnata come "In visione".</span>`;
+        return;
+      }
+
+      box.innerHTML = inReadingList.slice(0, 10).map((entry) => `
+        <button type="button" onclick="openModal(${entry.idx})" class="px-3 py-1.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-xs font-bold text-amber-200 transition truncate max-w-[220px]">
+          <i class="fa-solid fa-tv text-[10px] mr-1.5 text-amber-300"></i>${entry.title}
+        </button>
+      `).join("");
+    }
+
+    function setGridDensity(mode) {
+      gridDensity = mode === "compact" ? "compact" : "standard";
+      try {
+        localStorage.setItem(STORAGE_KEY_GRID_DENSITY, gridDensity);
+      } catch (e) {}
+
+      const stdBtn = document.getElementById("grid-mode-standard");
+      const cmpBtn = document.getElementById("grid-mode-compact");
+      const gridEl = document.getElementById("catalog-grid");
+
+      if (stdBtn && cmpBtn) {
+        if (gridDensity === "compact") {
+          cmpBtn.className = "px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition";
+          stdBtn.className = "px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition";
+        } else {
+          stdBtn.className = "px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition";
+          cmpBtn.className = "px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition";
+        }
+      }
+
+      if (gridEl) {
+        gridEl.className = gridDensity === "compact"
+          ? "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"
+          : "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4";
+      }
+    }
+
+    function applyQuickChip(chip) {
+      activeQuickChip = chip || "all";
+      const readSel = document.getElementById("read-filter");
+      const linkSel = document.getElementById("link-filter");
+
+      if (chip === "all") {
+        if (readSel) readSel.value = "all";
+        if (linkSel) linkSel.value = "all";
+      } else if (chip === "with-link") {
+        if (linkSel) linkSel.value = "with-link";
+      } else if (chip === "no-link") {
+        if (linkSel) linkSel.value = "no-link";
+      } else if (chip === "in_lettura" || chip === "letto") {
+        if (readSel) readSel.value = chip;
+      }
+
+      syncQuickChipsUI();
+      applyFilters();
+    }
+
+    function syncQuickChipsUI() {
+      const container = document.getElementById("quick-filter-chips");
+      if (!container) return;
+      container.querySelectorAll("button[data-qchip]").forEach((btn) => {
+        const isActive = btn.getAttribute("data-qchip") === activeQuickChip;
+        btn.className = isActive
+          ? "px-3 py-1.5 rounded-xl bg-sky-500/20 border border-sky-400/45 text-sky-200 font-bold transition"
+          : "px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-sky-400/40 hover:text-white font-bold transition";
+      });
+    }
+
+    function saveModalSeriesNote(event) {
+      if (activeModalIndex === null) return;
+      const item = catalogData[activeModalIndex];
+      if (!item) return;
+      const key = getSeriesUniqueKey(item, activeModalIndex);
+      const val = String(event?.target?.value || "");
+      if (val.trim()) seriesNotes[key] = val;
+      else delete seriesNotes[key];
+      try {
+        localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(seriesNotes));
+      } catch (e) {}
+    }
+
+    function showHome() {
+      document.getElementById("home-view").style.display = "block";
+      document.getElementById("catalog-view").style.display = "none";
+    }
+
+    function openDirectCatalog(category) {
+      currentCategory = category || "tutti";
+      document.getElementById("home-view").style.display = "none";
+      document.getElementById("catalog-view").style.display = "flex";
+
+      const secSel = document.getElementById("section-filter");
+      if (secSel) secSel.value = currentCategory;
+
+      const label = getCategoryLabel(currentCategory);
+      document.getElementById("catalog-header-scope").textContent = currentCategory === "tutti" ? "Catalogo Completo" : "Macro Sezione";
+      document.getElementById("catalog-header-title").textContent = label;
+
+      updateSavedFilterButtonUI();
+      syncQuickChipsUI();
+      applyFilters();
+    }
+
+    function handleSectionFilterChange() {
+      const sel = document.getElementById("section-filter");
+      currentCategory = sel ? sel.value : "tutti";
+      applyFilters();
+    }
+
+    function toggleSavedFilter() {
+      onlySavedFilter = !onlySavedFilter;
+      updateSavedFilterButtonUI();
+      applyFilters();
+    }
+
+    function updateSavedFilterButtonUI() {
+      const btn = document.getElementById("saved-filter-btn");
+      if (!btn) return;
+      if (onlySavedFilter) {
+        btn.className = "px-3 py-2 rounded-xl bg-amber-400/20 border border-amber-400 text-xs font-bold text-amber-200 transition";
+        btn.innerHTML = `<i class="fa-solid fa-star"></i>`;
+      } else {
+        btn.className = "px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-300 transition";
+        btn.innerHTML = `<i class="fa-regular fa-star"></i>`;
+      }
+    }
+
+    function resetFilters() {
+      onlySavedFilter = false;
+      activeQuickChip = "all";
+      document.getElementById("search-input").value = "";
+      document.getElementById("section-filter").value = currentCategory;
+      document.getElementById("read-filter").value = "all";
+      document.getElementById("link-filter").value = "all";
+      document.getElementById("sort-select").value = "az";
+      updateSavedFilterButtonUI();
+      syncQuickChipsUI();
+      applyFilters();
+    }
+
+    function normalizeSeriesLookupTitle(rawTitle) {
+      return formatSeriesTitle({ title: rawTitle })
+        .replace(/\([^()]*stagion[ei][^()]*\)/gi, "")
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}]+/gu, " ")
+        .trim();
+    }
+
+    function findCrossSectionHomonyms(queryText, scopedCategory = "tutti") {
+      const q = String(queryText || "").trim().toLowerCase();
+      if (!q || q.length < 2) return null;
+
+      const allMatches = catalogData
+        .map((item, idx) => {
+          const title = formatSeriesTitle(item);
+          const sMeta = parseSeasonsMeta(item);
+          const epNum = parseEpisodesCount(item);
+          const catSlug = classifyCategory(item);
+          const catLabel = getCategoryLabel(catSlug);
+          const hay = `${title} ${sMeta.label} ${catLabel}`.toLowerCase();
+          return { item, idx, title, seasonsLabel: sMeta.label, episodes: epNum, catSlug, catLabel, hay };
+        })
+        .filter((m) => m.hay.includes(q));
+
+      if (!allMatches.length) return null;
+
+      const byCategory = new Map();
+      allMatches.forEach((m) => {
+        if (!byCategory.has(m.catSlug)) {
+          byCategory.set(m.catSlug, { catSlug: m.catSlug, catLabel: m.catLabel, items: [] });
+        }
+        byCategory.get(m.catSlug).items.push(m);
+      });
+
+      const byNormTitle = new Map();
+      allMatches.forEach((m) => {
+        const norm = normalizeSeriesLookupTitle(m.title) || m.title.toLowerCase();
+        if (!byNormTitle.has(norm)) byNormTitle.set(norm, new Set());
+        byNormTitle.get(norm).add(m.catSlug);
+      });
+
+      const hasDuplicateTitleAcrossSections = Array.from(byNormTitle.values()).some((setCats) => setCats.size > 1);
+      const hasMultipleSections = byCategory.size > 1;
+      const hasOutsideScopedSection =
+        scopedCategory &&
+        scopedCategory !== "tutti" &&
+        Array.from(byCategory.keys()).some((c) => c !== scopedCategory);
+
+      if (!hasDuplicateTitleAcrossSections && !hasMultipleSections && !hasOutsideScopedSection) {
+        return null;
+      }
+
+      return {
+        query: queryText.trim(),
+        totalMatches: allMatches.length,
+        hasDuplicateTitleAcrossSections,
+        hasMultipleSections,
+        hasOutsideScopedSection,
+        sections: Array.from(byCategory.values())
+      };
+    }
+
+    function openHomonymPopup(report) {
+      if (!report || !report.sections || !report.sections.length) return;
+      lastHomonymReport = report;
+
+      const modal = document.getElementById("homonym-modal");
+      const titleEl = document.getElementById("homonym-modal-title");
+      const summaryEl = document.getElementById("homonym-modal-summary");
+      const groupsEl = document.getElementById("homonym-modal-groups");
+      if (!modal || !titleEl || !summaryEl || !groupsEl) return;
+
+      titleEl.textContent = `Risultati per "${report.query}" in ${report.sections.length} macro sezioni`;
+      summaryEl.innerHTML = `Ho rilevato corrispondenze per <strong class="text-sky-300">"${report.query}"</strong> in <strong class="text-amber-300">${report.sections.length} macro sezioni</strong>. Scegli direttamente la sezione o la singola serie qui sotto:`;
+
+      groupsEl.innerHTML = report.sections.map((sec) => {
+        const sampleRows = sec.items.slice(0, 6).map((entry) => `
+          <div class="flex items-center justify-between gap-2 py-1.5 px-2.5 rounded-xl bg-slate-950/75 border border-slate-800/90">
+            <div class="min-w-0">
+              <div class="font-bold text-white truncate">${entry.title}</div>
+              <div class="text-[11px] text-slate-400 truncate">${entry.seasonsLabel} • ${entry.episodes} episodi</div>
+            </div>
+            <button type="button" onclick="closeHomonymModal(); openModal(${entry.idx});" class="px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-[11px] font-bold text-sky-200 shrink-0 transition">
+              Apri
+            </button>
+          </div>
+        `).join("");
+
+        return `
+          <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-3.5 space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-xl bg-amber-400/15 border border-amber-400/40 text-xs font-black text-amber-200">
+                <i class="fa-solid fa-folder-open mr-1.5"></i>${sec.catLabel} (${sec.items.length})
+              </span>
+              <button type="button" onclick="closeHomonymModal(); jumpToSectionWithQuery('${sec.catSlug.replace(/'/g, "\\'")}', '${report.query.replace(/'/g, "\\'")}');" class="px-3 py-1 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-[11px] font-extrabold text-emerald-200 transition">
+                Vai in ${sec.catLabel} <i class="fa-solid fa-arrow-right ml-1"></i>
+              </button>
+            </div>
+            <div class="space-y-1.5">${sampleRows}</div>
+          </div>
+        `;
+      }).join("");
+
+      modal.style.display = "flex";
+    }
+
+    function closeHomonymModal() {
+      const modal = document.getElementById("homonym-modal");
+      if (modal) modal.style.display = "none";
+    }
+
+    function openHomonymPopupFromBanner() {
+      if (lastHomonymReport) openHomonymPopup(lastHomonymReport);
+    }
+
+    function jumpToSectionWithQuery(catSlug, queryStr) {
+      currentCategory = catSlug || "tutti";
+      document.getElementById("home-view").style.display = "none";
+      document.getElementById("catalog-view").style.display = "flex";
+
+      const secSel = document.getElementById("section-filter");
+      if (secSel) secSel.value = currentCategory;
+      const searchInput = document.getElementById("search-input");
+      if (searchInput) searchInput.value = queryStr || "";
+      updateSavedFilterButtonUI();
+      syncQuickChipsUI();
+      applyFilters();
+    }
+
+    function clearHomeSearch() {
+      const inp = document.getElementById("home-search-input");
+      if (inp) inp.value = "";
+      shownHomonymSignature = "";
+      handleHomeSearchInput();
+    }
+
+    function clearCatalogSearch() {
+      const inp = document.getElementById("search-input");
+      if (inp) inp.value = "";
+      shownHomonymSignature = "";
+      applyFilters();
+    }
+
+    function handleHomeSearchInput() {
+      const rawQ = document.getElementById("home-search-input")?.value || "";
+      const q = rawQ.trim().toLowerCase();
+      const clearBtn = document.getElementById("home-search-clear");
+      const resultsBox = document.getElementById("home-search-results");
+      const listBox = document.getElementById("home-search-list");
+      const countEl = document.getElementById("home-search-count");
+      const secPill = document.getElementById("home-search-sections-pill");
+      const banner = document.getElementById("home-homonym-banner");
+      const bannerTitle = document.getElementById("home-homonym-title");
+      const bannerDesc = document.getElementById("home-homonym-desc");
+      const bannerChips = document.getElementById("home-homonym-chips");
+
+      if (clearBtn) clearBtn.classList.toggle("hidden", !rawQ);
+
+      if (!q || q.length < 2) {
+        if (resultsBox) resultsBox.classList.add("hidden");
+        if (banner) banner.classList.add("hidden");
+        return;
+      }
+
+      const matches = catalogData
+        .map((item, idx) => ({ item, idx }))
+        .filter(({ item }) => {
+          const title = formatSeriesTitle(item);
+          const sMeta = parseSeasonsMeta(item);
+          const catSlug = classifyCategory(item);
+          const catLabel = getCategoryLabel(catSlug);
+          const hay = `${title} ${sMeta.label} ${catLabel}`.toLowerCase();
+          return hay.includes(q);
+        });
+
+      const report = findCrossSectionHomonyms(rawQ, "tutti");
+      if (report && banner && bannerTitle && bannerDesc && bannerChips) {
+        lastHomonymReport = report;
+        banner.classList.remove("hidden");
+        bannerTitle.textContent = report.hasDuplicateTitleAcrossSections
+          ? `Attenzione: "${report.query}" compare con nome simile/uguale in ${report.sections.length} macro sezioni!`
+          : `"${report.query}" è presente in ${report.sections.length} macro sezioni diverse`;
+        bannerDesc.textContent = "Posizioni trovate: " + report.sections.map((s) => `${s.catLabel} (${s.items.length})`).join(" • ");
+        bannerChips.innerHTML = report.sections.map((s) => `
+          <button type="button" onclick="jumpToSectionWithQuery('${s.catSlug.replace(/'/g, "\\'")}', '${report.query.replace(/'/g, "\\'")}');" class="px-2.5 py-1 rounded-xl bg-slate-950/85 hover:bg-slate-900 border border-amber-300/40 text-[11px] font-bold text-amber-200 transition">
+            ${s.catLabel} (${s.items.length})
+          </button>
+        `).join("");
+
+        const sig = `home:${q}:${report.sections.map((s) => `${s.catSlug}:${s.items.length}`).join("|")}`;
+        if (report.hasDuplicateTitleAcrossSections && shownHomonymSignature !== sig) {
+          shownHomonymSignature = sig;
+          openHomonymPopup(report);
+        }
+      } else if (banner) {
+        banner.classList.add("hidden");
+      }
+
+      if (resultsBox && listBox && countEl && secPill) {
+        resultsBox.classList.remove("hidden");
+        countEl.textContent = `${matches.length.toLocaleString("it-IT")} ${matches.length === 1 ? "risultato trovato" : "risultati trovati"}`;
+        const distinctCats = Array.from(new Set(matches.map(({ item }) => getCategoryLabel(classifyCategory(item)))));
+        secPill.textContent = distinctCats.length ? `Sezioni: ${distinctCats.join(", ")}` : "";
+
+        if (!matches.length) {
+          listBox.innerHTML = `<div class="col-span-full text-xs text-slate-400 py-3">Nessuna serie trovata per "${rawQ.trim()}".</div>`;
+        } else {
+          listBox.innerHTML = matches.slice(0, 12).map(({ item, idx }) => {
+            const title = formatSeriesTitle(item);
+            const catLabel = getCategoryLabel(classifyCategory(item));
+            const sMeta = parseSeasonsMeta(item);
+            const epNum = parseEpisodesCount(item);
+            return `
+              <button type="button" onclick="openModal(${idx})" class="text-left p-3 rounded-2xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-sky-400/50 transition space-y-1">
+                <div class="text-[10px] font-black uppercase tracking-wider text-amber-300 truncate">${catLabel}</div>
+                <div class="text-xs font-extrabold text-white truncate">${title}</div>
+                <div class="text-[11px] text-slate-400 truncate">${sMeta.label} • ${epNum} ep.</div>
+              </button>
+            `;
+          }).join("");
+        }
+      }
+    }
+
+    function runHomeGlobalSearch() {
+      const rawQ = document.getElementById("home-search-input")?.value || "";
+      const q = rawQ.trim();
+      if (!q) {
+        openDirectCatalog("tutti");
+        return;
+      }
+      const report = findCrossSectionHomonyms(q, "tutti");
+      if (report && report.hasDuplicateTitleAcrossSections) {
+        openHomonymPopup(report);
+      }
+      jumpToSectionWithQuery("tutti", q);
+    }
+
+    function applyFilters() {
+      const rawQ = document.getElementById("search-input")?.value || "";
+      const q = rawQ.trim().toLowerCase();
+      const catClearBtn = document.getElementById("catalog-search-clear");
+      if (catClearBtn) catClearBtn.classList.toggle("hidden", !rawQ);
+
+      const secSelVal = document.getElementById("section-filter")?.value || currentCategory || "tutti";
+      const readVal = document.getElementById("read-filter")?.value || "all";
+      const linkVal = document.getElementById("link-filter")?.value || "all";
+      const sortVal = document.getElementById("sort-select")?.value || "az";
+
+      let list = catalogData.map((item, idx) => ({ item, idx }));
+
+      if (!q && secSelVal && secSelVal !== "tutti") {
+        list = list.filter(({ item }) => classifyCategory(item) === secSelVal);
+      }
+
+      if (onlySavedFilter) {
+        list = list.filter(({ item, idx }) => savedIds.has(getSeriesUniqueKey(item, idx)));
+      }
+
+      if (activeQuickChip === "multi-season") {
+        list = list.filter(({ item }) => parseSeasonsMeta(item).count > 1);
+      }
+
+      if (readVal !== "all") {
+        list = list.filter(({ item, idx }) => {
+          const key = getSeriesUniqueKey(item, idx);
+          const st = readStatuses[key] || "da_leggere";
+          return st === readVal;
+        });
+      }
+
+      if (linkVal === "with-link") {
+        list = list.filter(({ item }) => Boolean(getSeriesLink(item)));
+      } else if (linkVal === "no-link") {
+        list = list.filter(({ item }) => !Boolean(getSeriesLink(item)));
+      }
+
+      if (q) {
+        list = list.filter(({ item }) => {
+          const cleanTitle = formatSeriesTitle(item);
+          const sMeta = parseSeasonsMeta(item);
+          const catLabel = getCategoryLabel(classifyCategory(item));
+          const hay = `${cleanTitle} ${sMeta.label} ${catLabel}`.toLowerCase();
+          return hay.includes(q);
+        });
+      }
+
+      list.sort((a, b) => {
+        if (sortVal === "ep-desc") return parseEpisodesCount(b.item) - parseEpisodesCount(a.item);
+        if (sortVal === "seasons-desc") return parseSeasonsMeta(b.item).count - parseSeasonsMeta(a.item).count;
+        const tA = formatSeriesTitle(a.item);
+        const tB = formatSeriesTitle(b.item);
+        return sortVal === "za" ? tB.localeCompare(tA, "it") : tA.localeCompare(tB, "it");
+      });
+
+      const headerScopeEl = document.getElementById("catalog-header-scope");
+      const headerTitleEl = document.getElementById("catalog-header-title");
+      if (q) {
+        if (headerScopeEl) headerScopeEl.textContent = "Ricerca Globale";
+        if (headerTitleEl) headerTitleEl.textContent = `Risultati per "${document.getElementById("search-input").value.trim()}"`;
+      } else {
+        if (headerScopeEl) headerScopeEl.textContent = secSelVal === "tutti" ? "Catalogo Completo" : "Macro Sezione";
+        if (headerTitleEl) headerTitleEl.textContent = getCategoryLabel(secSelVal);
+      }
+
+      document.getElementById("count-badge").textContent = list.length.toLocaleString("it-IT");
+
+      const totalEpisodesFiltered = list.reduce((sum, { item }) => sum + parseEpisodesCount(item), 0);
+      const totalSeasonsFiltered = list.reduce((sum, { item }) => sum + parseSeasonsMeta(item).count, 0);
+
+      document.getElementById("catalog-header-series").innerHTML = `<i class="fa-solid fa-layer-group mr-1.5 text-sky-300"></i>${list.length.toLocaleString("it-IT")} serie`;
+      document.getElementById("catalog-header-seasons").innerHTML = `<i class="fa-solid fa-clapperboard mr-1.5 text-sky-300"></i>${totalSeasonsFiltered.toLocaleString("it-IT")} stagioni`;
+      document.getElementById("catalog-header-episodes").innerHTML = `<i class="fa-solid fa-film mr-1.5 text-amber-300"></i>${totalEpisodesFiltered.toLocaleString("it-IT")} episodi`;
+
+      const totalCount = list.length;
+      const readCount = list.filter(({ item, idx }) => readStatuses[getSeriesUniqueKey(item, idx)] === "letto").length;
+      const perc = totalCount > 0 ? Math.round((readCount / totalCount) * 100) : 0;
+
+      const pBar = document.getElementById("catalog-progress-bar");
+      const pTxt = document.getElementById("catalog-progress-text");
+      if (pBar) pBar.style.width = `${perc}%`;
+      if (pTxt) pTxt.textContent = `${perc}% (${readCount}/${totalCount} viste)`;
+      updateGlobalReadingUI();
+
+      const catBanner = document.getElementById("catalog-homonym-banner");
+      const catBannerTitle = document.getElementById("catalog-homonym-title");
+      const catBannerDesc = document.getElementById("catalog-homonym-desc");
+      const catBannerChips = document.getElementById("catalog-homonym-chips");
+
+      if (q && q.length >= 2) {
+        const report = findCrossSectionHomonyms(rawQ, secSelVal);
+        if (report && catBanner && catBannerTitle && catBannerDesc && catBannerChips) {
+          lastHomonymReport = report;
+          catBanner.classList.remove("hidden");
+          catBannerTitle.textContent = `"${report.query}" presente in ${report.sections.length} macro sezioni`;
+          catBannerDesc.textContent = "Dove si trova: " + report.sections.map((s) => `${s.catLabel} (${s.items.length})`).join(" • ");
+          catBannerChips.innerHTML = report.sections.map((s) => `
+            <button type="button" onclick="jumpToSectionWithQuery('${s.catSlug.replace(/'/g, "\\'")}', '${report.query.replace(/'/g, "\\'")}');" class="px-2.5 py-1 rounded-xl bg-slate-950/85 hover:bg-slate-900 border border-amber-300/40 text-[11px] font-bold text-amber-200 transition">
+              ${s.catLabel} (${s.items.length})
+            </button>
+          `).join("");
+        } else if (catBanner) {
+          catBanner.classList.add("hidden");
+        }
+      } else if (catBanner) {
+        catBanner.classList.add("hidden");
+      }
+
+      renderCatalogGrid(list);
+    }
+
+    function renderCatalogGrid(entries) {
+      const grid = document.getElementById("catalog-grid");
+      if (!grid) return;
+      setGridDensity(gridDensity);
+
+      if (!entries.length) {
+        grid.innerHTML = `
+          <div class="col-span-full pegi-futuristic-frame rounded-2xl p-8 text-center text-slate-400 text-sm">
+            Nessuna serie TV corrisponde ai filtri selezionati.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = entries.map(({ item, idx }) => {
+        const cleanTitle = formatSeriesTitle(item);
+        const catSlug = classifyCategory(item);
+        const catLabel = getCategoryLabel(catSlug);
+        const cover = resolveCoverUrl(item, idx);
+        const fallback = getFallbackCover(catSlug, cleanTitle);
+        const sMeta = parseSeasonsMeta(item);
+        const epNum = parseEpisodesCount(item);
+        const linkUrl = getSeriesLink(item);
+        const hasLink = Boolean(linkUrl);
+
+        const key = getSeriesUniqueKey(item, idx);
+        const currentRead = readStatuses[key] || "da_leggere";
+        const readBadges = {
+          da_leggere: `<span class="px-2 py-0.5 rounded-lg bg-slate-800 text-slate-400 text-[10px] font-bold">📌 Da vedere</span>`,
+          in_lettura: `<span class="px-2 py-0.5 rounded-lg bg-sky-500/20 border border-sky-400/40 text-sky-300 text-[10px] font-black">📺 In visione</span>`,
+          letto: `<span class="px-2 py-0.5 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-black">✅ Vista</span>`
+        };
+
+        const isSaved = savedIds.has(key);
+
+        return `
+          <article class="pegi-futuristic-frame rounded-2xl overflow-hidden flex flex-col justify-between hover:border-sky-300/70 transition">
+            <div>
+              <div onclick="openModal(${idx})" class="cursor-pointer relative aspect-[3/4] bg-slate-900 overflow-hidden">
+                <img
+                  src="${cover}"
+                  alt="${cleanTitle.replace(/"/g, "&quot;")}"
+                  loading="lazy"
+                  data-cover-idx="0"
+                  data-cover-queue="${encodeURIComponent(JSON.stringify(buildLocandinaCandidates(item, idx)))}"
+                  onerror="applyCoverImageFallback(this, null, '${fallback}');"
+                  class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                />
+                <button
+                  type="button"
+                  onclick="event.stopPropagation(); toggleSaveSeries(${idx})"
+                  aria-label="Salva serie"
+                  class="absolute top-2.5 right-2.5 w-8 h-8 rounded-xl bg-slate-950/80 border border-slate-700 flex items-center justify-center ${isSaved ? "text-amber-300" : "text-slate-400 hover:text-amber-200"} transition"
+                >
+                  <i class="${isSaved ? "fa-solid" : "fa-regular"} fa-star text-xs"></i>
+                </button>
+                <div class="absolute bottom-2 left-2 flex gap-1">
+                  ${readBadges[currentRead] || readBadges.da_leggere}
+                </div>
+              </div>
+
+              <div class="p-3.5 space-y-2">
+                <div class="flex items-center justify-between gap-1.5 flex-wrap">
+                  <span class="px-2 py-0.5 rounded-md bg-indigo-500/15 border border-indigo-400/30 text-[10px] font-bold text-indigo-200 truncate max-w-[160px]" title="Macro Sezione: ${catLabel}">
+                    ${catLabel}
+                  </span>
+                  ${
+                    hasLink
+                      ? `<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/30 text-[10px] font-extrabold text-emerald-300"><i class="fa-solid fa-circle-check mr-1"></i>Link attivo</span>`
+                      : `<span class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-[10px] font-semibold text-slate-400"><i class="fa-solid fa-link-slash mr-1"></i>No link</span>`
+                  }
+                </div>
+
+                <div class="flex items-center justify-between gap-2 text-[11px]">
+                  <span class="font-bold text-sky-200">${sMeta.label}</span>
+                  <span class="font-extrabold text-amber-300"><i class="fa-solid fa-film mr-1 text-[10px]"></i>${epNum.toLocaleString("it-IT")} episodi</span>
+                </div>
+
+                <h4 onclick="openModal(${idx})" class="cursor-pointer pegi-series-title line-clamp-2">
+                  ${cleanTitle}
+                </h4>
+              </div>
+            </div>
+
+            <div class="px-3.5 pb-3.5 pt-1">
+              ${
+                hasLink
+                  ? `<a href="${linkUrl}" target="_blank" rel="noopener noreferrer" onclick="registerLinkClick(); addRecentView(${idx});" class="w-full py-2 px-3 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-xs font-extrabold text-sky-200 flex items-center justify-center gap-1.5 transition">
+                      <i class="fa-brands fa-telegram"></i>Apri Canale (Link Attivo)
+                    </a>`
+                  : `<span class="w-full py-2 px-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs font-semibold text-slate-500 flex items-center justify-center gap-1.5">
+                      <i class="fa-solid fa-link-slash"></i>Link non attivo
+                    </span>`
+              }
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function toggleSaveSeries(idx) {
+      const item = catalogData[idx];
+      if (!item) return;
+      const key = getSeriesUniqueKey(item, idx);
+      if (savedIds.has(key)) {
+        savedIds.delete(key);
+        showToast("Rimossa dalle serie salvate.");
+      } else {
+        savedIds.add(key);
+        showToast("Aggiunta alle serie salvate.");
+      }
+      try {
+        localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify(Array.from(savedIds)));
+      } catch (e) {}
+      applyFilters();
+    }
+
+    function openModal(idx) {
+      const item = catalogData[idx];
+      if (!item) return;
+      activeModalIndex = idx;
+      addRecentView(idx);
+
+      const cleanTitle = formatSeriesTitle(item);
+      const catSlug = classifyCategory(item);
+      const sMeta = parseSeasonsMeta(item);
+      const epNum = parseEpisodesCount(item);
+      const linkUrl = getSeriesLink(item);
+
+      document.getElementById("modal-title").textContent = cleanTitle;
+      const imgEl = document.getElementById("modal-cover");
+      const fallback = getFallbackCover(catSlug, cleanTitle);
+      const modalCandidates = buildLocandinaCandidates(item, idx);
+      imgEl.dataset.coverIdx = "0";
+      imgEl.dataset.coverQueue = JSON.stringify(modalCandidates);
+      imgEl.onerror = function () {
+        applyCoverImageFallback(this, item, fallback);
+      };
+      imgEl.src = modalCandidates.length > 0 ? modalCandidates[0] : fallback;
+
+      document.getElementById("modal-badges").innerHTML = `
+        <span class="px-2.5 py-1 rounded-xl bg-sky-500/15 border border-sky-400/35 text-sky-200 text-xs font-bold">
+          ${getCategoryLabel(catSlug)}
+        </span>
+        <span class="px-2.5 py-1 rounded-xl bg-amber-400/20 border border-amber-400/40 text-amber-200 text-xs font-bold">
+          ${sMeta.label} • ${epNum} episodi
+        </span>
+      `;
+
+      document.getElementById("modal-category").textContent = getCategoryLabel(catSlug);
+      document.getElementById("modal-seasons").textContent = sMeta.label;
+      document.getElementById("modal-episodes").textContent = epNum.toLocaleString("it-IT");
+      document.getElementById("modal-sheet").textContent = item.sheet || item.file_origine || "SERIE TV.xlsm";
+
+      const key = getSeriesUniqueKey(item, idx);
+      const readSelect = document.getElementById("modal-read-select");
+      if (readSelect) readSelect.value = readStatuses[key] || "da_leggere";
+      const noteEl = document.getElementById("modal-series-note");
+      if (noteEl) noteEl.value = seriesNotes[key] || "";
+
+      const saveBtn = document.getElementById("modal-save-btn");
+      const updateSaveBtnText = () => {
+        const active = savedIds.has(key);
+        saveBtn.innerHTML = `<i class="${active ? "fa-solid" : "fa-regular"} fa-star mr-1.5"></i>${active ? "Salvata" : "Salva"}`;
+      };
+      updateSaveBtnText();
+      saveBtn.onclick = () => {
+        toggleSaveSeries(idx);
+        updateSaveBtnText();
+      };
+
+      const linkEl = document.getElementById("modal-link");
+      if (linkUrl) {
+        linkEl.href = linkUrl;
+        linkEl.classList.remove("opacity-40", "pointer-events-none");
+        linkEl.onclick = () => {
+          registerLinkClick();
+          addRecentView(idx);
+        };
+      } else {
+        linkEl.href = "#";
+        linkEl.classList.add("opacity-40", "pointer-events-none");
+      }
+
+      document.getElementById("detail-modal").style.display = "flex";
+    }
+
+    function changeModalReadStatus(event) {
+      if (activeModalIndex === null) return;
+      const item = catalogData[activeModalIndex];
+      if (!item) return;
+      const key = getSeriesUniqueKey(item, activeModalIndex);
+      readStatuses[key] = event.target.value;
+      try {
+        localStorage.setItem(STORAGE_KEY_READ_STATUS, JSON.stringify(readStatuses));
+      } catch (e) {}
+      renderContinueReadingUI();
+      showToast("Stato visione aggiornato!");
+      applyFilters();
+    }
+
+    function closeModal() {
+      document.getElementById("detail-modal").style.display = "none";
+      activeModalIndex = null;
+    }
+
+    function copyModalSeriesData() {
+      if (activeModalIndex === null) return;
+      const item = catalogData[activeModalIndex];
+      if (!item) return;
+      const key = getSeriesUniqueKey(item, activeModalIndex);
+      const stVisione = readStatuses[key] || "da_leggere";
+      const cleanTitle = formatSeriesTitle(item);
+      const sMeta = parseSeasonsMeta(item);
+      const epNum = parseEpisodesCount(item);
+      const dataText = `📺 SERIE TV PEGI - SCHEDA SERIE
+• Titolo: ${cleanTitle}
+• Macro Sezione: ${classifyCategory(item)}
+• Stagioni: ${sMeta.label}
+• Episodi: ${epNum}
+• Mio Stato Visione: ${stVisione.replace("_", " ").toUpperCase()}
+• Link: ${getSeriesLink(item) || "N/D"}`;
+
+      navigator.clipboard.writeText(dataText).then(() => {
+        showToast("Scheda serie copiata negli appunti!");
+      }).catch(() => {
+        showToast("Errore durante la copia.");
+      });
+    }
+
+    function openRandomSeries() {
+      if (!catalogData.length) {
+        showToast("Nessuna serie disponibile nel catalogo.");
+        return;
+      }
+      const randomIdx = Math.floor(Math.random() * catalogData.length);
+      openModal(randomIdx);
+    }
+
+    function handleJsonUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(String(e.target?.result || "[]"));
+          const list = Array.isArray(parsed) ? parsed : (parsed.items || parsed.data || []);
+          if (!Array.isArray(list)) {
+            showToast("Il file JSON non contiene una lista di serie valida.");
+            return;
+          }
+          catalogData = list;
+          updateStatsAndCounts();
+          showToast(`Caricate ${catalogData.length.toLocaleString("it-IT")} serie da ${file.name}.`);
+          if (document.getElementById("catalog-view").style.display !== "none") {
+            applyFilters();
+          }
+        } catch (err) {
+          showToast("Errore durante la lettura del file JSON.");
+        }
+      };
+      reader.readAsText(file, "utf-8");
+      event.target.value = "";
+    }
+
+    async function loadInitialCatalog() {
+      pushDiagnosticLog("INFO", "CATALOGO", "Avvio caricamento catalogo_serie.json...");
+      try {
+        const res = await fetch("catalogo_serie.json", { cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            catalogData = data;
+            pushDiagnosticLog("INFO", "CATALOGO", `Caricate ${data.length} serie da catalogo_serie.json`);
+            updateStatsAndCounts();
+            return;
+          }
+        }
+        pushDiagnosticLog("WARN", "CATALOGO", "catalogo_serie.json non disponibile o vuoto; uso FALLBACK_CATALOG");
+      } catch (err) {
+        pushDiagnosticLog("ERROR", "CATALOGO", `Errore fetch catalogo_serie.json: ${err?.message || err}`, {
+          protocol: window.location.protocol
+        });
+      }
+
+      catalogData = FALLBACK_CATALOG;
+      updateStatsAndCounts();
+    }
+
+    window.addEventListener("DOMContentLoaded", async () => {
+      initInteractiveModules();
+      setGridDensity(gridDensity);
+      await loadInitialCatalog();
+
+      if (sessionStorage.getItem(STORAGE_KEY_UNLOCKED) === "1") {
+        showApp();
+      } else {
+        document.getElementById("lock-screen").style.display = "flex";
+        document.getElementById("app-shell").style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
