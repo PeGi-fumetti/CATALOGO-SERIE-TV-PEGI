@@ -400,11 +400,16 @@
 
         <!-- 10 MACRO SEZIONI (LIVELLO 1 -> LIVELLO 2) -->
         <div class="space-y-3">
-          <div class="flex items-center justify-between">
-            <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
-              <i class="fa-solid fa-layer-group text-sky-400"></i>10 Macro Sezioni del Catalogo
-            </h3>
-            <span class="text-xs text-slate-400">Seleziona una macro sezione per aprire direttamente le serie</span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+                <i class="fa-solid fa-layer-group text-sky-400"></i>Esplora per Macro Sezione
+              </h3>
+              <p class="text-xs text-slate-400">10 aree tematiche dedicate per accedere subito alle serie</p>
+            </div>
+            <button type="button" onclick="updateStatsAndCounts(); showToast('Locandine casuali aggiornate!');" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-sky-300 transition">
+              <i class="fa-solid fa-dice mr-1.5 text-amber-300"></i>Nuove Locandine Random
+            </button>
           </div>
 
           <div id="macro-sections-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
@@ -439,9 +444,9 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
             <h4 class="text-xs font-black uppercase tracking-wider text-sky-300">
-              <i class="fa-solid fa-square-poll-vertical mr-1.5"></i>Sondaggio Sezione Preferita
+              <i class="fa-solid fa-square-poll-vertical mr-1.5"></i>Sondaggio Macro Sezione Preferita
             </h4>
-            <div id="poll-options" class="space-y-1.5"></div>
+            <div id="poll-options" class="space-y-1.5 max-h-64 overflow-y-auto pr-1"></div>
           </div>
 
           <div class="pegi-futuristic-frame rounded-2xl p-4 space-y-3">
@@ -498,7 +503,7 @@
               <div class="space-y-1">
                 <div class="flex flex-wrap items-center gap-2 text-xs">
                   <button type="button" onclick="showHome()" class="font-bold text-sky-300 hover:text-sky-200 inline-flex items-center gap-1">
-                    <i class="fa-solid fa-arrow-left"></i>Torna alle 10 Macro Sezioni
+                    <i class="fa-solid fa-arrow-left"></i>Torna alle Macro Sezioni
                   </button>
                   <span class="text-slate-600">/</span>
                   <span id="catalog-header-scope" class="font-bold text-amber-300">Sezione</span>
@@ -663,7 +668,7 @@
       <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
         <div class="flex items-center gap-2">
           <span class="font-extrabold text-slate-200">Catalogo Serie TV PeGi</span>
-          <span class="px-2 py-0.5 rounded-md bg-amber-400/20 border border-amber-400/40 text-[10px] font-black text-amber-300">v2.6 • 10 Macro Sezioni</span>
+          <span class="px-2 py-0.5 rounded-md bg-amber-400/20 border border-amber-400/40 text-[10px] font-black text-amber-300">v2.7 • 10 Macro Sezioni</span>
         </div>
         <div class="flex items-center gap-4 text-xs font-semibold">
           <button type="button" onclick="openCatalogHealthModal()" class="text-emerald-300 hover:text-emerald-200 transition flex items-center gap-1">
@@ -740,7 +745,6 @@
       </div>
 
       <div class="p-6 overflow-y-auto space-y-6 text-xs sm:text-sm text-slate-300">
-        <!-- TUTORIAL RAPIDO A 2 LIVELLI -->
         <div class="rounded-2xl bg-slate-900/80 border border-sky-400/30 p-4 space-y-2.5">
           <h4 class="text-sm font-black uppercase tracking-wider text-sky-300 flex items-center gap-2">
             <i class="fa-solid fa-graduation-cap"></i>Tutorial Rapido (2 Livelli)
@@ -1008,16 +1012,16 @@
     const STORAGE_KEY_GRID_DENSITY = "pegi_tv_grid_density_v1";
 
     const MACRO_SEZIONI = [
-      { id: "ASIATICO", title: "ASIATICO", icon: "fa-dragon", thumb: "https://placehold.co/120x160/0f172a/38bdf8?text=ASIATICO" },
-      { id: "AVVENTURA", title: "AVVENTURA", icon: "fa-compass", thumb: "https://placehold.co/120x160/0f172a/34d399?text=AVVENTURA" },
-      { id: "COMMEDIA", title: "COMMEDIA", icon: "fa-face-laugh-beam", thumb: "https://placehold.co/120x160/1e1b4b/fbbf24?text=COMMEDIA" },
-      { id: "FANTASCIENZA", title: "FANTASCIENZA", icon: "fa-rocket", thumb: "https://placehold.co/120x160/083344/22d3ee?text=SCI-FI" },
-      { id: "FANTASY", title: "FANTASY", icon: "fa-wand-sparkles", thumb: "https://placehold.co/120x160/172554/93c5fd?text=FANTASY" },
-      { id: "HORROR", title: "HORROR", icon: "fa-ghost", thumb: "https://placehold.co/120x160/2e1065/f472b6?text=HORROR" },
-      { id: "POLIZIESCO GIALLO", title: "POLIZIESCO GIALLO", icon: "fa-magnifying-glass", thumb: "https://placehold.co/120x160/0f172a/60a5fa?text=GIALLO" },
-      { id: "STORICO", title: "STORICO", icon: "fa-landmark", thumb: "https://placehold.co/120x160/451a03/fcd34d?text=STORICO" },
-      { id: "THRILLER DRAMMATICO", title: "THRILLER DRAMMATICO", icon: "fa-masks-theater", thumb: "https://placehold.co/120x160/1e1b4b/c084fc?text=THRILLER" },
-      { id: "WESTERN", title: "WESTERN", icon: "fa-hat-cowboy", thumb: "https://placehold.co/120x160/451a03/fb923c?text=WESTERN" }
+      { id: "ASIATICO", title: "ASIATICO", icon: "fa-dragon" },
+      { id: "AVVENTURA", title: "AVVENTURA", icon: "fa-compass" },
+      { id: "COMMEDIA", title: "COMMEDIA", icon: "fa-face-laugh-beam" },
+      { id: "FANTASCIENZA", title: "FANTASCIENZA", icon: "fa-rocket" },
+      { id: "FANTASY", title: "FANTASY", icon: "fa-wand-sparkles" },
+      { id: "HORROR", title: "HORROR", icon: "fa-ghost" },
+      { id: "POLIZIESCO GIALLO", title: "POLIZIESCO GIALLO", icon: "fa-magnifying-glass" },
+      { id: "STORICO", title: "STORICO", icon: "fa-landmark" },
+      { id: "THRILLER DRAMMATICO", title: "THRILLER DRAMMATICO", icon: "fa-masks-theater" },
+      { id: "WESTERN", title: "WESTERN", icon: "fa-hat-cowboy" }
     ];
 
     const DIAGNOSTIC_LOGS = [];
@@ -1793,6 +1797,18 @@
       showToast("Report Salute (.JSON) scaricato!");
     }
 
+    function pickRandomEntryForCategory(catId, allEntriesByCat) {
+      const pool = allEntriesByCat[catId] || [];
+      if (pool.length > 0) {
+        return pool[Math.floor(Math.random() * pool.length)];
+      }
+      if (catalogData.length > 0) {
+        const idx = Math.floor(Math.random() * catalogData.length);
+        return { item: catalogData[idx], idx };
+      }
+      return null;
+    }
+
     function updateStatsAndCounts() {
       const totalSeries = catalogData.length;
       let totalSeasons = 0;
@@ -1800,12 +1816,14 @@
 
       const counts = {};
       const epByCat = {};
+      const entriesByCat = {};
       MACRO_SEZIONI.forEach((m) => {
         counts[m.id] = 0;
         epByCat[m.id] = 0;
+        entriesByCat[m.id] = [];
       });
 
-      catalogData.forEach((item) => {
+      catalogData.forEach((item, idx) => {
         const c = classifyCategory(item);
         const sMeta = parseSeasonsMeta(item);
         const epNum = parseEpisodesCount(item);
@@ -1814,6 +1832,7 @@
         if (c in counts) {
           counts[c] += 1;
           epByCat[c] += epNum;
+          entriesByCat[c].push({ item, idx });
         }
       });
 
@@ -1829,18 +1848,42 @@
         macroGrid.innerHTML = MACRO_SEZIONI.map((sec) => {
           const sCount = counts[sec.id] || 0;
           const eCount = epByCat[sec.id] || 0;
+          const picked = pickRandomEntryForCategory(sec.id, entriesByCat);
+          const randomTitle = picked ? formatSeriesTitle(picked.item) : sec.title;
+          const coverSrc = picked
+            ? resolveCoverUrl(picked.item, picked.idx)
+            : getFallbackCover(sec.id, sec.title);
+          const fallbackSrc = picked
+            ? getFallbackCover(classifyCategory(picked.item), randomTitle)
+            : getFallbackCover(sec.id, sec.title);
+          const queueEncoded = picked
+            ? encodeURIComponent(JSON.stringify(buildLocandinaCandidates(picked.item, picked.idx)))
+            : "";
+
           return `
-            <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame rounded-2xl p-4 text-left hover:border-sky-400/70 transition flex flex-col justify-between gap-3 group">
-              <div class="flex items-center justify-between gap-2">
-                <span class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 group-hover:scale-110 transition">
-                  <i class="fa-solid ${sec.icon}"></i>
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-sky-500/20 text-[11px] font-black text-sky-200">${sCount} serie</span>
-              </div>
-              <div class="space-y-0.5">
-                <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Macro Sezione</div>
-                <h4 class="pegi-series-title group-hover:text-sky-300 transition">${sec.title}</h4>
-                <div class="text-[11px] text-slate-400">${eCount.toLocaleString("it-IT")} episodi</div>
+            <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame rounded-2xl overflow-hidden text-left hover:border-sky-300/70 transition flex flex-col justify-between group">
+              <div class="relative aspect-[3/4] w-full bg-slate-900 overflow-hidden">
+                <img
+                  src="${coverSrc}"
+                  alt="${randomTitle.replace(/"/g, "&quot;")}"
+                  loading="lazy"
+                  data-cover-idx="0"
+                  data-cover-queue="${queueEncoded}"
+                  onerror="applyCoverImageFallback(this, null, '${fallbackSrc}');"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2">
+                  <span class="w-8 h-8 rounded-xl bg-slate-950/80 border border-sky-400/35 flex items-center justify-center text-sky-300">
+                    <i class="fa-solid ${sec.icon} text-xs"></i>
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full bg-slate-950/85 border border-sky-400/35 text-[10px] font-black text-sky-200">${sCount} serie</span>
+                </div>
+                <div class="absolute bottom-2.5 left-3 right-3 space-y-0.5">
+                  <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Macro Sezione</div>
+                  <h4 class="pegi-series-title group-hover:text-sky-300 transition truncate">${sec.title}</h4>
+                  <div class="text-[11px] text-slate-300 truncate">${randomTitle} • ${eCount.toLocaleString("it-IT")} ep.</div>
+                </div>
               </div>
             </button>
           `;
@@ -1876,7 +1919,7 @@
     function initInteractiveModules() {
       const pollContainer = document.getElementById("poll-options");
       const prefContainer = document.getElementById("pref-chips");
-      const pollChoices = ["Thriller Drammatico", "Poliziesco Giallo", "Fantascienza", "Commedia", "Fantasy & Storico"];
+      const pollChoices = MACRO_SEZIONI.map((m) => m.title);
       const prefChoices = ["Multi-Stagione", "Serie Brevi", "Con Link Attivo", "Da Vedere", "In Visione"];
 
       let savedPoll = "";
