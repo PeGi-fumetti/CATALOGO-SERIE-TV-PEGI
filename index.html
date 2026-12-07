@@ -286,6 +286,9 @@
                 <button type="button" onclick="openDirectCatalog('tutti')" class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 font-black text-xs uppercase tracking-wider hover:brightness-110 transition">
                   <i class="fa-solid fa-border-all mr-1.5"></i>Sfoglia Tutte le Serie
                 </button>
+                <button id="resume-last-btn" type="button" onclick="resumeLastSeries()" class="px-4 py-2.5 rounded-2xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-xs font-extrabold text-amber-200 transition">
+                  <i class="fa-solid fa-play mr-1.5 text-amber-300"></i>Riprendi ultima vista
+                </button>
                 <a href="https://t.me/DREAM_TEAM_PEGI" target="_blank" rel="noopener noreferrer" onclick="registerLinkClick()" class="px-4 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-extrabold text-sky-300 transition">
                   <i class="fa-brands fa-telegram mr-1.5"></i>Canale Principale
                 </a>
@@ -349,7 +352,7 @@
           </div>
         </div>
 
-        <!-- STATISTICHE SINTETICHE -->
+        <!-- STATISTICHE SINTETICHE (10 MACRO SEZIONI COMPLETE) -->
         <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3">
           <div class="pegi-futuristic-frame rounded-2xl p-3.5">
             <div class="text-[10px] font-black uppercase tracking-wider text-sky-300">Totale Serie</div>
@@ -368,11 +371,11 @@
             <div id="stat-poliziesco-thriller" class="text-xl font-black text-white mt-1">0</div>
           </div>
           <div class="pegi-futuristic-frame rounded-2xl p-3.5">
-            <div class="text-[10px] font-black uppercase tracking-wider text-indigo-300">Sci-Fi &amp; Fantasy</div>
+            <div class="text-[10px] font-black uppercase tracking-wider text-indigo-300">Sci-Fi, Fantasy &amp; Avv.</div>
             <div id="stat-scifi-fantasy" class="text-xl font-black text-white mt-1">0</div>
           </div>
           <div class="pegi-futuristic-frame rounded-2xl p-3.5">
-            <div class="text-[10px] font-black uppercase tracking-wider text-pink-300">Commedia &amp; Storico</div>
+            <div class="text-[10px] font-black uppercase tracking-wider text-pink-300">Commedia, Storico &amp; Altro</div>
             <div id="stat-commedia-storico" class="text-xl font-black text-white mt-1">0</div>
           </div>
         </div>
@@ -605,17 +608,27 @@
             </div>
           </div>
 
-          <div class="flex items-center justify-between text-xs text-slate-400">
-            <span>Densità griglia:</span>
-            <div class="flex items-center gap-1.5">
-              <button id="grid-mode-standard" type="button" onclick="setGridDensity('standard')" class="px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Griglia standard">
-                <i class="fa-solid fa-grip"></i>
-              </button>
-              <button id="grid-mode-compact" type="button" onclick="setGridDensity('compact')" class="px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Griglia compatta">
-                <i class="fa-solid fa-table-cells"></i>
-              </button>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+              <div class="flex items-center gap-2">
+                <span>Serie per pagina:</span>
+                <select id="page-size-select" onchange="handlePageSizeChange()" class="rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-1 text-xs font-bold text-sky-200 focus:outline-none">
+                  <option value="30" selected>30 / pagina</option>
+                  <option value="60">60 / pagina</option>
+                  <option value="100">100 / pagina</option>
+                  <option value="all">Tutte</option>
+                </select>
+                <span id="catalog-page-info" class="text-[11px] font-bold text-amber-300">Pagina 1 di 1</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span>Densità griglia:</span>
+                <button id="grid-mode-standard" type="button" onclick="setGridDensity('standard')" class="px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Griglia standard">
+                  <i class="fa-solid fa-grip"></i>
+                </button>
+                <button id="grid-mode-compact" type="button" onclick="setGridDensity('compact')" class="px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Griglia compatta">
+                  <i class="fa-solid fa-table-cells"></i>
+                </button>
+              </div>
             </div>
-          </div>
         </div>
 
         <div class="max-w-7xl mx-auto w-full px-4 pt-1">
@@ -625,6 +638,9 @@
             </button>
             <button type="button" data-qchip="multi-season" onclick="applyQuickChip('multi-season')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-amber-400/50 hover:text-amber-200 font-bold transition">
               🎬 Multi-Stagione
+            </button>
+            <button type="button" data-qchip="with-notes" onclick="applyQuickChip('with-notes')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-amber-400/50 hover:text-amber-200 font-bold transition">
+              📝 Con Note
             </button>
             <button type="button" data-qchip="with-link" onclick="applyQuickChip('with-link')" class="px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:border-emerald-400/50 hover:text-emerald-200 font-bold transition">
               🔗 Con Link
@@ -657,8 +673,12 @@
           </div>
         </div>
 
-        <div class="max-w-7xl mx-auto w-full px-4 pt-3">
+        <div class="max-w-7xl mx-auto w-full px-4 pt-3 space-y-5">
           <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+          <div id="pagination-bar" class="hidden pegi-futuristic-frame rounded-2xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div id="pagination-summary" class="text-xs font-bold text-slate-300"></div>
+            <div id="pagination-buttons" class="flex flex-wrap items-center gap-1.5"></div>
+          </div>
         </div>
       </section>
     </main>
@@ -668,7 +688,7 @@
       <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
         <div class="flex items-center gap-2">
           <span class="font-extrabold text-slate-200">Catalogo Serie TV PeGi</span>
-          <span class="px-2 py-0.5 rounded-md bg-amber-400/20 border border-amber-400/40 text-[10px] font-black text-amber-300">v2.7 • 10 Macro Sezioni</span>
+          <span class="px-2 py-0.5 rounded-md bg-amber-400/20 border border-amber-400/40 text-[10px] font-black text-amber-300">v2.9 • 10 Macro Sezioni Completo</span>
         </div>
         <div class="flex items-center gap-4 text-xs font-semibold">
           <button type="button" onclick="openCatalogHealthModal()" class="text-emerald-300 hover:text-emerald-200 transition flex items-center gap-1">
@@ -751,8 +771,8 @@
           </h4>
           <ol class="list-decimal list-inside space-y-1.5 text-xs text-slate-300 leading-relaxed">
             <li><strong class="text-white">Livello 1 — Home &amp; 10 Macro Sezioni:</strong> clicca su una delle 10 macro sezioni (<em>ASIATICO, AVVENTURA, COMMEDIA, FANTASCIENZA, FANTASY, HORROR, POLIZIESCO GIALLO, STORICO, THRILLER DRAMMATICO, WESTERN</em>) oppure usa la ricerca globale.</li>
-            <li><strong class="text-white">Livello 2 — Catalogo Serie:</strong> filtra per titolo, stagione, stato di visione, link o ordinamento (A-Z, Z-A, Più episodi, Più stagioni).</li>
-            <li><strong class="text-white">Stagioni ed Episodi:</strong> nei titoli tra parentesi come <code class="text-amber-300">(Stagione 01-01)</code> o <code class="text-amber-300">(Stagioni 01-06)</code> è indicato il numero di stagioni complete; il totale episodi arriva dalla colonna C del file Excel.</li>
+            <li><strong class="text-white">Livello 2 — Catalogo Serie:</strong> filtra per titolo, stagione, stato di visione, note, link o ordinamento (A-Z, Z-A, Più episodi, Più stagioni).</li>
+            <li><strong class="text-white">Stagioni ed Episodi:</strong> nei titoli tra parentesi come <code class="text-amber-300">(Stagione 01-01)</code> o <code class="text-amber-300">(Stagioni 01-06)</code> è indicato il numero di stagioni complete; il totale episodi arriva direttamente dall'archivio Excel/JSON.</li>
           </ol>
         </div>
 
@@ -1154,6 +1174,9 @@
     let seriesNotes = {};
     let gridDensity = "standard";
     let activeQuickChip = "all";
+    let currentPage = 1;
+    let pageSize = 30;
+    let homonymNormTitleSet = new Set();
     let linkClicksCount = 0;
     let activeModalIndex = null;
     let lastHomonymReport = null;
@@ -1809,6 +1832,40 @@
       return null;
     }
 
+    function findResumeSeriesIndex() {
+      for (let i = 0; i < catalogData.length; i++) {
+        const key = getSeriesUniqueKey(catalogData[i], i);
+        if (readStatuses[key] === "in_lettura") return i;
+      }
+      if (recentViews.length > 0) {
+        const latest = recentViews[0];
+        if (typeof latest.idx === "number" && catalogData[latest.idx]) return latest.idx;
+      }
+      return null;
+    }
+
+    function updateResumeLastButtonUI() {
+      const btn = document.getElementById("resume-last-btn");
+      if (!btn) return;
+      const idx = findResumeSeriesIndex();
+      if (idx === null) {
+        btn.innerHTML = `<i class="fa-solid fa-play mr-1.5 text-amber-300"></i>Riprendi ultima vista`;
+        return;
+      }
+      const title = formatSeriesTitle(catalogData[idx]);
+      const shortTitle = title.length > 22 ? `${title.slice(0, 22)}…` : title;
+      btn.innerHTML = `<i class="fa-solid fa-play mr-1.5 text-amber-300"></i>Riprendi: ${shortTitle}`;
+    }
+
+    function resumeLastSeries() {
+      const idx = findResumeSeriesIndex();
+      if (idx === null) {
+        showToast("Nessuna serie in visione o consultata di recente.");
+        return;
+      }
+      openModal(idx);
+    }
+
     function updateStatsAndCounts() {
       const totalSeries = catalogData.length;
       let totalSeasons = 0;
@@ -1823,10 +1880,17 @@
         entriesByCat[m.id] = [];
       });
 
+      const titleCatsMap = new Map();
+
       catalogData.forEach((item, idx) => {
         const c = classifyCategory(item);
         const sMeta = parseSeasonsMeta(item);
         const epNum = parseEpisodesCount(item);
+        const normTitle = normalizeSeriesLookupTitle(formatSeriesTitle(item));
+        if (normTitle) {
+          if (!titleCatsMap.has(normTitle)) titleCatsMap.set(normTitle, new Set());
+          titleCatsMap.get(normTitle).add(c);
+        }
         totalSeasons += sMeta.count;
         totalEpisodes += epNum;
         if (c in counts) {
@@ -1836,20 +1900,34 @@
         }
       });
 
+      homonymNormTitleSet = new Set(
+        Array.from(titleCatsMap.entries())
+          .filter(([, catsSet]) => catsSet.size > 1)
+          .map(([norm]) => norm)
+      );
+
       document.getElementById("stat-total-series").textContent = totalSeries.toLocaleString("it-IT");
       document.getElementById("stat-total-seasons").textContent = totalSeasons.toLocaleString("it-IT");
       document.getElementById("stat-total-episodes").textContent = totalEpisodes.toLocaleString("it-IT");
-      document.getElementById("stat-poliziesco-thriller").textContent = ((counts["POLIZIESCO GIALLO"] || 0) + (counts["THRILLER DRAMMATICO"] || 0)).toLocaleString("it-IT");
-      document.getElementById("stat-scifi-fantasy").textContent = ((counts["FANTASCIENZA"] || 0) + (counts["FANTASY"] || 0)).toLocaleString("it-IT");
-      document.getElementById("stat-commedia-storico").textContent = ((counts["COMMEDIA"] || 0) + (counts["STORICO"] || 0)).toLocaleString("it-IT");
+
+      // Somma completa su tutte e 10 le macro sezioni
+      const poliThrillCount = (counts["POLIZIESCO GIALLO"] || 0) + (counts["THRILLER DRAMMATICO"] || 0);
+      const sciFiFantAvvCount = (counts["FANTASCIENZA"] || 0) + (counts["FANTASY"] || 0) + (counts["AVVENTURA"] || 0);
+      const commStorAltroCount = (counts["COMMEDIA"] || 0) + (counts["STORICO"] || 0) + (counts["HORROR"] || 0) + (counts["WESTERN"] || 0) + (counts["ASIATICO"] || 0);
+
+      document.getElementById("stat-poliziesco-thriller").textContent = poliThrillCount.toLocaleString("it-IT");
+      document.getElementById("stat-scifi-fantasy").textContent = sciFiFantAvvCount.toLocaleString("it-IT");
+      document.getElementById("stat-commedia-storico").textContent = commStorAltroCount.toLocaleString("it-IT");
 
       const macroGrid = document.getElementById("macro-sections-grid");
       if (macroGrid) {
         macroGrid.innerHTML = MACRO_SEZIONI.map((sec) => {
           const sCount = counts[sec.id] || 0;
           const eCount = epByCat[sec.id] || 0;
-          const picked = pickRandomEntryForCategory(sec.id, entriesByCat);
-          const randomTitle = picked ? formatSeriesTitle(picked.item) : sec.title;
+          const picked = sCount > 0 ? pickRandomEntryForCategory(sec.id, entriesByCat) : null;
+          const randomTitle = picked
+            ? formatSeriesTitle(picked.item)
+            : (sCount === 0 ? "Nessuna serie in archivio (0)" : sec.title);
           const coverSrc = picked
             ? resolveCoverUrl(picked.item, picked.idx)
             : getFallbackCover(sec.id, sec.title);
@@ -1896,6 +1974,7 @@
       renderUserRequestsUI();
       updateHealthTopbarBadge();
       updateGlobalReadingUI();
+      updateResumeLastButtonUI();
     }
 
     function buildTicker() {
@@ -1920,7 +1999,7 @@
       const pollContainer = document.getElementById("poll-options");
       const prefContainer = document.getElementById("pref-chips");
       const pollChoices = MACRO_SEZIONI.map((m) => m.title);
-      const prefChoices = ["Multi-Stagione", "Serie Brevi", "Con Link Attivo", "Da Vedere", "In Visione"];
+      const prefChoices = ["Multi-Stagione", "Con Note", "Con Link Attivo", "Da Vedere", "In Visione"];
 
       let savedPoll = "";
       let savedPrefs = [];
@@ -1941,7 +2020,13 @@
       }
 
       if (pollContainer) {
-        pollContainer.innerHTML = pollChoices.map((choice) => {
+        const votedMacro = MACRO_SEZIONI.find((m) => m.title === savedPoll);
+        const openVotedBtnHtml = votedMacro
+          ? `<button type="button" onclick="openDirectCatalog('${votedMacro.id.replace(/'/g, "\'")}')" class="w-full mb-2 py-2 px-3 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/45 text-xs font-black text-amber-200 transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-folder-open"></i>Apri sezione votata: ${votedMacro.title}
+            </button>`
+          : "";
+        pollContainer.innerHTML = openVotedBtnHtml + pollChoices.map((choice) => {
           const active = savedPoll === choice;
           return `
             <button type="button" onclick="selectPollOption('${choice.replace(/'/g, "\\'")}')" class="w-full text-left px-3.5 py-2 rounded-xl border text-xs font-bold transition ${
@@ -2013,6 +2098,7 @@
         localStorage.setItem(STORAGE_KEY_RECENT, JSON.stringify(recentViews));
       } catch (e) {}
       renderRecentViewsUI();
+      updateResumeLastButtonUI();
     }
 
     function renderRecentViewsUI() {
@@ -2035,6 +2121,7 @@
         localStorage.removeItem(STORAGE_KEY_RECENT);
       } catch (e) {}
       renderRecentViewsUI();
+      updateResumeLastButtonUI();
       showToast("Cronologia consultazioni pulita.");
     }
 
@@ -2162,6 +2249,7 @@
 
     function renderContinueReadingUI() {
       updateGlobalReadingUI();
+      updateResumeLastButtonUI();
       const box = document.getElementById("continue-reading-container");
       const countEl = document.getElementById("continue-reading-count");
       if (!box) return;
@@ -2219,6 +2307,7 @@
 
     function applyQuickChip(chip) {
       activeQuickChip = chip || "all";
+      currentPage = 1;
       const readSel = document.getElementById("read-filter");
       const linkSel = document.getElementById("link-filter");
 
@@ -2259,15 +2348,20 @@
       try {
         localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(seriesNotes));
       } catch (e) {}
+      if (document.getElementById("catalog-view").style.display !== "none") {
+        applyFilters();
+      }
     }
 
     function showHome() {
       document.getElementById("home-view").style.display = "block";
       document.getElementById("catalog-view").style.display = "none";
+      updateResumeLastButtonUI();
     }
 
     function openDirectCatalog(category) {
       currentCategory = category || "tutti";
+      currentPage = 1;
       document.getElementById("home-view").style.display = "none";
       document.getElementById("catalog-view").style.display = "flex";
 
@@ -2310,6 +2404,7 @@
     function resetFilters() {
       onlySavedFilter = false;
       activeQuickChip = "all";
+      currentPage = 1;
       document.getElementById("search-input").value = "";
       document.getElementById("section-filter").value = currentCategory;
       document.getElementById("read-filter").value = "all";
@@ -2581,6 +2676,8 @@
 
       if (activeQuickChip === "multi-season") {
         list = list.filter(({ item }) => parseSeasonsMeta(item).count > 1);
+      } else if (activeQuickChip === "with-notes") {
+        list = list.filter(({ item, idx }) => Boolean((seriesNotes[getSeriesUniqueKey(item, idx)] || "").trim()));
       }
 
       if (readVal !== "all") {
@@ -2668,7 +2765,89 @@
         catBanner.classList.add("hidden");
       }
 
-      renderCatalogGrid(list);
+      renderPaginatedCatalog(list);
+    }
+
+    function handlePageSizeChange() {
+      const sel = document.getElementById("page-size-select");
+      const val = sel ? sel.value : "30";
+      pageSize = val === "all" ? "all" : (parseInt(val, 10) || 30);
+      currentPage = 1;
+      applyFilters();
+    }
+
+    function goToCatalogPage(pageNum) {
+      currentPage = Math.max(1, pageNum);
+      applyFilters();
+      const topTarget = document.getElementById("catalog-view");
+      if (topTarget) topTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderPaginatedCatalog(list) {
+      const totalItems = list.length;
+      const pageInfoEl = document.getElementById("catalog-page-info");
+      const barEl = document.getElementById("pagination-bar");
+      const summaryEl = document.getElementById("pagination-summary");
+      const buttonsEl = document.getElementById("pagination-buttons");
+
+      const effectiveSize = pageSize === "all" ? Math.max(1, totalItems) : Math.max(1, Number(pageSize) || 30);
+      const totalPages = totalItems > 0 ? Math.ceil(totalItems / effectiveSize) : 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const startIdx = (currentPage - 1) * effectiveSize;
+      const endIdx = Math.min(totalItems, startIdx + effectiveSize);
+      const pageEntries = list.slice(startIdx, endIdx);
+
+      if (pageInfoEl) {
+        pageInfoEl.textContent = totalItems === 0
+          ? "0 serie"
+          : (pageSize === "all" ? `Tutte (${totalItems})` : `Pagina ${currentPage} di ${totalPages}`);
+      }
+
+      if (barEl && summaryEl && buttonsEl) {
+        if (totalItems <= effectiveSize || pageSize === "all") {
+          barEl.classList.add("hidden");
+        } else {
+          barEl.classList.remove("hidden");
+          summaryEl.textContent = `Mostrate serie ${(startIdx + 1).toLocaleString("it-IT")}–${endIdx.toLocaleString("it-IT")} di ${totalItems.toLocaleString("it-IT")} (${effectiveSize} per pagina)`;
+
+          const pagesToShow = [];
+          const windowRadius = 2;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || (p >= currentPage - windowRadius && p <= currentPage + windowRadius)) {
+              pagesToShow.push(p);
+            } else if (pagesToShow[pagesToShow.length - 1] !== "...") {
+              pagesToShow.push("...");
+            }
+          }
+
+          const prevDisabled = currentPage <= 1;
+          const nextDisabled = currentPage >= totalPages;
+
+          buttonsEl.innerHTML = `
+            <button type="button" ${prevDisabled ? "disabled" : ""} onclick="goToCatalogPage(${currentPage - 1})" class="px-2.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold ${prevDisabled ? "opacity-40 cursor-not-allowed text-slate-500" : "hover:bg-slate-800 text-sky-200"} transition">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            ${pagesToShow.map((p) => {
+              if (p === "...") {
+                return `<span class="px-2 py-1 text-xs text-slate-500">…</span>`;
+              }
+              const active = p === currentPage;
+              return `<button type="button" onclick="goToCatalogPage(${p})" class="px-3 py-1.5 rounded-xl border text-xs font-black transition ${
+                active
+                  ? "bg-sky-500/25 border-sky-400 text-white"
+                  : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+              }">${p}</button>`;
+            }).join("")}
+            <button type="button" ${nextDisabled ? "disabled" : ""} onclick="goToCatalogPage(${currentPage + 1})" class="px-2.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold ${nextDisabled ? "opacity-40 cursor-not-allowed text-slate-500" : "hover:bg-slate-800 text-sky-200"} transition">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          `;
+        }
+      }
+
+      renderCatalogGrid(pageEntries);
     }
 
     function renderCatalogGrid(entries) {
@@ -2698,6 +2877,10 @@
 
         const key = getSeriesUniqueKey(item, idx);
         const currentRead = readStatuses[key] || "da_leggere";
+        const hasNote = Boolean((seriesNotes[key] || "").trim());
+        const isMultiSeason = sMeta.count > 1;
+        const normTitle = normalizeSeriesLookupTitle(cleanTitle);
+        const isHomonym = Boolean(normTitle && homonymNormTitleSet.has(normTitle));
         const readBadges = {
           da_leggere: `<span class="px-2 py-0.5 rounded-lg bg-slate-800 text-slate-400 text-[10px] font-bold">📌 Da vedere</span>`,
           in_lettura: `<span class="px-2 py-0.5 rounded-lg bg-sky-500/20 border border-sky-400/40 text-sky-300 text-[10px] font-black">📺 In visione</span>`,
@@ -2727,6 +2910,11 @@
                 >
                   <i class="${isSaved ? "fa-solid" : "fa-regular"} fa-star text-xs"></i>
                 </button>
+                <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+                  ${isMultiSeason ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-amber-400/40 text-[10px] font-black text-amber-300">${sMeta.count} Stagioni</span>` : ""}
+                  ${isHomonym ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-fuchsia-400/45 text-[10px] font-black text-fuchsia-200" title="Titolo presente in più macro sezioni"><i class="fa-solid fa-clone mr-1"></i>Omonimia</span>` : ""}
+                  ${hasNote ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-sky-400/40 text-[10px] font-black text-sky-200"><i class="fa-solid fa-note-sticky mr-1"></i>Nota</span>` : ""}
+                </div>
                 <div class="absolute bottom-2 left-2 flex gap-1">
                   ${readBadges[currentRead] || readBadges.da_leggere}
                 </div>
