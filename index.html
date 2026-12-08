@@ -70,6 +70,45 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #334155;
     }
+  
+    /* BANDA FUTURISTICA BRILLANTE SOPRA LA FOTO DELLA MACRO SEZIONE */
+    .pegi-macro-top-band {
+      background: linear-gradient(90deg, rgba(2, 132, 199, 0.95), rgba(6, 182, 212, 0.85), rgba(245, 158, 11, 0.65));
+      border-bottom: 1.5px solid rgba(125, 211, 252, 0.8);
+      box-shadow: 0 4px 20px rgba(56, 189, 248, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(8px);
+    }
+
+    .pegi-macro-top-title {
+      font-family: 'Orbitron', 'Inter', sans-serif;
+      text-shadow: 0 0 12px rgba(125, 211, 252, 0.9), 0 2px 6px rgba(2, 6, 23, 0.95);
+      letter-spacing: 0.1em;
+    }
+
+    /* RIDUZIONE DEL 50% ESCLUSIVAMENTE DA CELLULARE (< 640px) */
+    @media (max-width: 639px) {
+      #macro-sections-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+      }
+      .pegi-macro-card {
+        border-radius: 1rem !important;
+      }
+      .pegi-macro-media {
+        aspect-ratio: 16 / 9 !important; /* Compattata del 50% rispetto al 3/4 originale */
+      }
+      .pegi-macro-top-band {
+        padding: 0.35rem 0.5rem !important;
+      }
+      .pegi-macro-top-title {
+        font-size: 0.7rem !important;
+        letter-spacing: 0.05em !important;
+      }
+      .pegi-macro-badge-count {
+        font-size: 9px !important;
+        padding: 0.1rem 0.4rem !important;
+      }
+    }
   </style>
 </head>
 <body class="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500/30 selection:text-sky-200">
@@ -608,27 +647,27 @@
             </div>
           </div>
 
-            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
-              <div class="flex items-center gap-2">
-                <span>Serie per pagina:</span>
-                <select id="page-size-select" onchange="handlePageSizeChange()" class="rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-1 text-xs font-bold text-sky-200 focus:outline-none">
-                  <option value="30" selected>30 / pagina</option>
-                  <option value="60">60 / pagina</option>
-                  <option value="100">100 / pagina</option>
-                  <option value="all">Tutte</option>
-                </select>
-                <span id="catalog-page-info" class="text-[11px] font-bold text-amber-300">Pagina 1 di 1</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span>Densità griglia:</span>
-                <button id="grid-mode-standard" type="button" onclick="setGridDensity('standard')" class="px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Griglia standard">
-                  <i class="fa-solid fa-grip"></i>
-                </button>
-                <button id="grid-mode-compact" type="button" onclick="setGridDensity('compact')" class="px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Griglia compatta">
-                  <i class="fa-solid fa-table-cells"></i>
-                </button>
-              </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+            <div class="flex items-center gap-2">
+              <span>Serie per pagina:</span>
+              <select id="page-size-select" onchange="handlePageSizeChange()" class="rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-1 text-xs font-bold text-sky-200 focus:outline-none">
+                <option value="30" selected>30 / pagina</option>
+                <option value="60">60 / pagina</option>
+                <option value="100">100 / pagina</option>
+                <option value="all">Tutte</option>
+              </select>
+              <span id="catalog-page-info" class="text-[11px] font-bold text-amber-300">Pagina 1 di 1</span>
             </div>
+            <div class="flex items-center gap-1.5">
+              <span>Densità griglia:</span>
+              <button id="grid-mode-standard" type="button" onclick="setGridDensity('standard')" class="px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40 transition" title="Griglia standard">
+                <i class="fa-solid fa-grip"></i>
+              </button>
+              <button id="grid-mode-compact" type="button" onclick="setGridDensity('compact')" class="px-2.5 py-1 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition" title="Griglia compatta">
+                <i class="fa-solid fa-table-cells"></i>
+              </button>
+            </div>
+          </div>
         </div>
 
         <div class="max-w-7xl mx-auto w-full px-4 pt-1">
@@ -1272,21 +1311,9 @@
     }
 
     const ASSET_CANDIDATES = {
-      logo: [
-        "assets/logo.jpg",
-        "./assets/logo.jpg",
-        "assets/logo.png"
-      ],
-      banner: [
-        "assets/banner.jpg",
-        "./assets/banner.jpg",
-        "assets/banner.png"
-      ],
-      qr: [
-        "assets/qrcode.jpg",
-        "./assets/qrcode.jpg",
-        "assets/qr.png"
-      ]
+      logo: ["assets/logo.jpg", "./assets/logo.jpg", "assets/logo.png"],
+      banner: ["assets/banner.jpg", "./assets/banner.jpg", "assets/banner.png"],
+      qr: ["assets/qrcode.jpg", "./assets/qrcode.jpg", "assets/qr.png"]
     };
 
     function handleAssetError(imgEl, kind) {
@@ -1910,7 +1937,6 @@
       document.getElementById("stat-total-seasons").textContent = totalSeasons.toLocaleString("it-IT");
       document.getElementById("stat-total-episodes").textContent = totalEpisodes.toLocaleString("it-IT");
 
-      // Somma completa su tutte e 10 le macro sezioni
       const poliThrillCount = (counts["POLIZIESCO GIALLO"] || 0) + (counts["THRILLER DRAMMATICO"] || 0);
       const sciFiFantAvvCount = (counts["FANTASCIENZA"] || 0) + (counts["FANTASY"] || 0) + (counts["AVVENTURA"] || 0);
       const commStorAltroCount = (counts["COMMEDIA"] || 0) + (counts["STORICO"] || 0) + (counts["HORROR"] || 0) + (counts["WESTERN"] || 0) + (counts["ASIATICO"] || 0);
@@ -1923,11 +1949,10 @@
       if (macroGrid) {
         macroGrid.innerHTML = MACRO_SEZIONI.map((sec) => {
           const sCount = counts[sec.id] || 0;
-          const eCount = epByCat[sec.id] || 0;
           const picked = sCount > 0 ? pickRandomEntryForCategory(sec.id, entriesByCat) : null;
           const randomTitle = picked
             ? formatSeriesTitle(picked.item)
-            : (sCount === 0 ? "Nessuna serie in archivio (0)" : sec.title);
+            : (sCount === 0 ? "Nessuna serie in archivio" : sec.title);
           const coverSrc = picked
             ? resolveCoverUrl(picked.item, picked.idx)
             : getFallbackCover(sec.id, sec.title);
@@ -1939,29 +1964,30 @@
             : "";
 
           return `
-            <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame rounded-2xl overflow-hidden text-left hover:border-sky-300/70 transition flex flex-col justify-between group">
-              <div class="relative aspect-[3/4] w-full bg-slate-900 overflow-hidden">
+            <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame pegi-macro-card rounded-2xl overflow-hidden text-left hover:border-sky-300/80 transition flex flex-col justify-between group">
+              <!-- BANDA FUTURISTICA SUPERIORE CON TITOLO GRANDE -->
+              <div class="pegi-macro-top-band px-3.5 py-2 flex items-center justify-between gap-2 z-10">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-slate-950/80 border border-sky-300/50 flex items-center justify-center text-cyan-300 shrink-0 shadow-sm">
+                    <i class="fa-solid ${sec.icon} text-[11px] sm:text-xs"></i>
+                  </span>
+                  <span class="pegi-macro-top-title text-xs sm:text-sm font-black text-white uppercase truncate">${sec.title}</span>
+                </div>
+                <span class="pegi-macro-badge-count px-2.5 py-0.5 rounded-full bg-slate-950/85 border border-amber-300/50 text-[10px] font-black text-amber-300 shrink-0">${sCount} serie</span>
+              </div>
+
+              <!-- FOTO COMPATTATA DEL 50% SU MOBILE -->
+              <div class="relative pegi-macro-media aspect-[3/4] w-full bg-slate-900 overflow-hidden">
                 <img
                   src="${coverSrc}"
-                  alt="${randomTitle.replace(/"/g, "&quot;")}"
+                  alt="${sec.title}"
                   loading="lazy"
                   data-cover-idx="0"
                   data-cover-queue="${queueEncoded}"
                   onerror="applyCoverImageFallback(this, null, '${fallbackSrc}');"
                   class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                 />
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
-                <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2">
-                  <span class="w-8 h-8 rounded-xl bg-slate-950/80 border border-sky-400/35 flex items-center justify-center text-sky-300">
-                    <i class="fa-solid ${sec.icon} text-xs"></i>
-                  </span>
-                  <span class="px-2.5 py-1 rounded-full bg-slate-950/85 border border-sky-400/35 text-[10px] font-black text-sky-200">${sCount} serie</span>
-                </div>
-                <div class="absolute bottom-2.5 left-3 right-3 space-y-0.5">
-                  <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Macro Sezione</div>
-                  <h4 class="pegi-series-title group-hover:text-sky-300 transition truncate">${sec.title}</h4>
-                  <div class="text-[11px] text-slate-300 truncate">${randomTitle} • ${eCount.toLocaleString("it-IT")} ep.</div>
-                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
               </div>
             </button>
           `;
