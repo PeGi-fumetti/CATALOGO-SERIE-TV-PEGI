@@ -348,24 +348,6 @@
                 alt="Banner Catalogo PeGi"
                 class="w-full h-full object-cover"
               />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent flex items-end p-5">
-                <div class="flex items-center gap-3">
-                  <img
-                    src="assets/qrcode.jpg"
-                    data-asset-idx="0"
-                    onerror="handleQrFallback(this)"
-                    alt="QR Code PeGi"
-                    class="w-14 h-14 rounded-xl border border-white/20 bg-white p-0.5 shrink-0"
-                  />
-                  <div class="text-xs">
-                    <div class="font-black text-white">Accesso Rapido Mobile</div>
-                    <div class="text-slate-300 text-[11px]">Inquadra o visita il canale PeGi</div>
-                    <div class="text-[11px] text-amber-300 font-bold mt-0.5">
-                      Link aperti: <span id="link-clicks-count">0</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -538,6 +520,24 @@
               </div>
 
               <div id="request-list" class="space-y-1.5 text-xs text-slate-300 max-h-36 overflow-y-auto"></div>
+            </div>
+
+            <!-- QR Code spostato dal banner principale -->
+            <div class="pt-3 border-t border-slate-800/80 flex items-center gap-3">
+              <img
+                src="assets/qrcode.jpg"
+                data-asset-idx="0"
+                onerror="handleQrFallback(this)"
+                alt="QR Code PeGi"
+                class="w-14 h-14 rounded-xl border border-white/20 bg-white p-0.5 shrink-0"
+              />
+              <div class="text-xs min-w-0">
+                <div class="font-black text-white">Accesso Rapido Mobile</div>
+                <div class="text-slate-300 text-[11px]">Inquadra o visita il canale PeGi</div>
+                <div class="text-[11px] text-amber-300 font-bold mt-0.5">
+                  Link aperti: <span id="link-clicks-count">0</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
