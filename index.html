@@ -70,7 +70,7 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #334155;
     }
-  
+
     /* BANDA FUTURISTICA BRILLANTE SOPRA LA FOTO DELLA MACRO SEZIONE */
     .pegi-macro-top-band {
       background: linear-gradient(90deg, rgba(2, 132, 199, 0.95), rgba(6, 182, 212, 0.85), rgba(245, 158, 11, 0.65));
@@ -85,6 +85,12 @@
       letter-spacing: 0.1em;
     }
 
+    /* BARRA INFERIORE TOTALI MACRO SEZIONE */
+    .pegi-macro-bottom-band {
+      background: linear-gradient(90deg, rgba(2, 6, 23, 0.96), rgba(15, 23, 42, 0.96));
+      border-top: 1px solid rgba(125, 211, 252, 0.35);
+    }
+
     /* RIDUZIONE DEL 50% ESCLUSIVAMENTE DA CELLULARE (< 640px) */
     @media (max-width: 639px) {
       #macro-sections-grid {
@@ -95,7 +101,7 @@
         border-radius: 1rem !important;
       }
       .pegi-macro-media {
-        aspect-ratio: 16 / 9 !important; /* Compattata del 50% rispetto al 3/4 originale */
+        aspect-ratio: 16 / 9 !important;
       }
       .pegi-macro-top-band {
         padding: 0.35rem 0.5rem !important;
@@ -104,9 +110,9 @@
         font-size: 0.7rem !important;
         letter-spacing: 0.05em !important;
       }
-      .pegi-macro-badge-count {
+      .pegi-macro-bottom-band {
+        padding: 0.35rem 0.5rem !important;
         font-size: 9px !important;
-        padding: 0.1rem 0.4rem !important;
       }
     }
   </style>
@@ -1949,6 +1955,7 @@
       if (macroGrid) {
         macroGrid.innerHTML = MACRO_SEZIONI.map((sec) => {
           const sCount = counts[sec.id] || 0;
+          const eCount = epByCat[sec.id] || 0;
           const picked = sCount > 0 ? pickRandomEntryForCategory(sec.id, entriesByCat) : null;
           const randomTitle = picked
             ? formatSeriesTitle(picked.item)
@@ -1965,18 +1972,15 @@
 
           return `
             <button type="button" onclick="openDirectCatalog('${sec.id.replace(/'/g, "\\'")}')" class="pegi-futuristic-frame pegi-macro-card rounded-2xl overflow-hidden text-left hover:border-sky-300/80 transition flex flex-col justify-between group">
-              <!-- BANDA FUTURISTICA SUPERIORE CON TITOLO GRANDE -->
-              <div class="pegi-macro-top-band px-3.5 py-2 flex items-center justify-between gap-2 z-10">
-                <div class="flex items-center gap-2 min-w-0">
-                  <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-slate-950/80 border border-sky-300/50 flex items-center justify-center text-cyan-300 shrink-0 shadow-sm">
-                    <i class="fa-solid ${sec.icon} text-[11px] sm:text-xs"></i>
-                  </span>
-                  <span class="pegi-macro-top-title text-xs sm:text-sm font-black text-white uppercase truncate">${sec.title}</span>
-                </div>
-                <span class="pegi-macro-badge-count px-2.5 py-0.5 rounded-full bg-slate-950/85 border border-amber-300/50 text-[10px] font-black text-amber-300 shrink-0">${sCount} serie</span>
+              <!-- BARRA SOPRA: SOLO NOME MACROSEZIONE -->
+              <div class="pegi-macro-top-band px-3.5 py-2 flex items-center gap-2 z-10">
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-slate-950/80 border border-sky-300/50 flex items-center justify-center text-cyan-300 shrink-0 shadow-sm">
+                  <i class="fa-solid ${sec.icon} text-[11px] sm:text-xs"></i>
+                </span>
+                <span class="pegi-macro-top-title text-xs sm:text-sm font-black text-white uppercase truncate">${sec.title}</span>
               </div>
 
-              <!-- FOTO COMPATTATA DEL 50% SU MOBILE -->
+              <!-- LOCANDINA -->
               <div class="relative pegi-macro-media aspect-[3/4] w-full bg-slate-900 overflow-hidden">
                 <img
                   src="${coverSrc}"
@@ -1988,6 +1992,12 @@
                   class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+              </div>
+
+              <!-- BARRA SOTTO: TOTALE SERIE A SINISTRA, TOTALE EPISODI A DESTRA -->
+              <div class="pegi-macro-bottom-band px-3.5 py-2 flex items-center justify-between gap-2 text-[11px] font-black z-10">
+                <span class="text-sky-200 truncate">${sCount.toLocaleString("it-IT")} serie</span>
+                <span class="text-amber-300 truncate">${eCount.toLocaleString("it-IT")} ep.</span>
               </div>
             </button>
           `;
@@ -2048,7 +2058,7 @@
       if (pollContainer) {
         const votedMacro = MACRO_SEZIONI.find((m) => m.title === savedPoll);
         const openVotedBtnHtml = votedMacro
-          ? `<button type="button" onclick="openDirectCatalog('${votedMacro.id.replace(/'/g, "\'")}')" class="w-full mb-2 py-2 px-3 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/45 text-xs font-black text-amber-200 transition flex items-center justify-center gap-1.5">
+          ? `<button type="button" onclick="openDirectCatalog('${votedMacro.id.replace(/'/g, "\\'")}')" class="w-full mb-2 py-2 px-3 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/45 text-xs font-black text-amber-200 transition flex items-center justify-center gap-1.5">
               <i class="fa-solid fa-folder-open"></i>Apri sezione votata: ${votedMacro.title}
             </button>`
           : "";
@@ -2904,7 +2914,6 @@
         const key = getSeriesUniqueKey(item, idx);
         const currentRead = readStatuses[key] || "da_leggere";
         const hasNote = Boolean((seriesNotes[key] || "").trim());
-        const isMultiSeason = sMeta.count > 1;
         const normTitle = normalizeSeriesLookupTitle(cleanTitle);
         const isHomonym = Boolean(normTitle && homonymNormTitleSet.has(normTitle));
         const readBadges = {
@@ -2937,7 +2946,6 @@
                   <i class="${isSaved ? "fa-solid" : "fa-regular"} fa-star text-xs"></i>
                 </button>
                 <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
-                  ${isMultiSeason ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-amber-400/40 text-[10px] font-black text-amber-300">${sMeta.count} Stagioni</span>` : ""}
                   ${isHomonym ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-fuchsia-400/45 text-[10px] font-black text-fuchsia-200" title="Titolo presente in più macro sezioni"><i class="fa-solid fa-clone mr-1"></i>Omonimia</span>` : ""}
                   ${hasNote ? `<span class="px-2 py-0.5 rounded-md bg-slate-950/85 border border-sky-400/40 text-[10px] font-black text-sky-200"><i class="fa-solid fa-note-sticky mr-1"></i>Nota</span>` : ""}
                 </div>
