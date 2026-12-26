@@ -23,6 +23,17 @@
   },
   {
     "id": "tv_0003",
+    "title": "Alice In Borderland (Stagioni 01-03)",
+    "rawTitle": "Alice In Borderland (Stagioni 01-03)",
+    "category": "ASIATICO",
+    "sheet": "ASIATICO",
+    "episodes": 22,
+    "seasons": "3 Stagioni",
+    "totalSeasons": 3,
+    "link": "https://t.me/c/3952103220/2/75"
+  },
+  {
+    "id": "tv_0004",
     "title": "A Team (Stagioni 01-05)",
     "rawTitle": "A Team (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -33,7 +44,7 @@
     "link": "https://t.me/c/4294632875/2/2235"
   },
   {
-    "id": "tv_0004",
+    "id": "tv_0005",
     "title": "Baywatch (Stagioni 01-11)",
     "rawTitle": "Baywatch (Stagioni 01-11)",
     "category": "AVVENTURA",
@@ -44,7 +55,7 @@
     "link": "https://t.me/c/4294632875/4/2770"
   },
   {
-    "id": "tv_0005",
+    "id": "tv_0006",
     "title": "Better Call Saul (Stagioni 01-06)",
     "rawTitle": "Better Call Saul (Stagioni 01-06)",
     "category": "AVVENTURA",
@@ -55,7 +66,7 @@
     "link": "https://t.me/c/4294632875/4/1564"
   },
   {
-    "id": "tv_0006",
+    "id": "tv_0007",
     "title": "Breaking Bad (Stagione 01-05)",
     "rawTitle": "Breaking Bad (Stagione 01-05)",
     "category": "AVVENTURA",
@@ -66,7 +77,7 @@
     "link": "https://t.me/c/4294632875/4/762"
   },
   {
-    "id": "tv_0007",
+    "id": "tv_0008",
     "title": "Burn Notice (Stagioni 01-07)",
     "rawTitle": "Burn Notice (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -77,7 +88,7 @@
     "link": "https://t.me/c/4294632875/4/3029"
   },
   {
-    "id": "tv_0008",
+    "id": "tv_0009",
     "title": "Chicago Fire (Stagioni 01-14)",
     "rawTitle": "Chicago Fire (Stagioni 01-14)",
     "category": "AVVENTURA",
@@ -88,7 +99,7 @@
     "link": "https://t.me/c/4294632875/6/1939"
   },
   {
-    "id": "tv_0009",
+    "id": "tv_0010",
     "title": "Covert Affairs (Stagioni 01-05)",
     "rawTitle": "Covert Affairs (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -99,7 +110,7 @@
     "link": "https://t.me/c/4294632875/6/3141"
   },
   {
-    "id": "tv_0010",
+    "id": "tv_0011",
     "title": "Gangs Of London (Stagioni 01-03)",
     "rawTitle": "Gangs Of London (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -110,7 +121,7 @@
     "link": "https://t.me/c/4294632875/14/3217"
   },
   {
-    "id": "tv_0011",
+    "id": "tv_0012",
     "title": "Gomorra (Stagioni 01-05)",
     "rawTitle": "Gomorra (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -121,7 +132,7 @@
     "link": "https://t.me/c/4294632875/14/128"
   },
   {
-    "id": "tv_0012",
+    "id": "tv_0013",
     "title": "Gomorra Le Origini (Stagione 01-01)",
     "rawTitle": "Gomorra Le Origini (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -132,7 +143,7 @@
     "link": "https://t.me/c/4294632875/14/188"
   },
   {
-    "id": "tv_0013",
+    "id": "tv_0014",
     "title": "Grey's Anatomy (Stagione 01-22)",
     "rawTitle": "Grey's Anatomy (Stagione 01-22)",
     "category": "AVVENTURA",
@@ -143,7 +154,7 @@
     "link": "https://t.me/c/4294632875/14/244"
   },
   {
-    "id": "tv_0014",
+    "id": "tv_0015",
     "title": "Il Signore Delle Mosche (Stagione 01-01)",
     "rawTitle": "Il Signore Delle Mosche (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -154,7 +165,7 @@
     "link": "https://t.me/c/4294632875/18/3243"
   },
   {
-    "id": "tv_0015",
+    "id": "tv_0016",
     "title": "La Casa Di Carta (Stagioni 01-05)",
     "rawTitle": "La Casa Di Carta (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -165,7 +176,7 @@
     "link": "https://t.me/c/4294632875/20/710"
   },
   {
-    "id": "tv_0016",
+    "id": "tv_0017",
     "title": "La Mia Brillante Carriera (Stagione 01-01)",
     "rawTitle": "La Mia Brillante Carriera (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -176,7 +187,7 @@
     "link": "https://t.me/c/4294632875/20/3255"
   },
   {
-    "id": "tv_0017",
+    "id": "tv_0018",
     "title": "Le Avventure Del Giovane Indiana Jones (Stagione 01-02)",
     "rawTitle": "Le Avventure Del Giovane Indiana Jones (Stagione 01-02)",
     "category": "AVVENTURA",
@@ -187,7 +198,7 @@
     "link": "https://t.me/c/4294632875/20/2991"
   },
   {
-    "id": "tv_0018",
+    "id": "tv_0019",
     "title": "Lost (Stagione 01-06)",
     "rawTitle": "Lost (Stagione 01-06)",
     "category": "AVVENTURA",
@@ -198,7 +209,7 @@
     "link": "https://t.me/c/4294632875/20/826"
   },
   {
-    "id": "tv_0019",
+    "id": "tv_0020",
     "title": "MacGyve (Stagioni 01-07)",
     "rawTitle": "MacGyve (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -209,7 +220,7 @@
     "link": "https://t.me/c/4294632875/22/2334"
   },
   {
-    "id": "tv_0020",
+    "id": "tv_0021",
     "title": "MacGyver(2016) (Stagioni 01-05)",
     "rawTitle": "MacGyver(2016) (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -220,7 +231,7 @@
     "link": "https://t.me/c/4294632875/22/2474"
   },
   {
-    "id": "tv_0021",
+    "id": "tv_0022",
     "title": "Mare Fuori (Stagioni 01-06)",
     "rawTitle": "Mare Fuori (Stagioni 01-06)",
     "category": "AVVENTURA",
@@ -231,7 +242,7 @@
     "link": "https://t.me/c/4294632875/22/52"
   },
   {
-    "id": "tv_0022",
+    "id": "tv_0023",
     "title": "Mina Settembre (Stagioni 01-03)",
     "rawTitle": "Mina Settembre (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -242,7 +253,7 @@
     "link": "https://t.me/c/4294632875/22/1277"
   },
   {
-    "id": "tv_0023",
+    "id": "tv_0024",
     "title": "Motorvalley (Stagione 01-01)",
     "rawTitle": "Motorvalley (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -253,7 +264,7 @@
     "link": "https://t.me/c/4294632875/22/3248"
   },
   {
-    "id": "tv_0024",
+    "id": "tv_0025",
     "title": "Neagley (Stagione 01-01)",
     "rawTitle": "Neagley (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -264,7 +275,7 @@
     "link": "https://t.me/c/4294632875/24/3285"
   },
   {
-    "id": "tv_0025",
+    "id": "tv_0026",
     "title": "Ray Donovan (Stagioni 01-07)",
     "rawTitle": "Ray Donovan (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -275,7 +286,7 @@
     "link": "https://t.me/c/4294632875/32/3388"
   },
   {
-    "id": "tv_0026",
+    "id": "tv_0027",
     "title": "Rescue Me (Stagioni 01-07)",
     "rawTitle": "Rescue Me (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -286,7 +297,7 @@
     "link": "https://t.me/c/4294632875/32/3294"
   },
   {
-    "id": "tv_0027",
+    "id": "tv_0028",
     "title": "Romanzo Criminale (Stagioni 01-02)",
     "rawTitle": "Romanzo Criminale (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -297,7 +308,7 @@
     "link": "https://t.me/c/4294632875/32/220"
   },
   {
-    "id": "tv_0028",
+    "id": "tv_0029",
     "title": "Sons of Anarchy (Stagioni 01-07)",
     "rawTitle": "Sons of Anarchy (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -308,7 +319,7 @@
     "link": "https://t.me/c/4294632875/34/1846"
   },
   {
-    "id": "tv_0029",
+    "id": "tv_0030",
     "title": "Stranger Things (Stagione 01-05)",
     "rawTitle": "Stranger Things (Stagione 01-05)",
     "category": "AVVENTURA",
@@ -319,7 +330,7 @@
     "link": "https://t.me/c/4294632875/34/947"
   },
   {
-    "id": "tv_0030",
+    "id": "tv_0031",
     "title": "Suburra (Stagioni 01-03)",
     "rawTitle": "Suburra (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -330,7 +341,7 @@
     "link": "https://t.me/c/4294632875/34/195"
   },
   {
-    "id": "tv_0031",
+    "id": "tv_0032",
     "title": "SuburraEterna (Stagione 01-01)",
     "rawTitle": "SuburraEterna (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -341,7 +352,7 @@
     "link": "https://t.me/c/4294632875/34/3020"
   },
   {
-    "id": "tv_0032",
+    "id": "tv_0033",
     "title": "The Bad Guy (Stagioni 01-02)",
     "rawTitle": "The Bad Guy (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -352,7 +363,7 @@
     "link": "https://t.me/c/4294632875/36/1833"
   },
   {
-    "id": "tv_0033",
+    "id": "tv_0034",
     "title": "The Newsroom (Stagioni 01-03)",
     "rawTitle": "The Newsroom (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -363,7 +374,7 @@
     "link": "https://t.me/c/4294632875/36/3471"
   },
   {
-    "id": "tv_0034",
+    "id": "tv_0035",
     "title": "The Office (Stagioni 01-09)",
     "rawTitle": "The Office (Stagioni 01-09)",
     "category": "AVVENTURA",
@@ -374,7 +385,7 @@
     "link": "https://t.me/c/4294632875/36/1628"
   },
   {
-    "id": "tv_0035",
+    "id": "tv_0036",
     "title": "The Walking Dead (Stagioni 01-11)",
     "rawTitle": "The Walking Dead (Stagioni 01-11)",
     "category": "AVVENTURA",
@@ -385,7 +396,7 @@
     "link": "https://t.me/c/4294632875/36/1314"
   },
   {
-    "id": "tv_0036",
+    "id": "tv_0037",
     "title": "The Walking Dead Daryl Dixon (Stagioni 01-03)",
     "rawTitle": "The Walking Dead Daryl Dixon (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -396,7 +407,7 @@
     "link": "https://t.me/c/4294632875/36/1492"
   },
   {
-    "id": "tv_0037",
+    "id": "tv_0038",
     "title": "The Walking Dead Dead City (Stagioni 01-03)",
     "rawTitle": "The Walking Dead Dead City (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -407,7 +418,7 @@
     "link": "https://t.me/c/4294632875/36/1512"
   },
   {
-    "id": "tv_0038",
+    "id": "tv_0039",
     "title": "The Walking Dead The Ones Who Live (Stagioni 01-01)",
     "rawTitle": "The Walking Dead The Ones Who Live (Stagioni 01-01)",
     "category": "AVVENTURA",
@@ -418,7 +429,7 @@
     "link": "https://t.me/c/4294632875/36/1535"
   },
   {
-    "id": "tv_0039",
+    "id": "tv_0040",
     "title": "The Walking Dead World Beyond (Stagioni 01-02)",
     "rawTitle": "The Walking Dead World Beyond (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -429,7 +440,7 @@
     "link": "https://t.me/c/4294632875/36/1542"
   },
   {
-    "id": "tv_0040",
+    "id": "tv_0041",
     "title": "Twisted Metal (Stagioni 01-02)",
     "rawTitle": "Twisted Metal (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -440,7 +451,7 @@
     "link": "https://t.me/c/4294632875/36/3262"
   },
   {
-    "id": "tv_0041",
+    "id": "tv_0042",
     "title": "Un Medico In Famiglia (Stagioni 01-10)",
     "rawTitle": "Un Medico In Famiglia (Stagioni 01-10)",
     "category": "AVVENTURA",
@@ -451,7 +462,7 @@
     "link": "https://t.me/c/4294632875/38/990"
   },
   {
-    "id": "tv_0042",
+    "id": "tv_0043",
     "title": "Madam Secretary (Stagioni 01-06)",
     "rawTitle": "Madam Secretary (Stagioni 01-06)",
     "category": "AVVENTURA",
@@ -462,7 +473,7 @@
     "link": "https://t.me/c/4294632875/22/3497"
   },
   {
-    "id": "tv_0043",
+    "id": "tv_0044",
     "title": "Designator Survivor (Stagioni 01-03)",
     "rawTitle": "Designator Survivor (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -473,7 +484,7 @@
     "link": "https://t.me/c/4294632875/8/3618"
   },
   {
-    "id": "tv_0044",
+    "id": "tv_0045",
     "title": "The Resident (Stagioni 01-06)",
     "rawTitle": "The Resident (Stagioni 01-06)",
     "category": "AVVENTURA",
@@ -484,7 +495,7 @@
     "link": "https://t.me/c/4294632875/36/3672"
   },
   {
-    "id": "tv_0045",
+    "id": "tv_0046",
     "title": "Station 19 (Stagioni 01-07)",
     "rawTitle": "Station 19 (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -495,7 +506,7 @@
     "link": "https://t.me/c/4294632875/34/3780"
   },
   {
-    "id": "tv_0046",
+    "id": "tv_0047",
     "title": "Code Black (Stagioni 01-03)",
     "rawTitle": "Code Black (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -506,7 +517,7 @@
     "link": "https://t.me/c/4294632875/6/3886"
   },
   {
-    "id": "tv_0047",
+    "id": "tv_0048",
     "title": "Transplant (Stagioni 01-03)",
     "rawTitle": "Transplant (Stagioni 01-03)",
     "category": "AVVENTURA",
@@ -517,7 +528,7 @@
     "link": "https://t.me/c/4294632875/36/3934"
   },
   {
-    "id": "tv_0048",
+    "id": "tv_0049",
     "title": "Private Practice (Stagioni 01-06)",
     "rawTitle": "Private Practice (Stagioni 01-06)",
     "category": "AVVENTURA",
@@ -528,7 +539,7 @@
     "link": "https://t.me/c/4294632875/28/3984"
   },
   {
-    "id": "tv_0049",
+    "id": "tv_0050",
     "title": "Royal Pains (Stagioni 01-08)",
     "rawTitle": "Royal Pains (Stagioni 01-08)",
     "category": "AVVENTURA",
@@ -539,7 +550,7 @@
     "link": "https://t.me/c/4294632875/32/4096"
   },
   {
-    "id": "tv_0050",
+    "id": "tv_0051",
     "title": "Saving Hope (Stagioni 01-05)",
     "rawTitle": "Saving Hope (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -550,7 +561,7 @@
     "link": "https://t.me/c/4294632875/34/4202"
   },
   {
-    "id": "tv_0051",
+    "id": "tv_0052",
     "title": "Seal Team (Stagioni 01-07)",
     "rawTitle": "Seal Team (Stagioni 01-07)",
     "category": "AVVENTURA",
@@ -561,7 +572,7 @@
     "link": "https://t.me/c/4294632875/34/4288"
   },
   {
-    "id": "tv_0052",
+    "id": "tv_0053",
     "title": "SWAT (Stagioni 01-08)",
     "rawTitle": "SWAT (Stagioni 01-08)",
     "category": "AVVENTURA",
@@ -572,7 +583,7 @@
     "link": "https://t.me/c/4294632875/34/4401"
   },
   {
-    "id": "tv_0053",
+    "id": "tv_0054",
     "title": "Midnight Family (Stagione 01-01)",
     "rawTitle": "Midnight Family (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -583,7 +594,7 @@
     "link": "https://t.me/c/4294632875/22/4565"
   },
   {
-    "id": "tv_0054",
+    "id": "tv_0055",
     "title": "New Amsterdam (Stagioni 01-05)",
     "rawTitle": "New Amsterdam (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -594,7 +605,7 @@
     "link": "https://t.me/c/4294632875/24/4576"
   },
   {
-    "id": "tv_0055",
+    "id": "tv_0056",
     "title": "Agent Carter (Stagioni 01-02)",
     "rawTitle": "Agent Carter (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -605,7 +616,7 @@
     "link": "https://t.me/c/4294632875/2/4666"
   },
   {
-    "id": "tv_0056",
+    "id": "tv_0057",
     "title": "Attenti A Quei Due (Stagione 01-01",
     "rawTitle": "Attenti A Quei Due (Stagione 01-01",
     "category": "AVVENTURA",
@@ -616,7 +627,7 @@
     "link": "https://t.me/c/4294632875/2/4685"
   },
   {
-    "id": "tv_0057",
+    "id": "tv_0058",
     "title": "Venne Dal Freddo (Stagione 01-01)",
     "rawTitle": "Venne Dal Freddo (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -627,7 +638,7 @@
     "link": "https://t.me/c/4294632875/40/4710"
   },
   {
-    "id": "tv_0058",
+    "id": "tv_0059",
     "title": "The Recruit (Stagioni 01-02)",
     "rawTitle": "The Recruit (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -638,7 +649,7 @@
     "link": "https://t.me/c/4294632875/36/4719"
   },
   {
-    "id": "tv_0059",
+    "id": "tv_0060",
     "title": "The Agency (Stagioni 01-02)",
     "rawTitle": "The Agency (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -649,7 +660,7 @@
     "link": "https://t.me/c/4294632875/36/4734"
   },
   {
-    "id": "tv_0060",
+    "id": "tv_0061",
     "title": "The Agency 2024 (Stagioni 01-02)",
     "rawTitle": "The Agency 2024 (Stagioni 01-02)",
     "category": "AVVENTURA",
@@ -660,7 +671,7 @@
     "link": "https://t.me/c/4294632875/36/4779"
   },
   {
-    "id": "tv_0061",
+    "id": "tv_0062",
     "title": "Outer Banks (Stagioni 01-05)",
     "rawTitle": "Outer Banks (Stagioni 01-05)",
     "category": "AVVENTURA",
@@ -671,7 +682,7 @@
     "link": "https://t.me/c/4294632875/26/4800"
   },
   {
-    "id": "tv_0062",
+    "id": "tv_0063",
     "title": "Entrevias (Stagioni 01-04)",
     "rawTitle": "Entrevias (Stagioni 01-04)",
     "category": "AVVENTURA",
@@ -682,7 +693,7 @@
     "link": "https://t.me/c/4294632875/10/4851"
   },
   {
-    "id": "tv_0063",
+    "id": "tv_0064",
     "title": "Fauda (Stagione 01-05)",
     "rawTitle": "Fauda (Stagione 01-05)",
     "category": "AVVENTURA",
@@ -693,7 +704,7 @@
     "link": "https://t.me/c/4294632875/12/4884"
   },
   {
-    "id": "tv_0064",
+    "id": "tv_0065",
     "title": "Far from Home (Stagione 01-01)",
     "rawTitle": "Far from Home (Stagione 01-01)",
     "category": "AVVENTURA",
@@ -704,7 +715,7 @@
     "link": "https://t.me/c/4332701810/12/8040"
   },
   {
-    "id": "tv_0065",
+    "id": "tv_0066",
     "title": "Abbott Elementary (Stagioni 01-05)",
     "rawTitle": "Abbott Elementary (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -715,7 +726,7 @@
     "link": "https://t.me/c/4332701810/2/2491"
   },
   {
-    "id": "tv_0066",
+    "id": "tv_0067",
     "title": "Amiche Per La Morte Dead To Me (Stagioni 01-03)",
     "rawTitle": "Amiche Per La Morte Dead To Me (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -726,7 +737,7 @@
     "link": "https://t.me/c/4332701810/2/3711"
   },
   {
-    "id": "tv_0067",
+    "id": "tv_0068",
     "title": "And Just Like That (Stagioni 01-03)",
     "rawTitle": "And Just Like That (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -737,7 +748,7 @@
     "link": "https://t.me/c/4332701810/2/4336"
   },
   {
-    "id": "tv_0068",
+    "id": "tv_0069",
     "title": "Atlanta (Stagioni 01-04)",
     "rawTitle": "Atlanta (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -748,7 +759,7 @@
     "link": "https://t.me/c/4332701810/2/2603"
   },
   {
-    "id": "tv_0069",
+    "id": "tv_0070",
     "title": "Boris (Stagioni 01-04)",
     "rawTitle": "Boris (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -759,7 +770,7 @@
     "link": "https://t.me/c/4332701810/4/1042"
   },
   {
-    "id": "tv_0070",
+    "id": "tv_0071",
     "title": "Call My Agent (Stagioni 01-03)",
     "rawTitle": "Call My Agent (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -770,7 +781,7 @@
     "link": "https://t.me/c/4332701810/6/4418"
   },
   {
-    "id": "tv_0071",
+    "id": "tv_0072",
     "title": "Campus Drivers (Stagione 01-01)",
     "rawTitle": "Campus Drivers (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -781,7 +792,7 @@
     "link": "https://t.me/c/4332701810/6/7605"
   },
   {
-    "id": "tv_0072",
+    "id": "tv_0073",
     "title": "C'è Sempre Il Sole a Philadelphia (Stagioni 01-16)",
     "rawTitle": "C'è Sempre Il Sole a Philadelphia (Stagioni 01-16)",
     "category": "COMMEDIA",
@@ -792,7 +803,7 @@
     "link": "https://t.me/c/4332701810/6/2645"
   },
   {
-    "id": "tv_0073",
+    "id": "tv_0074",
     "title": "Che Dio Ci Aiuti (Stagioni 01-08)",
     "rawTitle": "Che Dio Ci Aiuti (Stagioni 01-08)",
     "category": "COMMEDIA",
@@ -803,7 +814,7 @@
     "link": "https://t.me/c/4332701810/6/547"
   },
   {
-    "id": "tv_0074",
+    "id": "tv_0075",
     "title": "Cheers Cin Cin (Stagioni 01-11)",
     "rawTitle": "Cheers Cin Cin (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -814,7 +825,7 @@
     "link": "https://t.me/c/4332701810/6/6997"
   },
   {
-    "id": "tv_0075",
+    "id": "tv_0076",
     "title": "Community (Stagioni 01-06)",
     "rawTitle": "Community (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -825,7 +836,7 @@
     "link": "https://t.me/c/4332701810/6/2935"
   },
   {
-    "id": "tv_0076",
+    "id": "tv_0077",
     "title": "Crazy Ex-Girlfriend (Stagioni 01-04)",
     "rawTitle": "Crazy Ex-Girlfriend (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -836,7 +847,7 @@
     "link": "https://t.me/c/4332701810/6/5639"
   },
   {
-    "id": "tv_0077",
+    "id": "tv_0078",
     "title": "Creature Grandi e Piccole (Stagioni 01-03)",
     "rawTitle": "Creature Grandi e Piccole (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -847,7 +858,7 @@
     "link": "https://t.me/c/4332701810/6/7769"
   },
   {
-    "id": "tv_0078",
+    "id": "tv_0079",
     "title": "Dawson's Creek (Stagioni 01-06)",
     "rawTitle": "Dawson's Creek (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -858,7 +869,7 @@
     "link": "https://t.me/c/4332701810/8/4916"
   },
   {
-    "id": "tv_0079",
+    "id": "tv_0080",
     "title": "Desperate Housewives (Stagioni 01-08)",
     "rawTitle": "Desperate Housewives (Stagioni 01-08)",
     "category": "COMMEDIA",
@@ -869,7 +880,7 @@
     "link": "https://t.me/c/4332701810/8/1392"
   },
   {
-    "id": "tv_0080",
+    "id": "tv_0081",
     "title": "Diario Di Una Nerd Superstar (Stagioni 01-05)",
     "rawTitle": "Diario Di Una Nerd Superstar (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -880,7 +891,7 @@
     "link": "https://t.me/c/4332701810/8/6573"
   },
   {
-    "id": "tv_0081",
+    "id": "tv_0082",
     "title": "Due Uomini e Mezzo (Stagioni 01-12)",
     "rawTitle": "Due Uomini e Mezzo (Stagioni 01-12)",
     "category": "COMMEDIA",
@@ -891,7 +902,7 @@
     "link": "https://t.me/c/4332701810/8/1669"
   },
   {
-    "id": "tv_0082",
+    "id": "tv_0083",
     "title": "Emily in Paris (Stagioni 01-05)",
     "rawTitle": "Emily in Paris (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -902,7 +913,7 @@
     "link": "https://t.me/c/4332701810/10/1093"
   },
   {
-    "id": "tv_0083",
+    "id": "tv_0084",
     "title": "Faking It Piu Che Amiche (Stagioni 01-03)",
     "rawTitle": "Faking It Piu Che Amiche (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -913,7 +924,7 @@
     "link": "https://t.me/c/4332701810/12/5825"
   },
   {
-    "id": "tv_0084",
+    "id": "tv_0085",
     "title": "Fleabag (Stagioni 01-02)",
     "rawTitle": "Fleabag (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -924,7 +935,7 @@
     "link": "https://t.me/c/4332701810/12/4370"
   },
   {
-    "id": "tv_0085",
+    "id": "tv_0086",
     "title": "Frasier (2023 Stagioni 01-02)",
     "rawTitle": "Frasier (2023 Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -935,7 +946,7 @@
     "link": "https://t.me/c/4332701810/12/6169"
   },
   {
-    "id": "tv_0086",
+    "id": "tv_0087",
     "title": "Frasier (Stagioni 01-11)",
     "rawTitle": "Frasier (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -946,7 +957,7 @@
     "link": "https://t.me/c/4332701810/12/5864"
   },
   {
-    "id": "tv_0087",
+    "id": "tv_0088",
     "title": "Friends (Stagione 01-10)",
     "rawTitle": "Friends (Stagione 01-10)",
     "category": "COMMEDIA",
@@ -957,7 +968,7 @@
     "link": "https://t.me/c/4332701810/12/52"
   },
   {
-    "id": "tv_0088",
+    "id": "tv_0089",
     "title": "Generazione 56K (Stagione 01-01)",
     "rawTitle": "Generazione 56K (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -968,7 +979,7 @@
     "link": "https://t.me/c/4332701810/14/6988"
   },
   {
-    "id": "tv_0089",
+    "id": "tv_0090",
     "title": "Georgie And Mandy's First Marriage (Stagioni 01-03)",
     "rawTitle": "Georgie And Mandy's First Marriage (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -979,7 +990,7 @@
     "link": "https://t.me/c/4332701810/14/7329"
   },
   {
-    "id": "tv_0090",
+    "id": "tv_0091",
     "title": "Ghosts US (Stagioni 01-05)",
     "rawTitle": "Ghosts US (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -990,7 +1001,7 @@
     "link": "https://t.me/c/4332701810/14/7493"
   },
   {
-    "id": "tv_0091",
+    "id": "tv_0092",
     "title": "Glee (Stagioni 01-06)",
     "rawTitle": "Glee (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1001,7 +1012,7 @@
     "link": "https://t.me/c/4332701810/14/5045"
   },
   {
-    "id": "tv_0092",
+    "id": "tv_0093",
     "title": "Glow (Stagioni 01-03)",
     "rawTitle": "Glow (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1012,7 +1023,7 @@
     "link": "https://t.me/c/4332701810/14/4437"
   },
   {
-    "id": "tv_0093",
+    "id": "tv_0094",
     "title": "Grace and Frankie (Stagioni 01-07)",
     "rawTitle": "Grace and Frankie (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1023,7 +1034,7 @@
     "link": "https://t.me/c/4332701810/14/2089"
   },
   {
-    "id": "tv_0094",
+    "id": "tv_0095",
     "title": "Gran Hotel (2015 Stagione 01-01)",
     "rawTitle": "Gran Hotel (2015 Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1034,7 +1045,7 @@
     "link": "https://t.me/c/4332701810/14/6913"
   },
   {
-    "id": "tv_0095",
+    "id": "tv_0096",
     "title": "Grand Hotel (2019 Stagione 01-01)",
     "rawTitle": "Grand Hotel (2019 Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1045,7 +1056,7 @@
     "link": "https://t.me/c/4332701810/14/6961"
   },
   {
-    "id": "tv_0096",
+    "id": "tv_0097",
     "title": "Grand Hotel Intrighi e Passioni (Stagioni 01-03)",
     "rawTitle": "Grand Hotel Intrighi e Passioni (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1056,7 +1067,7 @@
     "link": "https://t.me/c/4332701810/14/6920"
   },
   {
-    "id": "tv_0097",
+    "id": "tv_0098",
     "title": "Guida Astrologica Per Cuori Infranti (Stagioni 01-02)",
     "rawTitle": "Guida Astrologica Per Cuori Infranti (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1067,7 +1078,7 @@
     "link": "https://t.me/c/4332701810/14/4396"
   },
   {
-    "id": "tv_0098",
+    "id": "tv_0099",
     "title": "Hacks (Stagioni 01-05)",
     "rawTitle": "Hacks (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -1078,7 +1089,7 @@
     "link": "https://t.me/c/4332701810/16/4679"
   },
   {
-    "id": "tv_0099",
+    "id": "tv_0100",
     "title": "Happy Days (Stagioni 01-11)",
     "rawTitle": "Happy Days (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -1089,7 +1100,7 @@
     "link": "https://t.me/c/4332701810/16/290"
   },
   {
-    "id": "tv_0100",
+    "id": "tv_0101",
     "title": "How I Met Your Mother (Stagioni 01-09)",
     "rawTitle": "How I Met Your Mother (Stagioni 01-09)",
     "category": "COMMEDIA",
@@ -1100,7 +1111,7 @@
     "link": "https://t.me/c/4332701810/16/3900"
   },
   {
-    "id": "tv_0101",
+    "id": "tv_0102",
     "title": "I Cesaroni (Stagioni 01-07)",
     "rawTitle": "I Cesaroni (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1111,7 +1122,7 @@
     "link": "https://t.me/c/4332701810/18/4468"
   },
   {
-    "id": "tv_0102",
+    "id": "tv_0103",
     "title": "Il Bello Delle Donne (Stagioni 01-03)",
     "rawTitle": "Il Bello Delle Donne (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1122,7 +1133,7 @@
     "link": "https://t.me/c/4332701810/18/7268"
   },
   {
-    "id": "tv_0103",
+    "id": "tv_0104",
     "title": "Il Bello Delle Donne Alcuni Anni Dopo (Stagione 01-01)",
     "rawTitle": "Il Bello Delle Donne Alcuni Anni Dopo (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1133,7 +1144,7 @@
     "link": "https://t.me/c/4332701810/18/7305"
   },
   {
-    "id": "tv_0104",
+    "id": "tv_0105",
     "title": "Incastrati (Stagioni 01-02)",
     "rawTitle": "Incastrati (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1144,7 +1155,7 @@
     "link": "https://t.me/c/4332701810/18/6975"
   },
   {
-    "id": "tv_0105",
+    "id": "tv_0106",
     "title": "Jane The Virgin (Stagioni 01-05)",
     "rawTitle": "Jane The Virgin (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -1155,7 +1166,7 @@
     "link": "https://t.me/c/4332701810/5537/5538"
   },
   {
-    "id": "tv_0106",
+    "id": "tv_0107",
     "title": "La Fantastica Signora Maisel (Stagioni 01-05)",
     "rawTitle": "La Fantastica Signora Maisel (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -1166,7 +1177,7 @@
     "link": "https://t.me/c/4332701810/20/4292"
   },
   {
-    "id": "tv_0107",
+    "id": "tv_0108",
     "title": "La Tata (Stagioni 01-06)",
     "rawTitle": "La Tata (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1177,7 +1188,7 @@
     "link": "https://t.me/c/4332701810/20/4108"
   },
   {
-    "id": "tv_0108",
+    "id": "tv_0109",
     "title": "La Vita Segreta Di Una Teenager Americana (Stagioni 01-05)",
     "rawTitle": "La Vita Segreta Di Una Teenager Americana (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -1188,7 +1199,7 @@
     "link": "https://t.me/c/4332701810/20/5703"
   },
   {
-    "id": "tv_0109",
+    "id": "tv_0110",
     "title": "Malcolm Che Vita (Stagione 01-01)",
     "rawTitle": "Malcolm Che Vita (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1199,7 +1210,7 @@
     "link": "https://t.me/c/4332701810/22/2084"
   },
   {
-    "id": "tv_0110",
+    "id": "tv_0111",
     "title": "Malcolm in the Middle (Stagioni 01-07)",
     "rawTitle": "Malcolm in the Middle (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1210,7 +1221,7 @@
     "link": "https://t.me/c/4332701810/22/1932"
   },
   {
-    "id": "tv_0111",
+    "id": "tv_0112",
     "title": "Maschi Veri (Stagioni 01-02)",
     "rawTitle": "Maschi Veri (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1221,7 +1232,7 @@
     "link": "https://t.me/c/4332701810/22/6190"
   },
   {
-    "id": "tv_0112",
+    "id": "tv_0113",
     "title": "Master of None (Stagioni 01-03)",
     "rawTitle": "Master of None (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1232,7 +1243,7 @@
     "link": "https://t.me/c/4332701810/22/3685"
   },
   {
-    "id": "tv_0113",
+    "id": "tv_0114",
     "title": "Melrose Place (Stagioni 01-07)",
     "rawTitle": "Melrose Place (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1243,7 +1254,7 @@
     "link": "https://t.me/c/4332701810/22/6207"
   },
   {
-    "id": "tv_0114",
+    "id": "tv_0115",
     "title": "Modern Family (Stagioni 01-11)",
     "rawTitle": "Modern Family (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -1254,7 +1265,7 @@
     "link": "https://t.me/c/4332701810/22/3434"
   },
   {
-    "id": "tv_0115",
+    "id": "tv_0116",
     "title": "My Sweet Lie (Stagione 01-01)",
     "rawTitle": "My Sweet Lie (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1265,7 +1276,7 @@
     "link": "https://t.me/c/4332701810/22/7388"
   },
   {
-    "id": "tv_0116",
+    "id": "tv_0117",
     "title": "New Girl (Stagioni 01-07)",
     "rawTitle": "New Girl (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1276,7 +1287,7 @@
     "link": "https://t.me/c/4332701810/24/3287"
   },
   {
-    "id": "tv_0117",
+    "id": "tv_0118",
     "title": "Odio il Natale (Stagioni 01-02)",
     "rawTitle": "Odio il Natale (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1287,7 +1298,7 @@
     "link": "https://t.me/c/4332701810/26/4383"
   },
   {
-    "id": "tv_0118",
+    "id": "tv_0119",
     "title": "One Tree Hill (Stagioni 01-09)",
     "rawTitle": "One Tree Hill (Stagioni 01-09)",
     "category": "COMMEDIA",
@@ -1298,7 +1309,7 @@
     "link": "https://t.me/c/4332701810/26/4728"
   },
   {
-    "id": "tv_0119",
+    "id": "tv_0120",
     "title": "Parks and Recreation (Stagioni 01-07)",
     "rawTitle": "Parks and Recreation (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1309,7 +1320,7 @@
     "link": "https://t.me/c/4332701810/28/2317"
   },
   {
-    "id": "tv_0120",
+    "id": "tv_0121",
     "title": "Pesci Piccoli (Stagioni 01-02)",
     "rawTitle": "Pesci Piccoli (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1320,7 +1331,7 @@
     "link": "https://t.me/c/4332701810/28/7314"
   },
   {
-    "id": "tv_0121",
+    "id": "tv_0122",
     "title": "Reservation Dogs (Stagioni 01-02)",
     "rawTitle": "Reservation Dogs (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1331,7 +1342,7 @@
     "link": "https://t.me/c/4332701810/32/2584"
   },
   {
-    "id": "tv_0122",
+    "id": "tv_0123",
     "title": "Schitt's Creek (Stagioni 01-06)",
     "rawTitle": "Schitt's Creek (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1342,7 +1353,7 @@
     "link": "https://t.me/c/4332701810/34/2236"
   },
   {
-    "id": "tv_0123",
+    "id": "tv_0124",
     "title": "Settimo Cielo (Stagioni 01-11)",
     "rawTitle": "Settimo Cielo (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -1353,7 +1364,7 @@
     "link": "https://t.me/c/4332701810/34/6663"
   },
   {
-    "id": "tv_0124",
+    "id": "tv_0125",
     "title": "Sex and the City (Stagioni 01-06)",
     "rawTitle": "Sex and the City (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1364,7 +1375,7 @@
     "link": "https://t.me/c/4332701810/34/1393"
   },
   {
-    "id": "tv_0125",
+    "id": "tv_0126",
     "title": "Sex Education (Stagioni 01-04)",
     "rawTitle": "Sex Education (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -1375,7 +1386,7 @@
     "link": "https://t.me/c/4332701810/34/3254"
   },
   {
-    "id": "tv_0126",
+    "id": "tv_0127",
     "title": "Shrinking (Stagioni 01-03)",
     "rawTitle": "Shrinking (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1386,7 +1397,7 @@
     "link": "https://t.me/c/4332701810/34/4645"
   },
   {
-    "id": "tv_0127",
+    "id": "tv_0128",
     "title": "Sicilia Express (Stagione 01-01)",
     "rawTitle": "Sicilia Express (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1397,7 +1408,7 @@
     "link": "https://t.me/c/4332701810/34/7599"
   },
   {
-    "id": "tv_0128",
+    "id": "tv_0129",
     "title": "Silicon Valley (Stagioni 01-06)",
     "rawTitle": "Silicon Valley (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1408,7 +1419,7 @@
     "link": "https://t.me/c/4332701810/34/2815"
   },
   {
-    "id": "tv_0129",
+    "id": "tv_0130",
     "title": "Skam Italia (Stagioni 01-06)",
     "rawTitle": "Skam Italia (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1419,7 +1430,7 @@
     "link": "https://t.me/c/4332701810/34/699"
   },
   {
-    "id": "tv_0130",
+    "id": "tv_0131",
     "title": "Skins (Stagioni 01-07)",
     "rawTitle": "Skins (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1430,7 +1441,7 @@
     "link": "https://t.me/c/4332701810/34/5167"
   },
   {
-    "id": "tv_0131",
+    "id": "tv_0132",
     "title": "Spin City (Stagioni 01-06)",
     "rawTitle": "Spin City (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1441,7 +1452,7 @@
     "link": "https://t.me/c/4332701810/34/7623"
   },
   {
-    "id": "tv_0132",
+    "id": "tv_0133",
     "title": "Superstore (Stagioni 01-06)",
     "rawTitle": "Superstore (Stagioni 01-06)",
     "category": "COMMEDIA",
@@ -1452,7 +1463,7 @@
     "link": "https://t.me/c/4332701810/34/5372"
   },
   {
-    "id": "tv_0133",
+    "id": "tv_0134",
     "title": "The Bear (Stagioni 01-05)",
     "rawTitle": "The Bear (Stagioni 01-05)",
     "category": "COMMEDIA",
@@ -1463,7 +1474,7 @@
     "link": "https://t.me/c/4332701810/36/2443"
   },
   {
-    "id": "tv_0134",
+    "id": "tv_0135",
     "title": "The Big Bang Theory (Stagioni 01-12)",
     "rawTitle": "The Big Bang Theory (Stagioni 01-12)",
     "category": "COMMEDIA",
@@ -1474,7 +1485,7 @@
     "link": "https://t.me/c/4332701810/36/762"
   },
   {
-    "id": "tv_0135",
+    "id": "tv_0136",
     "title": "The Durrells (Stagioni 01-04)",
     "rawTitle": "The Durrells (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -1485,7 +1496,7 @@
     "link": "https://t.me/c/4332701810/36/7893"
   },
   {
-    "id": "tv_0136",
+    "id": "tv_0137",
     "title": "The Good Place (Stagioni 01-04)",
     "rawTitle": "The Good Place (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -1496,7 +1507,7 @@
     "link": "https://t.me/c/4332701810/36/5486"
   },
   {
-    "id": "tv_0137",
+    "id": "tv_0138",
     "title": "The Other Bennet Sister (Stagione 01-01)",
     "rawTitle": "The Other Bennet Sister (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1507,7 +1518,7 @@
     "link": "https://t.me/c/4332701810/36/7612"
   },
   {
-    "id": "tv_0138",
+    "id": "tv_0139",
     "title": "The Paper (Stagione 01-01)",
     "rawTitle": "The Paper (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1518,7 +1529,7 @@
     "link": "https://t.me/c/4332701810/36/7588"
   },
   {
-    "id": "tv_0139",
+    "id": "tv_0140",
     "title": "The White Lotus (Stagioni 01-03)",
     "rawTitle": "The White Lotus (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1529,7 +1540,7 @@
     "link": "https://t.me/c/4332701810/36/4623"
   },
   {
-    "id": "tv_0140",
+    "id": "tv_0141",
     "title": "Tutti Amano Raymond (Stagioni 01-09)",
     "rawTitle": "Tutti Amano Raymond (Stagioni 01-09)",
     "category": "COMMEDIA",
@@ -1540,7 +1551,7 @@
     "link": "https://t.me/c/4332701810/36/3047"
   },
   {
-    "id": "tv_0141",
+    "id": "tv_0142",
     "title": "Un Professore (Stagioni 01-03)",
     "rawTitle": "Un Professore (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1551,7 +1562,7 @@
     "link": "https://t.me/c/4332701810/38/4255"
   },
   {
-    "id": "tv_0142",
+    "id": "tv_0143",
     "title": "Una Mamma Per Amica (Stagioni 01-07)",
     "rawTitle": "Una Mamma Per Amica (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1562,7 +1573,7 @@
     "link": "https://t.me/c/4332701810/38/3742"
   },
   {
-    "id": "tv_0143",
+    "id": "tv_0144",
     "title": "Unbreakable Kimmy Schmidt (Stagioni 01-04)",
     "rawTitle": "Unbreakable Kimmy Schmidt (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -1573,7 +1584,7 @@
     "link": "https://t.me/c/4332701810/38/2184"
   },
   {
-    "id": "tv_0144",
+    "id": "tv_0145",
     "title": "Veep Vicepresidente Incompetente (Stagioni 01-07)",
     "rawTitle": "Veep Vicepresidente Incompetente (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1584,7 +1595,7 @@
     "link": "https://t.me/c/4332701810/40/2869"
   },
   {
-    "id": "tv_0145",
+    "id": "tv_0146",
     "title": "Vita da Carlo (Stagioni 01-04)",
     "rawTitle": "Vita da Carlo (Stagioni 01-04)",
     "category": "COMMEDIA",
@@ -1595,7 +1606,7 @@
     "link": "https://t.me/c/4332701810/40/6425"
   },
   {
-    "id": "tv_0146",
+    "id": "tv_0147",
     "title": "Weeds (Stagioni 01-08)",
     "rawTitle": "Weeds (Stagioni 01-08)",
     "category": "COMMEDIA",
@@ -1606,7 +1617,7 @@
     "link": "https://t.me/c/4332701810/1144/7791"
   },
   {
-    "id": "tv_0147",
+    "id": "tv_0148",
     "title": "Wellmania (Stagione 01-01)",
     "rawTitle": "Wellmania (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1617,7 +1628,7 @@
     "link": "https://t.me/c/4332701810/1144/7920"
   },
   {
-    "id": "tv_0148",
+    "id": "tv_0149",
     "title": "Will & Grace (Stagioni 01-11)",
     "rawTitle": "Will & Grace (Stagioni 01-11)",
     "category": "COMMEDIA",
@@ -1628,7 +1639,7 @@
     "link": "https://t.me/c/4332701810/1144/1145"
   },
   {
-    "id": "tv_0149",
+    "id": "tv_0150",
     "title": "Wonder Man (Stagione 01-01)",
     "rawTitle": "Wonder Man (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1639,7 +1650,7 @@
     "link": "https://t.me/c/4332701810/1144/7484"
   },
   {
-    "id": "tv_0150",
+    "id": "tv_0151",
     "title": "Young Rock (Stagioni 01-02)",
     "rawTitle": "Young Rock (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1650,7 +1661,7 @@
     "link": "https://t.me/c/4332701810/46/7929"
   },
   {
-    "id": "tv_0151",
+    "id": "tv_0152",
     "title": "Young Sheldon (Stagioni 01-07)",
     "rawTitle": "Young Sheldon (Stagioni 01-07)",
     "category": "COMMEDIA",
@@ -1661,7 +1672,7 @@
     "link": "https://t.me/c/4332701810/46/5230"
   },
   {
-    "id": "tv_0152",
+    "id": "tv_0153",
     "title": "Zero (Stagione 01-01)",
     "rawTitle": "Zero (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1672,7 +1683,7 @@
     "link": "https://t.me/c/4332701810/42/4409"
   },
   {
-    "id": "tv_0153",
+    "id": "tv_0154",
     "title": "No Activity Niente Da Segnalare (Stagione 01-01)",
     "rawTitle": "No Activity Niente Da Segnalare (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1683,7 +1694,7 @@
     "link": "https://t.me/c/4332701810/24/7954"
   },
   {
-    "id": "tv_0154",
+    "id": "tv_0155",
     "title": "Natale Con Uno Sconosciuto (Stagioni 01-03)",
     "rawTitle": "Natale Con Uno Sconosciuto (Stagioni 01-03)",
     "category": "COMMEDIA",
@@ -1694,7 +1705,7 @@
     "link": "https://t.me/c/4332701810/24/7961"
   },
   {
-    "id": "tv_0155",
+    "id": "tv_0156",
     "title": "Nessuna Traccia o Quasi (Stagione 01-01)",
     "rawTitle": "Nessuna Traccia o Quasi (Stagione 01-01)",
     "category": "COMMEDIA",
@@ -1705,7 +1716,7 @@
     "link": "https://t.me/c/4332701810/24/7982"
   },
   {
-    "id": "tv_0156",
+    "id": "tv_0157",
     "title": "E Arrivata La Felicita (Stagioni 01-02)",
     "rawTitle": "E Arrivata La Felicita (Stagioni 01-02)",
     "category": "COMMEDIA",
@@ -1716,7 +1727,18 @@
     "link": "https://t.me/c/4332701810/10/7991"
   },
   {
-    "id": "tv_0157",
+    "id": "tv_0158",
+    "title": "2 Broke Girls (Stagioni 01-06)",
+    "rawTitle": "2 Broke Girls (Stagioni 01-06)",
+    "category": "COMMEDIA",
+    "sheet": "COMMEDIA",
+    "episodes": 138,
+    "seasons": "6 Stagioni",
+    "totalSeasons": 6,
+    "link": "https://t.me/c/4332701810/50/8046"
+  },
+  {
+    "id": "tv_0159",
     "title": "12 Monkeys (Stagioni 01-04)",
     "rawTitle": "12 Monkeys (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -1727,7 +1749,7 @@
     "link": "https://t.me/c/4341962422/50/3578"
   },
   {
-    "id": "tv_0158",
+    "id": "tv_0160",
     "title": "1899 (Stagione 01-01)",
     "rawTitle": "1899 (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1738,7 +1760,7 @@
     "link": "https://t.me/c/4341962422/50/3561"
   },
   {
-    "id": "tv_0159",
+    "id": "tv_0161",
     "title": "Altered Carbon (Stagioni 01-02)",
     "rawTitle": "Altered Carbon (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -1749,7 +1771,7 @@
     "link": "https://t.me/c/4341962422/2/1793"
   },
   {
-    "id": "tv_0160",
+    "id": "tv_0162",
     "title": "Arrow (Stagioni 01-08)",
     "rawTitle": "Arrow (Stagioni 01-08)",
     "category": "FANTASCIENZA",
@@ -1760,7 +1782,7 @@
     "link": "https://t.me/c/4341962422/2/2382"
   },
   {
-    "id": "tv_0161",
+    "id": "tv_0163",
     "title": "Battlestar Galactica (2003 Stagione 01-01)",
     "rawTitle": "Battlestar Galactica (2003 Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1771,7 +1793,7 @@
     "link": "https://t.me/c/4341962422/4/1980"
   },
   {
-    "id": "tv_0162",
+    "id": "tv_0164",
     "title": "Battlestar Galactica (Stagioni 01-04)",
     "rawTitle": "Battlestar Galactica (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -1782,7 +1804,7 @@
     "link": "https://t.me/c/4341962422/4/1906"
   },
   {
-    "id": "tv_0163",
+    "id": "tv_0165",
     "title": "Battlestar Galactica(1978 Stagione 01-01)",
     "rawTitle": "Battlestar Galactica(1978 Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1793,7 +1815,7 @@
     "link": "https://t.me/c/4341962422/4/1983"
   },
   {
-    "id": "tv_0164",
+    "id": "tv_0166",
     "title": "Battlestar Galactica(1980 Stagione 01-01)",
     "rawTitle": "Battlestar Galactica(1980 Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1804,7 +1826,7 @@
     "link": "https://t.me/c/4341962422/4/2005"
   },
   {
-    "id": "tv_0165",
+    "id": "tv_0167",
     "title": "Bionic Woman (Stagione 01-01)",
     "rawTitle": "Bionic Woman (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1815,7 +1837,7 @@
     "link": "https://t.me/c/4341962422/4/3161"
   },
   {
-    "id": "tv_0166",
+    "id": "tv_0168",
     "title": "Black Mirror (Stagioni 01-07)",
     "rawTitle": "Black Mirror (Stagioni 01-07)",
     "category": "FANTASCIENZA",
@@ -1826,7 +1848,7 @@
     "link": "https://t.me/c/4341962422/4/193"
   },
   {
-    "id": "tv_0167",
+    "id": "tv_0169",
     "title": "Blade Runner 2099 (Stagione 01-01)",
     "rawTitle": "Blade Runner 2099 (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1837,7 +1859,7 @@
     "link": "https://t.me/c/4341962422/4/3715"
   },
   {
-    "id": "tv_0168",
+    "id": "tv_0170",
     "title": "Colony (Stagioni 01-03)",
     "rawTitle": "Colony (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -1848,7 +1870,7 @@
     "link": "https://t.me/c/4341962422/6/3263"
   },
   {
-    "id": "tv_0169",
+    "id": "tv_0171",
     "title": "Continuum (Stagioni 01-04)",
     "rawTitle": "Continuum (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -1859,7 +1881,7 @@
     "link": "https://t.me/c/4341962422/6/3406"
   },
   {
-    "id": "tv_0170",
+    "id": "tv_0172",
     "title": "Counterpart (Stagioni 01-02)",
     "rawTitle": "Counterpart (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -1870,7 +1892,7 @@
     "link": "https://t.me/c/4341962422/6/3020"
   },
   {
-    "id": "tv_0171",
+    "id": "tv_0173",
     "title": "Daredevil (Stagioni 01-03)",
     "rawTitle": "Daredevil (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -1881,7 +1903,7 @@
     "link": "https://t.me/c/4341962422/8/1550"
   },
   {
-    "id": "tv_0172",
+    "id": "tv_0174",
     "title": "Daredevil Rinascita (Stagioni 01-02)",
     "rawTitle": "Daredevil Rinascita (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -1892,7 +1914,7 @@
     "link": "https://t.me/c/4341962422/8/1590"
   },
   {
-    "id": "tv_0173",
+    "id": "tv_0175",
     "title": "Defiance (Stagioni 01-03)",
     "rawTitle": "Defiance (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -1903,7 +1925,7 @@
     "link": "https://t.me/c/4341962422/8/3223"
   },
   {
-    "id": "tv_0174",
+    "id": "tv_0176",
     "title": "Devs (Stagione 01-01)",
     "rawTitle": "Devs (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1914,7 +1936,7 @@
     "link": "https://t.me/c/4341962422/8/3802"
   },
   {
-    "id": "tv_0175",
+    "id": "tv_0177",
     "title": "Falling Skies (Stagioni 01-05)",
     "rawTitle": "Falling Skies (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -1925,7 +1947,7 @@
     "link": "https://t.me/c/4341962422/12/3170"
   },
   {
-    "id": "tv_0176",
+    "id": "tv_0178",
     "title": "Fallout (Stagioni 01-02)",
     "rawTitle": "Fallout (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -1936,7 +1958,7 @@
     "link": "https://t.me/c/4341962422/12/2838"
   },
   {
-    "id": "tv_0177",
+    "id": "tv_0179",
     "title": "FlashForward (Stagione 01-01)",
     "rawTitle": "FlashForward (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -1947,7 +1969,7 @@
     "link": "https://t.me/c/4341962422/12/2947"
   },
   {
-    "id": "tv_0178",
+    "id": "tv_0180",
     "title": "Foundation (Stagioni 01-03)",
     "rawTitle": "Foundation (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -1958,7 +1980,7 @@
     "link": "https://t.me/c/4341962422/12/1812"
   },
   {
-    "id": "tv_0179",
+    "id": "tv_0181",
     "title": "Fringe (Stagioni 01-05)",
     "rawTitle": "Fringe (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -1969,7 +1991,7 @@
     "link": "https://t.me/c/4341962422/12/484"
   },
   {
-    "id": "tv_0180",
+    "id": "tv_0182",
     "title": "Halo (Stagioni 01-02)",
     "rawTitle": "Halo (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -1980,7 +2002,7 @@
     "link": "https://t.me/c/4341962422/16/1751"
   },
   {
-    "id": "tv_0181",
+    "id": "tv_0183",
     "title": "Hawkeye (Stagioni 01-01)",
     "rawTitle": "Hawkeye (Stagioni 01-01)",
     "category": "FANTASCIENZA",
@@ -1991,7 +2013,7 @@
     "link": "https://t.me/c/4341962422/16/1736"
   },
   {
-    "id": "tv_0182",
+    "id": "tv_0184",
     "title": "Heroes (Stagioni 01-04)",
     "rawTitle": "Heroes (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2002,7 +2024,7 @@
     "link": "https://t.me/c/4341962422/16/2855"
   },
   {
-    "id": "tv_0183",
+    "id": "tv_0185",
     "title": "Heroes Reborn (Stagione 01-01)",
     "rawTitle": "Heroes Reborn (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2013,7 +2035,7 @@
     "link": "https://t.me/c/4341962422/16/2933"
   },
   {
-    "id": "tv_0184",
+    "id": "tv_0186",
     "title": "Il Problema Dei 3 Corpi (Stagione 01-01)",
     "rawTitle": "Il Problema Dei 3 Corpi (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2024,7 +2046,7 @@
     "link": "https://t.me/c/4341962422/18/585"
   },
   {
-    "id": "tv_0185",
+    "id": "tv_0187",
     "title": "Into the Night (Stagioni 01-02)",
     "rawTitle": "Into the Night (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2035,7 +2057,7 @@
     "link": "https://t.me/c/4341962422/18/3486"
   },
   {
-    "id": "tv_0186",
+    "id": "tv_0188",
     "title": "Iron Fist (Stagioni 01-02)",
     "rawTitle": "Iron Fist (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2046,7 +2068,7 @@
     "link": "https://t.me/c/4341962422/18/1703"
   },
   {
-    "id": "tv_0187",
+    "id": "tv_0189",
     "title": "Jessica Jones (Stagioni 01-03)",
     "rawTitle": "Jessica Jones (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2057,7 +2079,7 @@
     "link": "https://t.me/c/4341962422/1635/1636"
   },
   {
-    "id": "tv_0188",
+    "id": "tv_0190",
     "title": "Lanterns (Stagione 01-01)",
     "rawTitle": "Lanterns (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2068,7 +2090,7 @@
     "link": "https://t.me/c/4341962422/20/3652"
   },
   {
-    "id": "tv_0189",
+    "id": "tv_0191",
     "title": "Loki (Stagioni 01-02)",
     "rawTitle": "Loki (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2079,7 +2101,7 @@
     "link": "https://t.me/c/4341962422/20/180"
   },
   {
-    "id": "tv_0190",
+    "id": "tv_0192",
     "title": "Luke Cage (Stagioni 01-02)",
     "rawTitle": "Luke Cage (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2090,7 +2112,7 @@
     "link": "https://t.me/c/4341962422/20/1676"
   },
   {
-    "id": "tv_0191",
+    "id": "tv_0193",
     "title": "Maniac (Stagione 01-01)",
     "rawTitle": "Maniac (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2101,7 +2123,7 @@
     "link": "https://t.me/c/4341962422/22/3811"
   },
   {
-    "id": "tv_0192",
+    "id": "tv_0194",
     "title": "Moon Knight (Stagione 01-01)",
     "rawTitle": "Moon Knight (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2112,7 +2134,7 @@
     "link": "https://t.me/c/4341962422/22/1743"
   },
   {
-    "id": "tv_0193",
+    "id": "tv_0195",
     "title": "Notte Stellata (Stagione 01-01)",
     "rawTitle": "Notte Stellata (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2123,7 +2145,7 @@
     "link": "https://t.me/c/4341962422/24/3061"
   },
   {
-    "id": "tv_0194",
+    "id": "tv_0196",
     "title": "Raised by Wolves (Stagioni 01-02)",
     "rawTitle": "Raised by Wolves (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2134,7 +2156,7 @@
     "link": "https://t.me/c/4341962422/32/3001"
   },
   {
-    "id": "tv_0195",
+    "id": "tv_0197",
     "title": "Resident Alien (Stagioni 01-04)",
     "rawTitle": "Resident Alien (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2145,7 +2167,7 @@
     "link": "https://t.me/c/4341962422/32/3670"
   },
   {
-    "id": "tv_0196",
+    "id": "tv_0198",
     "title": "Revolution (Stagioni 01-02)",
     "rawTitle": "Revolution (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2156,7 +2178,7 @@
     "link": "https://t.me/c/4341962422/32/3300"
   },
   {
-    "id": "tv_0197",
+    "id": "tv_0199",
     "title": "Scissione (Stagioni 01-02)",
     "rawTitle": "Scissione (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2167,7 +2189,7 @@
     "link": "https://t.me/c/4341962422/34/1493"
   },
   {
-    "id": "tv_0198",
+    "id": "tv_0200",
     "title": "Sense8 (Stagioni 01-02)",
     "rawTitle": "Sense8 (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2178,7 +2200,7 @@
     "link": "https://t.me/c/4341962422/34/1750"
   },
   {
-    "id": "tv_0199",
+    "id": "tv_0201",
     "title": "Silo (Stagioni 01-03)",
     "rawTitle": "Silo (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2189,7 +2211,7 @@
     "link": "https://t.me/c/4341962422/34/2739"
   },
   {
-    "id": "tv_0200",
+    "id": "tv_0202",
     "title": "Smallville (Stagioni 01-10)",
     "rawTitle": "Smallville (Stagioni 01-10)",
     "category": "FANTASCIENZA",
@@ -2200,7 +2222,7 @@
     "link": "https://t.me/c/4341962422/34/265"
   },
   {
-    "id": "tv_0201",
+    "id": "tv_0203",
     "title": "Snowpiercer (Stagioni 01-03)",
     "rawTitle": "Snowpiercer (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2211,7 +2233,7 @@
     "link": "https://t.me/c/4341962422/34/2970"
   },
   {
-    "id": "tv_0202",
+    "id": "tv_0204",
     "title": "Spider Noir (Stagione 01-01)",
     "rawTitle": "Spider Noir (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2222,7 +2244,7 @@
     "link": "https://t.me/c/4341962422/34/3633"
   },
   {
-    "id": "tv_0203",
+    "id": "tv_0205",
     "title": "Star Trek (Stagioni 01-03)",
     "rawTitle": "Star Trek (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2233,7 +2255,7 @@
     "link": "https://t.me/c/4341962422/34/594"
   },
   {
-    "id": "tv_0204",
+    "id": "tv_0206",
     "title": "Star Trek Deep Space Nine (Stagioni 01-07)",
     "rawTitle": "Star Trek Deep Space Nine (Stagioni 01-07)",
     "category": "FANTASCIENZA",
@@ -2244,7 +2266,7 @@
     "link": "https://t.me/c/4341962422/34/1179"
   },
   {
-    "id": "tv_0205",
+    "id": "tv_0207",
     "title": "Star Trek Discovery (Stagioni 01-05)",
     "rawTitle": "Star Trek Discovery (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -2255,7 +2277,7 @@
     "link": "https://t.me/c/4341962422/34/716"
   },
   {
-    "id": "tv_0206",
+    "id": "tv_0208",
     "title": "Star Trek Enterprise (Stagioni 01-04)",
     "rawTitle": "Star Trek Enterprise (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2266,7 +2288,7 @@
     "link": "https://t.me/c/4341962422/34/1354"
   },
   {
-    "id": "tv_0207",
+    "id": "tv_0209",
     "title": "Star Trek Picard (Stagioni 01-03)",
     "rawTitle": "Star Trek Picard (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2277,7 +2299,7 @@
     "link": "https://t.me/c/4341962422/34/969"
   },
   {
-    "id": "tv_0208",
+    "id": "tv_0210",
     "title": "Star Trek Starfleet Academy (Stagione 01-01)",
     "rawTitle": "Star Trek Starfleet Academy (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2288,7 +2310,7 @@
     "link": "https://t.me/c/4341962422/34/3724"
   },
   {
-    "id": "tv_0209",
+    "id": "tv_0211",
     "title": "Star Trek Strange New Worlds (Stagioni 01-04)",
     "rawTitle": "Star Trek Strange New Worlds (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2299,7 +2321,7 @@
     "link": "https://t.me/c/4341962422/34/675"
   },
   {
-    "id": "tv_0210",
+    "id": "tv_0212",
     "title": "Star Trek The Next Generation (Stagioni 01-07)",
     "rawTitle": "Star Trek The Next Generation (Stagioni 01-07)",
     "category": "FANTASCIENZA",
@@ -2310,7 +2332,7 @@
     "link": "https://t.me/c/4341962422/34/1000"
   },
   {
-    "id": "tv_0211",
+    "id": "tv_0213",
     "title": "Star Trek Voyager (Stagioni 01-07)",
     "rawTitle": "Star Trek Voyager (Stagioni 01-07)",
     "category": "FANTASCIENZA",
@@ -2321,7 +2343,7 @@
     "link": "https://t.me/c/4341962422/34/797"
   },
   {
-    "id": "tv_0212",
+    "id": "tv_0214",
     "title": "Star Wars Ahsoka (Stagione 01-01)",
     "rawTitle": "Star Wars Ahsoka (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2332,7 +2354,7 @@
     "link": "https://t.me/c/4341962422/34/2770"
   },
   {
-    "id": "tv_0213",
+    "id": "tv_0215",
     "title": "Star Wars Andor (Stagioni 01-02)",
     "rawTitle": "Star Wars Andor (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2343,7 +2365,7 @@
     "link": "https://t.me/c/4341962422/34/2779"
   },
   {
-    "id": "tv_0214",
+    "id": "tv_0216",
     "title": "Star Wars Obi-Wan Kenobi (Stagione 01-01)",
     "rawTitle": "Star Wars Obi-Wan Kenobi (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2354,7 +2376,7 @@
     "link": "https://t.me/c/4341962422/34/2804"
   },
   {
-    "id": "tv_0215",
+    "id": "tv_0217",
     "title": "Star Wars Skeleton Crew (Stagioni 01-01)",
     "rawTitle": "Star Wars Skeleton Crew (Stagioni 01-01)",
     "category": "FANTASCIENZA",
@@ -2365,7 +2387,7 @@
     "link": "https://t.me/c/4341962422/34/2829"
   },
   {
-    "id": "tv_0216",
+    "id": "tv_0218",
     "title": "Star Wars The Acolyte (Stagione 01-01)",
     "rawTitle": "Star Wars The Acolyte (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2376,7 +2398,7 @@
     "link": "https://t.me/c/4341962422/34/2812"
   },
   {
-    "id": "tv_0217",
+    "id": "tv_0219",
     "title": "Star Wars The Book of Boba Fett (Stagione 01-01)",
     "rawTitle": "Star Wars The Book of Boba Fett (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2387,7 +2409,7 @@
     "link": "https://t.me/c/4341962422/34/2821"
   },
   {
-    "id": "tv_0218",
+    "id": "tv_0220",
     "title": "Stargate Atlantis (Stagioni 01-05)",
     "rawTitle": "Stargate Atlantis (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -2398,7 +2420,7 @@
     "link": "https://t.me/c/4341962422/34/2229"
   },
   {
-    "id": "tv_0219",
+    "id": "tv_0221",
     "title": "Stargate SG-1 (Stagioni 01-10)",
     "rawTitle": "Stargate SG-1 (Stagioni 01-10)",
     "category": "FANTASCIENZA",
@@ -2409,7 +2431,7 @@
     "link": "https://t.me/c/4341962422/34/2016"
   },
   {
-    "id": "tv_0220",
+    "id": "tv_0222",
     "title": "Stargate Universe (Stagioni 01-02)",
     "rawTitle": "Stargate Universe (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2420,7 +2442,7 @@
     "link": "https://t.me/c/4341962422/34/2330"
   },
   {
-    "id": "tv_0221",
+    "id": "tv_0223",
     "title": "Supercar (Stagioni 01-04)",
     "rawTitle": "Supercar (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2431,7 +2453,7 @@
     "link": "https://t.me/c/4341962422/34/3070"
   },
   {
-    "id": "tv_0222",
+    "id": "tv_0224",
     "title": "Tales From The Loop (Stagione 01-01)",
     "rawTitle": "Tales From The Loop (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2442,7 +2464,7 @@
     "link": "https://t.me/c/4341962422/36/3499"
   },
   {
-    "id": "tv_0223",
+    "id": "tv_0225",
     "title": "Terra Nova (Stagione 01-01)",
     "rawTitle": "Terra Nova (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2453,7 +2475,7 @@
     "link": "https://t.me/c/4341962422/36/3548"
   },
   {
-    "id": "tv_0224",
+    "id": "tv_0226",
     "title": "The 100 (Stagioni 01-07)",
     "rawTitle": "The 100 (Stagioni 01-07)",
     "category": "FANTASCIENZA",
@@ -2464,7 +2486,7 @@
     "link": "https://t.me/c/4341962422/36/52"
   },
   {
-    "id": "tv_0225",
+    "id": "tv_0227",
     "title": "The Boys (Stagioni 01-05)",
     "rawTitle": "The Boys (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -2475,7 +2497,7 @@
     "link": "https://t.me/c/4341962422/36/1452"
   },
   {
-    "id": "tv_0226",
+    "id": "tv_0228",
     "title": "The Defenders (Stagione 01-01)",
     "rawTitle": "The Defenders (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2486,7 +2508,7 @@
     "link": "https://t.me/c/4341962422/36/1727"
   },
   {
-    "id": "tv_0227",
+    "id": "tv_0229",
     "title": "The Expanse (Stagioni 01-06)",
     "rawTitle": "The Expanse (Stagioni 01-06)",
     "category": "FANTASCIENZA",
@@ -2497,7 +2519,7 @@
     "link": "https://t.me/c/4341962422/36/1843"
   },
   {
-    "id": "tv_0228",
+    "id": "tv_0230",
     "title": "The Flash (Stagioni 01-09)",
     "rawTitle": "The Flash (Stagioni 01-09)",
     "category": "FANTASCIENZA",
@@ -2508,7 +2530,7 @@
     "link": "https://t.me/c/4341962422/36/2554"
   },
   {
-    "id": "tv_0229",
+    "id": "tv_0231",
     "title": "The Last Ship (Stagioni 01-05)",
     "rawTitle": "The Last Ship (Stagioni 01-05)",
     "category": "FANTASCIENZA",
@@ -2519,7 +2541,7 @@
     "link": "https://t.me/c/4341962422/20/3735"
   },
   {
-    "id": "tv_0230",
+    "id": "tv_0232",
     "title": "The Mandalorian (Stagione 01-03)",
     "rawTitle": "The Mandalorian (Stagione 01-03)",
     "category": "FANTASCIENZA",
@@ -2530,7 +2552,7 @@
     "link": "https://t.me/c/4341962422/36/155"
   },
   {
-    "id": "tv_0231",
+    "id": "tv_0233",
     "title": "The Punisher (Stagioni 01-02)",
     "rawTitle": "The Punisher (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2541,7 +2563,7 @@
     "link": "https://t.me/c/4341962422/36/1608"
   },
   {
-    "id": "tv_0232",
+    "id": "tv_0234",
     "title": "The Umbrella Academy (Stagioni 01-04)",
     "rawTitle": "The Umbrella Academy (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2552,7 +2574,7 @@
     "link": "https://t.me/c/4341962422/36/3449"
   },
   {
-    "id": "tv_0233",
+    "id": "tv_0235",
     "title": "Timeless (Stagioni 01-02)",
     "rawTitle": "Timeless (Stagioni 01-02)",
     "category": "FANTASCIENZA",
@@ -2563,7 +2585,7 @@
     "link": "https://t.me/c/4341962422/36/3343"
   },
   {
-    "id": "tv_0234",
+    "id": "tv_0236",
     "title": "Travelers (Stagioni 01-03)",
     "rawTitle": "Travelers (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2574,7 +2596,7 @@
     "link": "https://t.me/c/4341962422/36/3371"
   },
   {
-    "id": "tv_0235",
+    "id": "tv_0237",
     "title": "Tribes Of Europa (Stagione 01-01)",
     "rawTitle": "Tribes Of Europa (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2585,7 +2607,7 @@
     "link": "https://t.me/c/4341962422/36/3626"
   },
   {
-    "id": "tv_0236",
+    "id": "tv_0238",
     "title": "Under The Dome (Stagioni 01-03)",
     "rawTitle": "Under The Dome (Stagioni 01-03)",
     "category": "FANTASCIENZA",
@@ -2596,7 +2618,7 @@
     "link": "https://t.me/c/4341962422/38/3508"
   },
   {
-    "id": "tv_0237",
+    "id": "tv_0239",
     "title": "VisionQuest (Stagione 01-01)",
     "rawTitle": "VisionQuest (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2607,7 +2629,7 @@
     "link": "https://t.me/c/4341962422/40/3661"
   },
   {
-    "id": "tv_0238",
+    "id": "tv_0240",
     "title": "WandaVision (Stagione 01-01)",
     "rawTitle": "WandaVision (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2618,7 +2640,7 @@
     "link": "https://t.me/c/4341962422/227/2372"
   },
   {
-    "id": "tv_0239",
+    "id": "tv_0241",
     "title": "Watchmen (Stagione 01-01)",
     "rawTitle": "Watchmen (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2629,7 +2651,7 @@
     "link": "https://t.me/c/4341962422/227/3792"
   },
   {
-    "id": "tv_0240",
+    "id": "tv_0242",
     "title": "Westworld (Stagioni 01-04)",
     "rawTitle": "Westworld (Stagioni 01-04)",
     "category": "FANTASCIENZA",
@@ -2640,7 +2662,7 @@
     "link": "https://t.me/c/4341962422/227/228"
   },
   {
-    "id": "tv_0241",
+    "id": "tv_0243",
     "title": "Yakamoz S 245 (Stagione 01-01)",
     "rawTitle": "Yakamoz S 245 (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2651,7 +2673,7 @@
     "link": "https://t.me/c/4341962422/46/3570"
   },
   {
-    "id": "tv_0242",
+    "id": "tv_0244",
     "title": "Naomi (Stagione 01-01)",
     "rawTitle": "Naomi (Stagione 01-01)",
     "category": "FANTASCIENZA",
@@ -2662,7 +2684,18 @@
     "link": "https://t.me/c/4341962422/24/3822"
   },
   {
-    "id": "tv_0243",
+    "id": "tv_0245",
+    "title": "Agents Of SHIELD (Stagioni 01-07)",
+    "rawTitle": "Agents Of SHIELD (Stagioni 01-07)",
+    "category": "FANTASCIENZA",
+    "sheet": "FANTASCIENZA",
+    "episodes": 136,
+    "seasons": "7 Stagioni",
+    "totalSeasons": 7,
+    "link": "https://t.me/c/4341962422/2/3836"
+  },
+  {
+    "id": "tv_0246",
     "title": "American Gods (Stagioni 01-03)",
     "rawTitle": "American Gods (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2673,7 +2706,7 @@
     "link": "https://t.me/c/3951754035/2/687"
   },
   {
-    "id": "tv_0244",
+    "id": "tv_0247",
     "title": "Bitten (Stagioni 01-03)",
     "rawTitle": "Bitten (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2684,7 +2717,7 @@
     "link": "https://t.me/c/3951754035/4/1671"
   },
   {
-    "id": "tv_0245",
+    "id": "tv_0248",
     "title": "C'era Una Volta (Stagioni 01-07)",
     "rawTitle": "C'era Una Volta (Stagioni 01-07)",
     "category": "FANTASY",
@@ -2695,7 +2728,7 @@
     "link": "https://t.me/c/3951754035/6/475"
   },
   {
-    "id": "tv_0246",
+    "id": "tv_0249",
     "title": "Curon (Stagione 01-01)",
     "rawTitle": "Curon (Stagione 01-01)",
     "category": "FANTASY",
@@ -2706,7 +2739,7 @@
     "link": "https://t.me/c/3951754035/6/1557"
   },
   {
-    "id": "tv_0247",
+    "id": "tv_0250",
     "title": "Dead Like Me (Stagioni 01-02)",
     "rawTitle": "Dead Like Me (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2717,7 +2750,7 @@
     "link": "https://t.me/c/3951754035/8/1505"
   },
   {
-    "id": "tv_0248",
+    "id": "tv_0251",
     "title": "Dominion (Stagioni 01-02)",
     "rawTitle": "Dominion (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2728,7 +2761,7 @@
     "link": "https://t.me/c/3951754035/8/1649"
   },
   {
-    "id": "tv_0249",
+    "id": "tv_0252",
     "title": "Frequency (Stagione 01-01)",
     "rawTitle": "Frequency (Stagione 01-01)",
     "category": "FANTASY",
@@ -2739,7 +2772,7 @@
     "link": "https://t.me/c/3951754035/12/1565"
   },
   {
-    "id": "tv_0250",
+    "id": "tv_0253",
     "title": "Ghost Whisperer (Stagioni 01-05)",
     "rawTitle": "Ghost Whisperer (Stagioni 01-05)",
     "category": "FANTASY",
@@ -2750,7 +2783,7 @@
     "link": "https://t.me/c/3951754035/14/1347"
   },
   {
-    "id": "tv_0251",
+    "id": "tv_0254",
     "title": "Good Omens (Stagioni 01-03)",
     "rawTitle": "Good Omens (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2761,7 +2794,7 @@
     "link": "https://t.me/c/3951754035/14/632"
   },
   {
-    "id": "tv_0252",
+    "id": "tv_0255",
     "title": "Haven (Stagioni 01-04)",
     "rawTitle": "Haven (Stagioni 01-04)",
     "category": "FANTASY",
@@ -2772,7 +2805,7 @@
     "link": "https://t.me/c/3951754035/16/1706"
   },
   {
-    "id": "tv_0253",
+    "id": "tv_0256",
     "title": "His Dark Materials (Stagioni 01-03)",
     "rawTitle": "His Dark Materials (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2783,7 +2816,7 @@
     "link": "https://t.me/c/3951754035/16/646"
   },
   {
-    "id": "tv_0254",
+    "id": "tv_0257",
     "title": "House of the Dragon (Stagioni 01-03)",
     "rawTitle": "House of the Dragon (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2794,18 +2827,18 @@
     "link": "https://t.me/c/3951754035/16/871"
   },
   {
-    "id": "tv_0255",
+    "id": "tv_0258",
     "title": "Il Signore degli Anelli Gli Anelli del Potere (Stagioni 01-02)",
     "rawTitle": "Il Signore degli Anelli Gli Anelli del Potere (Stagioni 01-02)",
     "category": "FANTASY",
     "sheet": "FANTASY",
-    "episodes": 16,
+    "episodes": 24,
     "seasons": "2 Stagioni",
     "totalSeasons": 2,
     "link": "https://t.me/c/3951754035/18/898"
   },
   {
-    "id": "tv_0256",
+    "id": "tv_0259",
     "title": "Il Trono Di Spade (Stagioni 01-08)",
     "rawTitle": "Il Trono Di Spade (Stagioni 01-08)",
     "category": "FANTASY",
@@ -2816,7 +2849,7 @@
     "link": "https://t.me/c/3951754035/18/53"
   },
   {
-    "id": "tv_0257",
+    "id": "tv_0260",
     "title": "La Misteriosa Accademia Dei Giovani Geni (Stagioni 01-02)",
     "rawTitle": "La Misteriosa Accademia Dei Giovani Geni (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2827,7 +2860,7 @@
     "link": "https://t.me/c/3951754035/20/129"
   },
   {
-    "id": "tv_0258",
+    "id": "tv_0261",
     "title": "La Ruota del Tempo (Stagioni 01-03)",
     "rawTitle": "La Ruota del Tempo (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2838,7 +2871,7 @@
     "link": "https://t.me/c/3951754035/20/772"
   },
   {
-    "id": "tv_0259",
+    "id": "tv_0262",
     "title": "Legacies (Stagioni 01-04)",
     "rawTitle": "Legacies (Stagioni 01-04)",
     "category": "FANTASY",
@@ -2849,7 +2882,7 @@
     "link": "https://t.me/c/3951754035/20/1008"
   },
   {
-    "id": "tv_0260",
+    "id": "tv_0263",
     "title": "Locke & Key (Stagioni 01-03)",
     "rawTitle": "Locke & Key (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2860,7 +2893,7 @@
     "link": "https://t.me/c/3951754035/20/797"
   },
   {
-    "id": "tv_0261",
+    "id": "tv_0264",
     "title": "Luna Nera (Stagione 01-01)",
     "rawTitle": "Luna Nera (Stagione 01-01)",
     "category": "FANTASY",
@@ -2871,7 +2904,7 @@
     "link": "https://t.me/c/3951754035/20/1550"
   },
   {
-    "id": "tv_0262",
+    "id": "tv_0265",
     "title": "Medium (Stagioni 01-07)",
     "rawTitle": "Medium (Stagioni 01-07)",
     "category": "FANTASY",
@@ -2882,7 +2915,7 @@
     "link": "https://t.me/c/3951754035/22/1216"
   },
   {
-    "id": "tv_0263",
+    "id": "tv_0266",
     "title": "Mercoledi (Stagioni 01-02)",
     "rawTitle": "Mercoledi (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2893,7 +2926,7 @@
     "link": "https://t.me/c/3951754035/22/854"
   },
   {
-    "id": "tv_0264",
+    "id": "tv_0267",
     "title": "Midnight Texas (Stagioni 01-02)",
     "rawTitle": "Midnight Texas (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2904,7 +2937,7 @@
     "link": "https://t.me/c/3951754035/22/1759"
   },
   {
-    "id": "tv_0265",
+    "id": "tv_0268",
     "title": "Misfits (Stagioni 01-05)",
     "rawTitle": "Misfits (Stagioni 01-05)",
     "category": "FANTASY",
@@ -2915,7 +2948,7 @@
     "link": "https://t.me/c/3951754035/22/1178"
   },
   {
-    "id": "tv_0266",
+    "id": "tv_0269",
     "title": "One Piece (Stagioni 01-02)",
     "rawTitle": "One Piece (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2926,7 +2959,7 @@
     "link": "https://t.me/c/3951754035/26/1596"
   },
   {
-    "id": "tv_0267",
+    "id": "tv_0270",
     "title": "Pushing Daisies (Stagioni 01-02)",
     "rawTitle": "Pushing Daisies (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2937,7 +2970,7 @@
     "link": "https://t.me/c/3951754035/28/1455"
   },
   {
-    "id": "tv_0268",
+    "id": "tv_0271",
     "title": "Small Prophets (Stagione 01-01)",
     "rawTitle": "Small Prophets (Stagione 01-01)",
     "category": "FANTASY",
@@ -2948,7 +2981,7 @@
     "link": "https://t.me/c/3951754035/34/1613"
   },
   {
-    "id": "tv_0269",
+    "id": "tv_0272",
     "title": "Supernatural (Stagioni 01-15)",
     "rawTitle": "Supernatural (Stagioni 01-15)",
     "category": "FANTASY",
@@ -2959,7 +2992,7 @@
     "link": "https://t.me/c/3951754035/34/146"
   },
   {
-    "id": "tv_0270",
+    "id": "tv_0273",
     "title": "Sweet Tooth (Stagioni 01-03)",
     "rawTitle": "Sweet Tooth (Stagioni 01-03)",
     "category": "FANTASY",
@@ -2970,7 +3003,7 @@
     "link": "https://t.me/c/3951754035/34/714"
   },
   {
-    "id": "tv_0271",
+    "id": "tv_0274",
     "title": "Teen Wolf (Stagioni 01-06)",
     "rawTitle": "Teen Wolf (Stagioni 01-06)",
     "category": "FANTASY",
@@ -2981,7 +3014,7 @@
     "link": "https://t.me/c/3951754035/36/1077"
   },
   {
-    "id": "tv_0272",
+    "id": "tv_0275",
     "title": "Tenebre e Ossa (Stagioni 01-02)",
     "rawTitle": "Tenebre e Ossa (Stagioni 01-02)",
     "category": "FANTASY",
@@ -2992,7 +3025,7 @@
     "link": "https://t.me/c/3951754035/36/670"
   },
   {
-    "id": "tv_0273",
+    "id": "tv_0276",
     "title": "The Leftovers (Stagioni 01-03)",
     "rawTitle": "The Leftovers (Stagioni 01-03)",
     "category": "FANTASY",
@@ -3003,7 +3036,7 @@
     "link": "https://t.me/c/3951754035/36/1620"
   },
   {
-    "id": "tv_0274",
+    "id": "tv_0277",
     "title": "The OA (Stagioni 01-02)",
     "rawTitle": "The OA (Stagioni 01-02)",
     "category": "FANTASY",
@@ -3014,7 +3047,7 @@
     "link": "https://t.me/c/3951754035/36/1579"
   },
   {
-    "id": "tv_0275",
+    "id": "tv_0278",
     "title": "The Originals (Stagioni 01-05)",
     "rawTitle": "The Originals (Stagioni 01-05)",
     "category": "FANTASY",
@@ -3025,7 +3058,7 @@
     "link": "https://t.me/c/3951754035/36/915"
   },
   {
-    "id": "tv_0276",
+    "id": "tv_0279",
     "title": "The Witcher (Stagioni 01-04)",
     "rawTitle": "The Witcher (Stagioni 01-04)",
     "category": "FANTASY",
@@ -3036,7 +3069,7 @@
     "link": "https://t.me/c/3951754035/36/739"
   },
   {
-    "id": "tv_0277",
+    "id": "tv_0280",
     "title": "Tru Calling (Stagioni 01-02)",
     "rawTitle": "Tru Calling (Stagioni 01-02)",
     "category": "FANTASY",
@@ -3047,7 +3080,7 @@
     "link": "https://t.me/c/3951754035/36/1478"
   },
   {
-    "id": "tv_0278",
+    "id": "tv_0281",
     "title": "Willow (Stagioni 01-01)",
     "rawTitle": "Willow (Stagioni 01-01)",
     "category": "FANTASY",
@@ -3058,7 +3091,7 @@
     "link": "https://t.me/c/3951754035/1535/1933"
   },
   {
-    "id": "tv_0279",
+    "id": "tv_0282",
     "title": "Wonderfalls (Stagione 01-01)",
     "rawTitle": "Wonderfalls (Stagione 01-01)",
     "category": "FANTASY",
@@ -3069,7 +3102,7 @@
     "link": "https://t.me/c/3951754035/1535/1536"
   },
   {
-    "id": "tv_0280",
+    "id": "tv_0283",
     "title": "Xena Principessa Guerriera (Stagioni 01-06)",
     "rawTitle": "Xena Principessa Guerriera (Stagioni 01-06)",
     "category": "FANTASY",
@@ -3080,7 +3113,7 @@
     "link": "https://t.me/c/3951754035/44/1798"
   },
   {
-    "id": "tv_0281",
+    "id": "tv_0284",
     "title": "Ultime Dal Cielo (Stagioni 01-04)",
     "rawTitle": "Ultime Dal Cielo (Stagioni 01-04)",
     "category": "FANTASY",
@@ -3091,7 +3124,7 @@
     "link": "https://t.me/c/3951754035/38/1942"
   },
   {
-    "id": "tv_0282",
+    "id": "tv_0285",
     "title": "Jodie Il Prescelto (Stagione 01-01)",
     "rawTitle": "Jodie Il Prescelto (Stagione 01-01)",
     "category": "FANTASY",
@@ -3102,7 +3135,7 @@
     "link": "https://t.me/c/3951754035/2033/2035"
   },
   {
-    "id": "tv_0283",
+    "id": "tv_0286",
     "title": "Feria La luce Piu Oscura (Stagione 01-01)",
     "rawTitle": "Feria La luce Piu Oscura (Stagione 01-01)",
     "category": "FANTASY",
@@ -3113,7 +3146,7 @@
     "link": "https://t.me/c/3951754035/12/2042"
   },
   {
-    "id": "tv_0284",
+    "id": "tv_0287",
     "title": "American Horror Story (Stagioni 01-13)",
     "rawTitle": "American Horror Story (Stagioni 01-13)",
     "category": "HORROR",
@@ -3124,7 +3157,7 @@
     "link": "https://t.me/c/4462031048/2/1856"
   },
   {
-    "id": "tv_0285",
+    "id": "tv_0288",
     "title": "Angel (Stagioni 01-05)",
     "rawTitle": "Angel (Stagioni 01-05)",
     "category": "HORROR",
@@ -3135,7 +3168,7 @@
     "link": "https://t.me/c/4462031048/2/302"
   },
   {
-    "id": "tv_0286",
+    "id": "tv_0289",
     "title": "Archive 81 Universi Alternativi (Stagione 01-01)",
     "rawTitle": "Archive 81 Universi Alternativi (Stagione 01-01)",
     "category": "HORROR",
@@ -3146,7 +3179,7 @@
     "link": "https://t.me/c/4462031048/2/1784"
   },
   {
-    "id": "tv_0287",
+    "id": "tv_0290",
     "title": "Bates Motel (Stagioni 01-05)",
     "rawTitle": "Bates Motel (Stagioni 01-05)",
     "category": "HORROR",
@@ -3157,7 +3190,7 @@
     "link": "https://t.me/c/4462031048/4/1537"
   },
   {
-    "id": "tv_0288",
+    "id": "tv_0291",
     "title": "Below (Stagione 01-01)",
     "rawTitle": "Below (Stagione 01-01)",
     "category": "HORROR",
@@ -3168,7 +3201,7 @@
     "link": "https://t.me/c/4462031048/4/1387"
   },
   {
-    "id": "tv_0289",
+    "id": "tv_0292",
     "title": "Buffy L'ammazzavampiri (Stagioni 01-07)",
     "rawTitle": "Buffy L'ammazzavampiri (Stagioni 01-07)",
     "category": "HORROR",
@@ -3179,7 +3212,7 @@
     "link": "https://t.me/c/4462031048/4/413"
   },
   {
-    "id": "tv_0290",
+    "id": "tv_0293",
     "title": "Carrie (Stagioni 01-01)",
     "rawTitle": "Carrie (Stagioni 01-01)",
     "category": "HORROR",
@@ -3190,7 +3223,7 @@
     "link": "https://t.me/c/4462031048/6/1053"
   },
   {
-    "id": "tv_0291",
+    "id": "tv_0294",
     "title": "Castle Rock (Stagioni 01-02)",
     "rawTitle": "Castle Rock (Stagioni 01-02)",
     "category": "HORROR",
@@ -3201,7 +3234,7 @@
     "link": "https://t.me/c/4462031048/6/1653"
   },
   {
-    "id": "tv_0292",
+    "id": "tv_0295",
     "title": "Channel Zero (Stagioni 01-04)",
     "rawTitle": "Channel Zero (Stagioni 01-04)",
     "category": "HORROR",
@@ -3212,7 +3245,7 @@
     "link": "https://t.me/c/4462031048/6/1628"
   },
   {
-    "id": "tv_0293",
+    "id": "tv_0296",
     "title": "Chapelwaite (Stagione 01-01)",
     "rawTitle": "Chapelwaite (Stagione 01-01)",
     "category": "HORROR",
@@ -3223,7 +3256,7 @@
     "link": "https://t.me/c/4462031048/6/1726"
   },
   {
-    "id": "tv_0294",
+    "id": "tv_0297",
     "title": "Fear the Walking Dead (Stagioni 01-08)",
     "rawTitle": "Fear the Walking Dead (Stagioni 01-08)",
     "category": "HORROR",
@@ -3234,7 +3267,7 @@
     "link": "https://t.me/c/4462031048/12/1142"
   },
   {
-    "id": "tv_0295",
+    "id": "tv_0298",
     "title": "From (Stagioni 01-04)",
     "rawTitle": "From (Stagioni 01-04)",
     "category": "HORROR",
@@ -3245,7 +3278,7 @@
     "link": "https://t.me/c/4462031048/12/1815"
   },
   {
-    "id": "tv_0296",
+    "id": "tv_0299",
     "title": "Grimm (Stagioni 01-06)",
     "rawTitle": "Grimm (Stagioni 01-06)",
     "category": "HORROR",
@@ -3256,7 +3289,7 @@
     "link": "https://t.me/c/4462031048/14/147"
   },
   {
-    "id": "tv_0297",
+    "id": "tv_0300",
     "title": "Hannibal (Stagioni 01-03)",
     "rawTitle": "Hannibal (Stagioni 01-03)",
     "category": "HORROR",
@@ -3267,7 +3300,7 @@
     "link": "https://t.me/c/4462031048/16/1588"
   },
   {
-    "id": "tv_0298",
+    "id": "tv_0301",
     "title": "Helix (Stagioni 01-02)",
     "rawTitle": "Helix (Stagioni 01-02)",
     "category": "HORROR",
@@ -3278,7 +3311,7 @@
     "link": "https://t.me/c/4462031048/16/1457"
   },
   {
-    "id": "tv_0299",
+    "id": "tv_0302",
     "title": "Hemlock Grove (Stagioni 01-03)",
     "rawTitle": "Hemlock Grove (Stagioni 01-03)",
     "category": "HORROR",
@@ -3289,7 +3322,7 @@
     "link": "https://t.me/c/4462031048/16/1503"
   },
   {
-    "id": "tv_0300",
+    "id": "tv_0303",
     "title": "iZombie (Stagioni 01-05)",
     "rawTitle": "iZombie (Stagioni 01-05)",
     "category": "HORROR",
@@ -3300,7 +3333,7 @@
     "link": "https://t.me/c/4462031048/18/1070"
   },
   {
-    "id": "tv_0301",
+    "id": "tv_0304",
     "title": "La Casa Degli Spiriti (Stagione 01-01)",
     "rawTitle": "La Casa Degli Spiriti (Stagione 01-01)",
     "category": "HORROR",
@@ -3311,7 +3344,7 @@
     "link": "https://t.me/c/4462031048/20/1044"
   },
   {
-    "id": "tv_0302",
+    "id": "tv_0305",
     "title": "Lucifer (Stagioni 01-06)",
     "rawTitle": "Lucifer (Stagioni 01-06)",
     "category": "HORROR",
@@ -3322,7 +3355,7 @@
     "link": "https://t.me/c/4462031048/20/52"
   },
   {
-    "id": "tv_0303",
+    "id": "tv_0306",
     "title": "Midnight Mass (Stagione 01-01)",
     "rawTitle": "Midnight Mass (Stagione 01-01)",
     "category": "HORROR",
@@ -3333,7 +3366,7 @@
     "link": "https://t.me/c/4462031048/22/1484"
   },
   {
-    "id": "tv_0304",
+    "id": "tv_0307",
     "title": "Monster (Stagioni 01-04)",
     "rawTitle": "Monster (Stagioni 01-04)",
     "category": "HORROR",
@@ -3344,7 +3377,7 @@
     "link": "https://t.me/c/4462031048/22/599"
   },
   {
-    "id": "tv_0305",
+    "id": "tv_0308",
     "title": "Penny Dreadful (Stagioni 01-03)",
     "rawTitle": "Penny Dreadful (Stagioni 01-03)",
     "category": "HORROR",
@@ -3355,7 +3388,7 @@
     "link": "https://t.me/c/4462031048/28/1327"
   },
   {
-    "id": "tv_0306",
+    "id": "tv_0309",
     "title": "Penny Dreadful City Of Angels (Stagione 01-01)",
     "rawTitle": "Penny Dreadful City Of Angels (Stagione 01-01)",
     "category": "HORROR",
@@ -3366,7 +3399,7 @@
     "link": "https://t.me/c/4462031048/28/1355"
   },
   {
-    "id": "tv_0307",
+    "id": "tv_0310",
     "title": "Resident Evil La Serie (Stagioni 01-01)",
     "rawTitle": "Resident Evil La Serie (Stagioni 01-01)",
     "category": "HORROR",
@@ -3377,7 +3410,7 @@
     "link": "https://t.me/c/4462031048/32/1378"
   },
   {
-    "id": "tv_0308",
+    "id": "tv_0311",
     "title": "Salem (Stagioni 01-03)",
     "rawTitle": "Salem (Stagioni 01-03)",
     "category": "HORROR",
@@ -3388,7 +3421,7 @@
     "link": "https://t.me/c/4462031048/34/863"
   },
   {
-    "id": "tv_0309",
+    "id": "tv_0312",
     "title": "Salem's Lot (1979 Stagione 01-01)",
     "rawTitle": "Salem's Lot (1979 Stagione 01-01)",
     "category": "HORROR",
@@ -3399,7 +3432,7 @@
     "link": "https://t.me/c/4462031048/34/905"
   },
   {
-    "id": "tv_0310",
+    "id": "tv_0313",
     "title": "Salem's Lot (2004 Stagione 01-01)",
     "rawTitle": "Salem's Lot (2004 Stagione 01-01)",
     "category": "HORROR",
@@ -3410,7 +3443,7 @@
     "link": "https://t.me/c/4462031048/34/900"
   },
   {
-    "id": "tv_0311",
+    "id": "tv_0314",
     "title": "Sandman (Stagioni 01-02)",
     "rawTitle": "Sandman (Stagioni 01-02)",
     "category": "HORROR",
@@ -3421,7 +3454,7 @@
     "link": "https://t.me/c/4462031048/34/575"
   },
   {
-    "id": "tv_0312",
+    "id": "tv_0315",
     "title": "Santa Clarita Diet (Stagioni 01-03)",
     "rawTitle": "Santa Clarita Diet (Stagioni 01-03)",
     "category": "HORROR",
@@ -3432,7 +3465,7 @@
     "link": "https://t.me/c/4462031048/34/660"
   },
   {
-    "id": "tv_0313",
+    "id": "tv_0316",
     "title": "Servant (Stagioni 01-04)",
     "rawTitle": "Servant (Stagioni 01-04)",
     "category": "HORROR",
@@ -3443,7 +3476,7 @@
     "link": "https://t.me/c/4462031048/34/1674"
   },
   {
-    "id": "tv_0314",
+    "id": "tv_0317",
     "title": "Sleepy Hollow (Stagioni 01-04)",
     "rawTitle": "Sleepy Hollow (Stagioni 01-04)",
     "category": "HORROR",
@@ -3454,7 +3487,7 @@
     "link": "https://t.me/c/4462031048/34/1394"
   },
   {
-    "id": "tv_0315",
+    "id": "tv_0318",
     "title": "The Beauty (Stagione 01-01)",
     "rawTitle": "The Beauty (Stagione 01-01)",
     "category": "HORROR",
@@ -3465,7 +3498,7 @@
     "link": "https://t.me/c/4462031048/36/1366"
   },
   {
-    "id": "tv_0316",
+    "id": "tv_0319",
     "title": "The Last of Us (Stagioni 01-02)",
     "rawTitle": "The Last of Us (Stagioni 01-02)",
     "category": "HORROR",
@@ -3476,7 +3509,7 @@
     "link": "https://t.me/c/4462031048/36/558"
   },
   {
-    "id": "tv_0317",
+    "id": "tv_0320",
     "title": "The Midnight Club (Stagione 01-01)",
     "rawTitle": "The Midnight Club (Stagione 01-01)",
     "category": "HORROR",
@@ -3487,7 +3520,7 @@
     "link": "https://t.me/c/4462031048/36/1492"
   },
   {
-    "id": "tv_0318",
+    "id": "tv_0321",
     "title": "The Outsider (Stagione 01-01)",
     "rawTitle": "The Outsider (Stagione 01-01)",
     "category": "HORROR",
@@ -3498,7 +3531,7 @@
     "link": "https://t.me/c/4462031048/36/1715"
   },
   {
-    "id": "tv_0319",
+    "id": "tv_0322",
     "title": "The Strain (Stagioni 01-04)",
     "rawTitle": "The Strain (Stagioni 01-04)",
     "category": "HORROR",
@@ -3509,7 +3542,7 @@
     "link": "https://t.me/c/4462031048/36/1737"
   },
   {
-    "id": "tv_0320",
+    "id": "tv_0323",
     "title": "The Vampire Diaries (Stagioni 01-08)",
     "rawTitle": "The Vampire Diaries (Stagioni 01-08)",
     "category": "HORROR",
@@ -3520,7 +3553,7 @@
     "link": "https://t.me/c/4462031048/36/691"
   },
   {
-    "id": "tv_0321",
+    "id": "tv_0324",
     "title": "Van Helsing (Stagione 01-05)",
     "rawTitle": "Van Helsing (Stagione 01-05)",
     "category": "HORROR",
@@ -3531,7 +3564,7 @@
     "link": "https://t.me/c/4462031048/40/978"
   },
   {
-    "id": "tv_0322",
+    "id": "tv_0325",
     "title": "Wayward Pines (Stagioni 01-02)",
     "rawTitle": "Wayward Pines (Stagioni 01-02)",
     "category": "HORROR",
@@ -3542,7 +3575,7 @@
     "link": "https://t.me/c/4462031048/1793/1794"
   },
   {
-    "id": "tv_0323",
+    "id": "tv_0326",
     "title": "Wolf Pack (Stagione 01-01)",
     "rawTitle": "Wolf Pack (Stagione 01-01)",
     "category": "HORROR",
@@ -3553,7 +3586,7 @@
     "link": "https://t.me/c/4462031048/1793/2002"
   },
   {
-    "id": "tv_0324",
+    "id": "tv_0327",
     "title": "Yellowjackets (Stagioni 01-03)",
     "rawTitle": "Yellowjackets (Stagioni 01-03)",
     "category": "HORROR",
@@ -3564,7 +3597,7 @@
     "link": "https://t.me/c/4462031048/46/272"
   },
   {
-    "id": "tv_0325",
+    "id": "tv_0328",
     "title": "Z Nation (Stagioni 01-05)",
     "rawTitle": "Z Nation (Stagioni 01-05)",
     "category": "HORROR",
@@ -3575,7 +3608,7 @@
     "link": "https://t.me/c/4462031048/42/908"
   },
   {
-    "id": "tv_0326",
+    "id": "tv_0329",
     "title": "The Veil Ai Confini Del Credibile (Stagione 01-01)",
     "rawTitle": "The Veil Ai Confini Del Credibile (Stagione 01-01)",
     "category": "HORROR",
@@ -3586,7 +3619,7 @@
     "link": "https://t.me/c/4462031048/36/2011"
   },
   {
-    "id": "tv_0327",
+    "id": "tv_0330",
     "title": "Non Siamo Piu Vivi (Stagione 01-01)",
     "rawTitle": "Non Siamo Piu Vivi (Stagione 01-01)",
     "category": "HORROR",
@@ -3597,7 +3630,7 @@
     "link": "https://t.me/c/4462031048/24/2024"
   },
   {
-    "id": "tv_0328",
+    "id": "tv_0331",
     "title": "NOS4A2 (Stagioni 01-01)",
     "rawTitle": "NOS4A2 (Stagioni 01-01)",
     "category": "HORROR",
@@ -3608,7 +3641,7 @@
     "link": "https://t.me/c/4462031048/24/2037"
   },
   {
-    "id": "tv_0329",
+    "id": "tv_0332",
     "title": "First Kill (Stagioni 01-02)",
     "rawTitle": "First Kill (Stagioni 01-02)",
     "category": "HORROR",
@@ -3619,7 +3652,7 @@
     "link": "https://t.me/c/4462031048/12/2058"
   },
   {
-    "id": "tv_0330",
+    "id": "tv_0333",
     "title": "911 (Stagioni 01-09)",
     "rawTitle": "911 (Stagioni 01-09)",
     "category": "POLIZIESCO GIALLO",
@@ -3630,7 +3663,7 @@
     "link": "https://t.me/c/4438644200/50/10225"
   },
   {
-    "id": "tv_0331",
+    "id": "tv_0334",
     "title": "911 Lone Star (Stagioni 01-05)",
     "rawTitle": "911 Lone Star (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -3641,7 +3674,7 @@
     "link": "https://t.me/c/4438644200/50/10368"
   },
   {
-    "id": "tv_0332",
+    "id": "tv_0335",
     "title": "911 Nashville (Stagione 01-01)",
     "rawTitle": "911 Nashville (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3652,7 +3685,7 @@
     "link": "https://t.me/c/4438644200/50/10441"
   },
   {
-    "id": "tv_0333",
+    "id": "tv_0336",
     "title": "Alias (Stagioni 01-05)",
     "rawTitle": "Alias (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -3663,7 +3696,7 @@
     "link": "https://t.me/c/4438644200/2/7931"
   },
   {
-    "id": "tv_0334",
+    "id": "tv_0337",
     "title": "Angie Tribeca (Stagioni 01-04)",
     "rawTitle": "Angie Tribeca (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -3674,7 +3707,7 @@
     "link": "https://t.me/c/4438644200/2/12194"
   },
   {
-    "id": "tv_0335",
+    "id": "tv_0338",
     "title": "Babylon Berlin (Stagioni 01-04)",
     "rawTitle": "Babylon Berlin (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -3685,7 +3718,7 @@
     "link": "https://t.me/c/4438644200/4/8830"
   },
   {
-    "id": "tv_0336",
+    "id": "tv_0339",
     "title": "Billions (Stagioni 01-07)",
     "rawTitle": "Billions (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -3696,7 +3729,7 @@
     "link": "https://t.me/c/4438644200/4/11473"
   },
   {
-    "id": "tv_0337",
+    "id": "tv_0340",
     "title": "Blanca (Stagioni 01-03)",
     "rawTitle": "Blanca (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -3707,7 +3740,7 @@
     "link": "https://t.me/c/4438644200/4/6952"
   },
   {
-    "id": "tv_0338",
+    "id": "tv_0341",
     "title": "Blindspot (Stagioni 01-05)",
     "rawTitle": "Blindspot (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -3718,7 +3751,7 @@
     "link": "https://t.me/c/4438644200/4/6009"
   },
   {
-    "id": "tv_0339",
+    "id": "tv_0342",
     "title": "Blue Bloods (Stagioni 01-14)",
     "rawTitle": "Blue Bloods (Stagioni 01-14)",
     "category": "POLIZIESCO GIALLO",
@@ -3729,7 +3762,7 @@
     "link": "https://t.me/c/4438644200/4/4795"
   },
   {
-    "id": "tv_0340",
+    "id": "tv_0343",
     "title": "Body Of Proof (Stagioni 01-03)",
     "rawTitle": "Body Of Proof (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -3740,7 +3773,7 @@
     "link": "https://t.me/c/4438644200/4/9722"
   },
   {
-    "id": "tv_0341",
+    "id": "tv_0344",
     "title": "Bones (Stagioni 01-12)",
     "rawTitle": "Bones (Stagioni 01-12)",
     "category": "POLIZIESCO GIALLO",
@@ -3751,7 +3784,7 @@
     "link": "https://t.me/c/4438644200/4/5330"
   },
   {
-    "id": "tv_0342",
+    "id": "tv_0345",
     "title": "Bosch (Stagioni 01-07)",
     "rawTitle": "Bosch (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -3762,7 +3795,7 @@
     "link": "https://t.me/c/4438644200/4/1313"
   },
   {
-    "id": "tv_0343",
+    "id": "tv_0346",
     "title": "Bosch Legacy (Stagioni 01-03)",
     "rawTitle": "Bosch Legacy (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -3773,7 +3806,7 @@
     "link": "https://t.me/c/4438644200/4/1382"
   },
   {
-    "id": "tv_0344",
+    "id": "tv_0347",
     "title": "Brooklyn Nine Nine (Stagioni 01-08)",
     "rawTitle": "Brooklyn Nine Nine (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -3784,7 +3817,7 @@
     "link": "https://t.me/c/4438644200/4/6583"
   },
   {
-    "id": "tv_0345",
+    "id": "tv_0348",
     "title": "Carabinieri (Stagione 01-07)",
     "rawTitle": "Carabinieri (Stagione 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -3795,7 +3828,7 @@
     "link": "https://t.me/c/4438644200/6/725"
   },
   {
-    "id": "tv_0346",
+    "id": "tv_0349",
     "title": "Castle (Stagioni 01-08)",
     "rawTitle": "Castle (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -3806,7 +3839,7 @@
     "link": "https://t.me/c/4438644200/6/6109"
   },
   {
-    "id": "tv_0347",
+    "id": "tv_0350",
     "title": "Charlie's Angels (Stagioni 01-05)",
     "rawTitle": "Charlie's Angels (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -3817,7 +3850,7 @@
     "link": "https://t.me/c/4438644200/6/7462"
   },
   {
-    "id": "tv_0348",
+    "id": "tv_0351",
     "title": "Charlie's Angels(2011 Stagione 01-01)",
     "rawTitle": "Charlie's Angels(2011 Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3828,7 +3861,7 @@
     "link": "https://t.me/c/4438644200/6/7579"
   },
   {
-    "id": "tv_0349",
+    "id": "tv_0352",
     "title": "Chicago Justice (Stagione 01-01)",
     "rawTitle": "Chicago Justice (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3839,7 +3872,7 @@
     "link": "https://t.me/c/4438644200/6/4719"
   },
   {
-    "id": "tv_0350",
+    "id": "tv_0353",
     "title": "Chicago PD (Stagioni 01-13)",
     "rawTitle": "Chicago PD (Stagioni 01-13)",
     "category": "POLIZIESCO GIALLO",
@@ -3850,7 +3883,7 @@
     "link": "https://t.me/c/4438644200/6/4454"
   },
   {
-    "id": "tv_0351",
+    "id": "tv_0354",
     "title": "Cold Case (Stagioni 01-07)",
     "rawTitle": "Cold Case (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -3861,7 +3894,7 @@
     "link": "https://t.me/c/4438644200/6/8154"
   },
   {
-    "id": "tv_0352",
+    "id": "tv_0355",
     "title": "Criminal Minds (Stagioni 01-19)",
     "rawTitle": "Criminal Minds (Stagioni 01-19)",
     "category": "POLIZIESCO GIALLO",
@@ -3872,7 +3905,7 @@
     "link": "https://t.me/c/4438644200/6/2416"
   },
   {
-    "id": "tv_0353",
+    "id": "tv_0356",
     "title": "Criminal Record (Stagioni 01-02)",
     "rawTitle": "Criminal Record (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -3883,7 +3916,7 @@
     "link": "https://t.me/c/4438644200/6/11566"
   },
   {
-    "id": "tv_0354",
+    "id": "tv_0357",
     "title": "Criminal Regno Unito (Stagioni 01-02)",
     "rawTitle": "Criminal Regno Unito (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -3894,7 +3927,7 @@
     "link": "https://t.me/c/4438644200/6/11558"
   },
   {
-    "id": "tv_0355",
+    "id": "tv_0358",
     "title": "CSI Scena Del Crimine (Stagioni 01-15)",
     "rawTitle": "CSI Scena Del Crimine (Stagioni 01-15)",
     "category": "POLIZIESCO GIALLO",
@@ -3905,7 +3938,7 @@
     "link": "https://t.me/c/4438644200/6/2079"
   },
   {
-    "id": "tv_0356",
+    "id": "tv_0359",
     "title": "Damages (Stagioni 01-05)",
     "rawTitle": "Damages (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -3916,7 +3949,7 @@
     "link": "https://t.me/c/4438644200/8/11413"
   },
   {
-    "id": "tv_0357",
+    "id": "tv_0360",
     "title": "Detective Monk (Stagioni 01-08)",
     "rawTitle": "Detective Monk (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -3927,7 +3960,7 @@
     "link": "https://t.me/c/4438644200/8/9234"
   },
   {
-    "id": "tv_0358",
+    "id": "tv_0361",
     "title": "Dexter (Stagioni 01-08)",
     "rawTitle": "Dexter (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -3938,7 +3971,7 @@
     "link": "https://t.me/c/4438644200/8/2780"
   },
   {
-    "id": "tv_0359",
+    "id": "tv_0362",
     "title": "Dexter New Blood (Stagioni 01-01)",
     "rawTitle": "Dexter New Blood (Stagioni 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3949,7 +3982,7 @@
     "link": "https://t.me/c/4438644200/8/2877"
   },
   {
-    "id": "tv_0360",
+    "id": "tv_0363",
     "title": "Dexter Original Sin (Stagione 01-01)",
     "rawTitle": "Dexter Original Sin (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3960,7 +3993,7 @@
     "link": "https://t.me/c/4438644200/8/3454"
   },
   {
-    "id": "tv_0361",
+    "id": "tv_0364",
     "title": "Dexter Resurrection (Stagioni 01-01)",
     "rawTitle": "Dexter Resurrection (Stagioni 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3971,7 +4004,7 @@
     "link": "https://t.me/c/4438644200/8/2898"
   },
   {
-    "id": "tv_0362",
+    "id": "tv_0365",
     "title": "Distretto di Polizia (Stagione 01-11)",
     "rawTitle": "Distretto di Polizia (Stagione 01-11)",
     "category": "POLIZIESCO GIALLO",
@@ -3982,7 +4015,7 @@
     "link": "https://t.me/c/4438644200/8/441"
   },
   {
-    "id": "tv_0363",
+    "id": "tv_0366",
     "title": "Dogs Of Berlin (Stagioni 01-01)",
     "rawTitle": "Dogs Of Berlin (Stagioni 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -3993,7 +4026,7 @@
     "link": "https://t.me/c/4438644200/8/9902"
   },
   {
-    "id": "tv_0364",
+    "id": "tv_0367",
     "title": "Don Matteo (Stagioni 01-15)",
     "rawTitle": "Don Matteo (Stagioni 01-15)",
     "category": "POLIZIESCO GIALLO",
@@ -4004,7 +4037,7 @@
     "link": "https://t.me/c/4438644200/8/106"
   },
   {
-    "id": "tv_0365",
+    "id": "tv_0368",
     "title": "Elementary (Stagioni 01-07)",
     "rawTitle": "Elementary (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -4015,7 +4048,7 @@
     "link": "https://t.me/c/4438644200/18/9568"
   },
   {
-    "id": "tv_0366",
+    "id": "tv_0369",
     "title": "Erica Una Detective Per Caso (Stagione 01-01)",
     "rawTitle": "Erica Una Detective Per Caso (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4026,7 +4059,7 @@
     "link": "https://t.me/c/4438644200/18/11212"
   },
   {
-    "id": "tv_0367",
+    "id": "tv_0370",
     "title": "Fargo (Stagioni 01-05)",
     "rawTitle": "Fargo (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4037,7 +4070,7 @@
     "link": "https://t.me/c/4438644200/10/5805"
   },
   {
-    "id": "tv_0368",
+    "id": "tv_0371",
     "title": "FBI (Stagioni 01-07)",
     "rawTitle": "FBI (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -4048,7 +4081,7 @@
     "link": "https://t.me/c/4438644200/10/11583"
   },
   {
-    "id": "tv_0369",
+    "id": "tv_0372",
     "title": "FBI International (Stagioni 01-04)",
     "rawTitle": "FBI International (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4059,7 +4092,7 @@
     "link": "https://t.me/c/4438644200/10/11828"
   },
   {
-    "id": "tv_0370",
+    "id": "tv_0373",
     "title": "FBI Most Wanted (Stagioni 01-06)",
     "rawTitle": "FBI Most Wanted (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4070,7 +4103,7 @@
     "link": "https://t.me/c/4438644200/10/11719"
   },
   {
-    "id": "tv_0371",
+    "id": "tv_0374",
     "title": "Fosca Innocenti (Stagioni 01-02)",
     "rawTitle": "Fosca Innocenti (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4081,7 +4114,7 @@
     "link": "https://t.me/c/4438644200/10/8870"
   },
   {
-    "id": "tv_0372",
+    "id": "tv_0375",
     "title": "Gign Forze Speciali (Stagione 01-01)",
     "rawTitle": "Gign Forze Speciali (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4092,7 +4125,7 @@
     "link": "https://t.me/c/4438644200/12/8147"
   },
   {
-    "id": "tv_0373",
+    "id": "tv_0376",
     "title": "Hawaii Five 0 (Stagioni 01-10)",
     "rawTitle": "Hawaii Five 0 (Stagioni 01-10)",
     "category": "POLIZIESCO GIALLO",
@@ -4103,7 +4136,7 @@
     "link": "https://t.me/c/4438644200/14/5089"
   },
   {
-    "id": "tv_0374",
+    "id": "tv_0377",
     "title": "I Bastardi Di Pizzofalcone (Stagioni 01-04)",
     "rawTitle": "I Bastardi Di Pizzofalcone (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4114,7 +4147,7 @@
     "link": "https://t.me/c/4438644200/16/8792"
   },
   {
-    "id": "tv_0375",
+    "id": "tv_0378",
     "title": "I Casi Di Teresa Battaglia (Stagioni 01-02)",
     "rawTitle": "I Casi Di Teresa Battaglia (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4125,7 +4158,7 @@
     "link": "https://t.me/c/4438644200/16/7380"
   },
   {
-    "id": "tv_0376",
+    "id": "tv_0379",
     "title": "I Delitti Del BarLume (Stagioni 01-13)",
     "rawTitle": "I Delitti Del BarLume (Stagioni 01-13)",
     "category": "POLIZIESCO GIALLO",
@@ -4136,7 +4169,7 @@
     "link": "https://t.me/c/4438644200/16/10193"
   },
   {
-    "id": "tv_0377",
+    "id": "tv_0380",
     "title": "I Sette Quadranti Di Agatha Christie (Stagione 01-01)",
     "rawTitle": "I Sette Quadranti Di Agatha Christie (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4147,7 +4180,7 @@
     "link": "https://t.me/c/4438644200/16/11199"
   },
   {
-    "id": "tv_0378",
+    "id": "tv_0381",
     "title": "Il Cacciatore (Stagioni 01-03)",
     "rawTitle": "Il Cacciatore (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4158,7 +4191,7 @@
     "link": "https://t.me/c/4438644200/16/7393"
   },
   {
-    "id": "tv_0379",
+    "id": "tv_0382",
     "title": "Il Commissario Montalbano (Stagioni 01-15)",
     "rawTitle": "Il Commissario Montalbano (Stagioni 01-15)",
     "category": "POLIZIESCO GIALLO",
@@ -4169,7 +4202,7 @@
     "link": "https://t.me/c/4438644200/16/52"
   },
   {
-    "id": "tv_0380",
+    "id": "tv_0383",
     "title": "Il Commissario Ricciardi (Stagioni 01-03)",
     "rawTitle": "Il Commissario Ricciardi (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4180,7 +4213,7 @@
     "link": "https://t.me/c/4438644200/16/8815"
   },
   {
-    "id": "tv_0381",
+    "id": "tv_0384",
     "title": "Il Giovane Montalbano (Stagioni 01-02)",
     "rawTitle": "Il Giovane Montalbano (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4191,7 +4224,7 @@
     "link": "https://t.me/c/4438644200/16/92"
   },
   {
-    "id": "tv_0382",
+    "id": "tv_0385",
     "title": "Il Maresciallo Rocca (Stagioni 01-06)",
     "rawTitle": "Il Maresciallo Rocca (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4202,7 +4235,7 @@
     "link": "https://t.me/c/4438644200/16/8724"
   },
   {
-    "id": "tv_0383",
+    "id": "tv_0386",
     "title": "Il Silenzio Dell'acqua (Stagioni 01-02)",
     "rawTitle": "Il Silenzio Dell'acqua (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4213,7 +4246,7 @@
     "link": "https://t.me/c/4438644200/16/9884"
   },
   {
-    "id": "tv_0384",
+    "id": "tv_0387",
     "title": "Imma Tataranni (Stagioni 01-05)",
     "rawTitle": "Imma Tataranni (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4224,7 +4257,7 @@
     "link": "https://t.me/c/4438644200/16/6971"
   },
   {
-    "id": "tv_0385",
+    "id": "tv_0388",
     "title": "La Piovra (Stagioni 01-10)",
     "rawTitle": "La Piovra (Stagioni 01-10)",
     "category": "POLIZIESCO GIALLO",
@@ -4235,7 +4268,7 @@
     "link": "https://t.me/c/4438644200/20/392"
   },
   {
-    "id": "tv_0386",
+    "id": "tv_0389",
     "title": "La Porta Rossa (Stagioni 01-03)",
     "rawTitle": "La Porta Rossa (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4246,7 +4279,7 @@
     "link": "https://t.me/c/4438644200/20/9814"
   },
   {
-    "id": "tv_0387",
+    "id": "tv_0390",
     "title": "La Signora In Giallo (Stagioni 01-12)",
     "rawTitle": "La Signora In Giallo (Stagioni 01-12)",
     "category": "POLIZIESCO GIALLO",
@@ -4257,7 +4290,7 @@
     "link": "https://t.me/c/4438644200/20/8385"
   },
   {
-    "id": "tv_0388",
+    "id": "tv_0391",
     "title": "Las Azules (Stagioni 01-02)",
     "rawTitle": "Las Azules (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4268,7 +4301,7 @@
     "link": "https://t.me/c/4438644200/20/11254"
   },
   {
-    "id": "tv_0389",
+    "id": "tv_0392",
     "title": "Law & Order Criminal Intent (Stagioni 01-10)",
     "rawTitle": "Law & Order Criminal Intent (Stagioni 01-10)",
     "category": "POLIZIESCO GIALLO",
@@ -4279,7 +4312,7 @@
     "link": "https://t.me/c/4438644200/20/4060"
   },
   {
-    "id": "tv_0390",
+    "id": "tv_0393",
     "title": "Law & Order Criminal Intent Parigi (Stagioni 01-03)",
     "rawTitle": "Law & Order Criminal Intent Parigi (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4290,7 +4323,7 @@
     "link": "https://t.me/c/4438644200/20/4431"
   },
   {
-    "id": "tv_0391",
+    "id": "tv_0394",
     "title": "Law & Order I Due Volti Della Giustizia (Stagioni 01-25)",
     "rawTitle": "Law & Order I Due Volti Della Giustizia (Stagioni 01-25)",
     "category": "POLIZIESCO GIALLO",
@@ -4301,7 +4334,7 @@
     "link": "https://t.me/c/4438644200/20/2909"
   },
   {
-    "id": "tv_0392",
+    "id": "tv_0395",
     "title": "Law & Order Il Verdetto (Stagione 01-01)",
     "rawTitle": "Law & Order Il Verdetto (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4312,7 +4345,7 @@
     "link": "https://t.me/c/4438644200/20/4408"
   },
   {
-    "id": "tv_0393",
+    "id": "tv_0396",
     "title": "Law & Order Los Angeles (Stagione 01-01)",
     "rawTitle": "Law & Order Los Angeles (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4323,7 +4356,7 @@
     "link": "https://t.me/c/4438644200/20/4331"
   },
   {
-    "id": "tv_0394",
+    "id": "tv_0397",
     "title": "Law & Order Organized Crime (Stagioni 01-05)",
     "rawTitle": "Law & Order Organized Crime (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4334,7 +4367,7 @@
     "link": "https://t.me/c/4438644200/20/4255"
   },
   {
-    "id": "tv_0395",
+    "id": "tv_0398",
     "title": "Law & Order Toronto Criminal Intent (Stagione 01-01)",
     "rawTitle": "Law & Order Toronto Criminal Intent (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4345,7 +4378,7 @@
     "link": "https://t.me/c/4438644200/20/4443"
   },
   {
-    "id": "tv_0396",
+    "id": "tv_0399",
     "title": "Law & Order True Crime (Stagione 01-01)",
     "rawTitle": "Law & Order True Crime (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4356,7 +4389,7 @@
     "link": "https://t.me/c/4438644200/20/4422"
   },
   {
-    "id": "tv_0397",
+    "id": "tv_0400",
     "title": "Law & Order UK (Stagioni 01-08)",
     "rawTitle": "Law & Order UK (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -4367,7 +4400,7 @@
     "link": "https://t.me/c/4438644200/20/4354"
   },
   {
-    "id": "tv_0398",
+    "id": "tv_0401",
     "title": "Law & Order Unita Vittime Speciali (Stagioni 01-27)",
     "rawTitle": "Law & Order Unita Vittime Speciali (Stagioni 01-27)",
     "category": "POLIZIESCO GIALLO",
@@ -4378,7 +4411,7 @@
     "link": "https://t.me/c/4438644200/20/3465"
   },
   {
-    "id": "tv_0399",
+    "id": "tv_0402",
     "title": "Le Avventure Di Sherlock Holmes (Stagioni 01-04)",
     "rawTitle": "Le Avventure Di Sherlock Holmes (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4389,7 +4422,7 @@
     "link": "https://t.me/c/4438644200/20/8651"
   },
   {
-    "id": "tv_0400",
+    "id": "tv_0403",
     "title": "Le Indagini Di Roy Grace (Stagioni 01-06)",
     "rawTitle": "Le Indagini Di Roy Grace (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4400,7 +4433,7 @@
     "link": "https://t.me/c/4438644200/20/11216"
   },
   {
-    "id": "tv_0401",
+    "id": "tv_0404",
     "title": "Le Strade Di San Francisco (Stagioni 01-05)",
     "rawTitle": "Le Strade Di San Francisco (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4411,7 +4444,7 @@
     "link": "https://t.me/c/4438644200/20/11078"
   },
   {
-    "id": "tv_0402",
+    "id": "tv_0405",
     "title": "Lie to Me (Stagioni 01-03)",
     "rawTitle": "Lie to Me (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4422,7 +4455,7 @@
     "link": "https://t.me/c/4438644200/20/9765"
   },
   {
-    "id": "tv_0403",
+    "id": "tv_0406",
     "title": "Line of Duty (Stagioni 01-02)",
     "rawTitle": "Line of Duty (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4433,7 +4466,7 @@
     "link": "https://t.me/c/4438644200/20/6793"
   },
   {
-    "id": "tv_0404",
+    "id": "tv_0407",
     "title": "L'ispetttore Coliandro (Stagione 01-08)",
     "rawTitle": "L'ispetttore Coliandro (Stagione 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -4444,7 +4477,7 @@
     "link": "https://t.me/c/4438644200/20/7422"
   },
   {
-    "id": "tv_0405",
+    "id": "tv_0408",
     "title": "Livatino Il Giudice e I Suoi Assassini (Stagione 01-01)",
     "rawTitle": "Livatino Il Giudice e I Suoi Assassini (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4455,7 +4488,7 @@
     "link": "https://t.me/c/4438644200/20/11319"
   },
   {
-    "id": "tv_0406",
+    "id": "tv_0409",
     "title": "L'ora D'oro (Stagioni 01-02)",
     "rawTitle": "L'ora D'oro (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4466,7 +4499,7 @@
     "link": "https://t.me/c/4438644200/20/10180"
   },
   {
-    "id": "tv_0407",
+    "id": "tv_0410",
     "title": "Lupin (Stagioni 01-03)",
     "rawTitle": "Lupin (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4477,7 +4510,7 @@
     "link": "https://t.me/c/4438644200/20/7043"
   },
   {
-    "id": "tv_0408",
+    "id": "tv_0411",
     "title": "Luther (Stagioni 01-05)",
     "rawTitle": "Luther (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4488,7 +4521,7 @@
     "link": "https://t.me/c/4438644200/20/6387"
   },
   {
-    "id": "tv_0409",
+    "id": "tv_0412",
     "title": "Magnum P.I.(2018) (Stagione 01-05)",
     "rawTitle": "Magnum P.I.(2018) (Stagione 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4499,7 +4532,7 @@
     "link": "https://t.me/c/4438644200/22/7274"
   },
   {
-    "id": "tv_0410",
+    "id": "tv_0413",
     "title": "Magnum PI (Stagioni 01-08)",
     "rawTitle": "Magnum PI (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -4510,7 +4543,7 @@
     "link": "https://t.me/c/4438644200/22/7112"
   },
   {
-    "id": "tv_0411",
+    "id": "tv_0414",
     "title": "Major Crimes (Stagioni 01-06)",
     "rawTitle": "Major Crimes (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4521,7 +4554,7 @@
     "link": "https://t.me/c/4438644200/22/9462"
   },
   {
-    "id": "tv_0412",
+    "id": "tv_0415",
     "title": "Maltese Il Romanzo Del Commissario (Stagione 01-04)",
     "rawTitle": "Maltese Il Romanzo Del Commissario (Stagione 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4532,7 +4565,7 @@
     "link": "https://t.me/c/4438644200/22/7457"
   },
   {
-    "id": "tv_0413",
+    "id": "tv_0416",
     "title": "Marcella (Stagioni 01-03)",
     "rawTitle": "Marcella (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4543,7 +4576,7 @@
     "link": "https://t.me/c/4438644200/22/6768"
   },
   {
-    "id": "tv_0414",
+    "id": "tv_0417",
     "title": "Mayor of Kingstown (Stagioni 01-04)",
     "rawTitle": "Mayor of Kingstown (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4554,7 +4587,7 @@
     "link": "https://t.me/c/4438644200/22/6457"
   },
   {
-    "id": "tv_0415",
+    "id": "tv_0418",
     "title": "Miami Vice (Stagioni 01-05)",
     "rawTitle": "Miami Vice (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4565,7 +4598,7 @@
     "link": "https://t.me/c/4438644200/22/7682"
   },
   {
-    "id": "tv_0416",
+    "id": "tv_0419",
     "title": "Murder Rooms Gli Oscuri Inizi Di Sherlock Holmes (Stagione 01-01)",
     "rawTitle": "Murder Rooms Gli Oscuri Inizi Di Sherlock Holmes (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4576,7 +4609,7 @@
     "link": "https://t.me/c/4438644200/22/6870"
   },
   {
-    "id": "tv_0417",
+    "id": "tv_0420",
     "title": "Narcos (Stagioni 01-03)",
     "rawTitle": "Narcos (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4587,7 +4620,7 @@
     "link": "https://t.me/c/4438644200/24/4733"
   },
   {
-    "id": "tv_0418",
+    "id": "tv_0421",
     "title": "Narcos Messico (Stagioni 01-03)",
     "rawTitle": "Narcos Messico (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4598,7 +4631,7 @@
     "link": "https://t.me/c/4438644200/24/4764"
   },
   {
-    "id": "tv_0419",
+    "id": "tv_0422",
     "title": "NCIS Hawai'i (Stagioni 01-03)",
     "rawTitle": "NCIS Hawai'i (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4609,7 +4642,7 @@
     "link": "https://t.me/c/4438644200/24/10460"
   },
   {
-    "id": "tv_0420",
+    "id": "tv_0423",
     "title": "NCIS Los Angeles (Stagioni 01-14)",
     "rawTitle": "NCIS Los Angeles (Stagioni 01-14)",
     "category": "POLIZIESCO GIALLO",
@@ -4620,7 +4653,7 @@
     "link": "https://t.me/c/4438644200/24/10515"
   },
   {
-    "id": "tv_0421",
+    "id": "tv_0424",
     "title": "NCIS New Orleans (Stagioni 01-07)",
     "rawTitle": "NCIS New Orleans (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -4631,7 +4664,7 @@
     "link": "https://t.me/c/4438644200/24/10836"
   },
   {
-    "id": "tv_0422",
+    "id": "tv_0425",
     "title": "NCIS Origins (Stagioni 01-02)",
     "rawTitle": "NCIS Origins (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4642,7 +4675,7 @@
     "link": "https://t.me/c/4438644200/24/10991"
   },
   {
-    "id": "tv_0423",
+    "id": "tv_0426",
     "title": "NCIS Sydney (Stagioni 01-05)",
     "rawTitle": "NCIS Sydney (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4653,7 +4686,7 @@
     "link": "https://t.me/c/4438644200/24/11028"
   },
   {
-    "id": "tv_0424",
+    "id": "tv_0427",
     "title": "NCIS Tony e Ziva (Stagione 01-01)",
     "rawTitle": "NCIS Tony e Ziva (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4664,7 +4697,7 @@
     "link": "https://t.me/c/4438644200/24/11067"
   },
   {
-    "id": "tv_0425",
+    "id": "tv_0428",
     "title": "NCIS Unita Anticrimine (Stagione 01-22)",
     "rawTitle": "NCIS Unita Anticrimine (Stagione 01-22)",
     "category": "POLIZIESCO GIALLO",
@@ -4675,7 +4708,7 @@
     "link": "https://t.me/c/4438644200/24/1543"
   },
   {
-    "id": "tv_0426",
+    "id": "tv_0429",
     "title": "Nero a Meta (Stagioni 01-03)",
     "rawTitle": "Nero a Meta (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4686,7 +4719,7 @@
     "link": "https://t.me/c/4438644200/24/8755"
   },
   {
-    "id": "tv_0427",
+    "id": "tv_0430",
     "title": "Non Mi Lasciare (Stagione 01-01)",
     "rawTitle": "Non Mi Lasciare (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4697,7 +4730,7 @@
     "link": "https://t.me/c/4438644200/24/8999"
   },
   {
-    "id": "tv_0428",
+    "id": "tv_0431",
     "title": "Non Uccidere (Stagioni 01-02)",
     "rawTitle": "Non Uccidere (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4708,7 +4741,7 @@
     "link": "https://t.me/c/4438644200/24/9847"
   },
   {
-    "id": "tv_0429",
+    "id": "tv_0432",
     "title": "Numb3rs (Stagioni 01-06)",
     "rawTitle": "Numb3rs (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4719,7 +4752,7 @@
     "link": "https://t.me/c/4438644200/24/8880"
   },
   {
-    "id": "tv_0430",
+    "id": "tv_0433",
     "title": "Only Murders in the Building (Stagioni 01-05)",
     "rawTitle": "Only Murders in the Building (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4730,7 +4763,7 @@
     "link": "https://t.me/c/4438644200/26/7061"
   },
   {
-    "id": "tv_0431",
+    "id": "tv_0434",
     "title": "Perception (Stagioni 01-03)",
     "rawTitle": "Perception (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4741,7 +4774,7 @@
     "link": "https://t.me/c/4438644200/28/9360"
   },
   {
-    "id": "tv_0432",
+    "id": "tv_0435",
     "title": "Perry Mason (Stagioni 01-02)",
     "rawTitle": "Perry Mason (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4752,7 +4785,7 @@
     "link": "https://t.me/c/4438644200/28/6998"
   },
   {
-    "id": "tv_0433",
+    "id": "tv_0436",
     "title": "Perry Mason Film (Stagione 01-01)",
     "rawTitle": "Perry Mason Film (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4763,7 +4796,7 @@
     "link": "https://t.me/c/4438644200/28/7016"
   },
   {
-    "id": "tv_0434",
+    "id": "tv_0437",
     "title": "Person of Interest (Stagioni 01-05)",
     "rawTitle": "Person of Interest (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4774,7 +4807,7 @@
     "link": "https://t.me/c/4438644200/28/6283"
   },
   {
-    "id": "tv_0435",
+    "id": "tv_0438",
     "title": "Petra (Stagioni 01-03)",
     "rawTitle": "Petra (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4785,7 +4818,7 @@
     "link": "https://t.me/c/4438644200/28/6941"
   },
   {
-    "id": "tv_0436",
+    "id": "tv_0439",
     "title": "Psych (Stagioni 01-08)",
     "rawTitle": "Psych (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -4796,7 +4829,7 @@
     "link": "https://t.me/c/4438644200/28/9113"
   },
   {
-    "id": "tv_0437",
+    "id": "tv_0440",
     "title": "Quantico (Stagioni 01-03)",
     "rawTitle": "Quantico (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -4807,7 +4840,7 @@
     "link": "https://t.me/c/4438644200/30/6525"
   },
   {
-    "id": "tv_0438",
+    "id": "tv_0441",
     "title": "RIS Delitti Imperfetti (Stagione 01-05)",
     "rawTitle": "RIS Delitti Imperfetti (Stagione 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4818,7 +4851,7 @@
     "link": "https://t.me/c/4438644200/32/902"
   },
   {
-    "id": "tv_0439",
+    "id": "tv_0442",
     "title": "Rizzoli e Isles (Stagioni 01-07)",
     "rawTitle": "Rizzoli e Isles (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -4829,7 +4862,7 @@
     "link": "https://t.me/c/4438644200/32/10074"
   },
   {
-    "id": "tv_0440",
+    "id": "tv_0443",
     "title": "Rocco Schiavone (Stagioni 01-06)",
     "rawTitle": "Rocco Schiavone (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4840,7 +4873,7 @@
     "link": "https://t.me/c/4438644200/32/6916"
   },
   {
-    "id": "tv_0441",
+    "id": "tv_0444",
     "title": "Rookie Blue (Stagioni 01-06)",
     "rawTitle": "Rookie Blue (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4851,7 +4884,7 @@
     "link": "https://t.me/c/4438644200/32/12075"
   },
   {
-    "id": "tv_0442",
+    "id": "tv_0445",
     "title": "Scarpetta (Stagione 01-01)",
     "rawTitle": "Scarpetta (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4862,7 +4895,7 @@
     "link": "https://t.me/c/4438644200/34/11203"
   },
   {
-    "id": "tv_0443",
+    "id": "tv_0446",
     "title": "Sherlock & Daughter (Stagioni 01-01)",
     "rawTitle": "Sherlock & Daughter (Stagioni 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4873,7 +4906,7 @@
     "link": "https://t.me/c/4438644200/34/6876"
   },
   {
-    "id": "tv_0444",
+    "id": "tv_0447",
     "title": "Sherlock (Stagioni 01-04)",
     "rawTitle": "Sherlock (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4884,7 +4917,7 @@
     "link": "https://t.me/c/4438644200/34/6805"
   },
   {
-    "id": "tv_0445",
+    "id": "tv_0448",
     "title": "Slow Horses (Stagioni 01-06)",
     "rawTitle": "Slow Horses (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -4895,7 +4928,7 @@
     "link": "https://t.me/c/4438644200/34/11273"
   },
   {
-    "id": "tv_0446",
+    "id": "tv_0449",
     "title": "Solo (Stagioni 01-02)",
     "rawTitle": "Solo (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -4906,7 +4939,7 @@
     "link": "https://t.me/c/4438644200/34/9893"
   },
   {
-    "id": "tv_0447",
+    "id": "tv_0450",
     "title": "Southland (Stagioni 01-05)",
     "rawTitle": "Southland (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -4917,7 +4950,7 @@
     "link": "https://t.me/c/4438644200/34/12150"
   },
   {
-    "id": "tv_0448",
+    "id": "tv_0451",
     "title": "Squadra Antimafia Palermo Oggi (Stagione 01-08)",
     "rawTitle": "Squadra Antimafia Palermo Oggi (Stagione 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -4928,7 +4961,7 @@
     "link": "https://t.me/c/4438644200/34/984"
   },
   {
-    "id": "tv_0449",
+    "id": "tv_0452",
     "title": "Starsky & Hutch (Stagioni 01-04)",
     "rawTitle": "Starsky & Hutch (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4939,7 +4972,7 @@
     "link": "https://t.me/c/4438644200/34/7588"
   },
   {
-    "id": "tv_0450",
+    "id": "tv_0453",
     "title": "Tenente Colombo (Stagione 01-10)",
     "rawTitle": "Tenente Colombo (Stagione 01-10)",
     "category": "POLIZIESCO GIALLO",
@@ -4950,7 +4983,7 @@
     "link": "https://t.me/c/4438644200/36/7856"
   },
   {
-    "id": "tv_0451",
+    "id": "tv_0454",
     "title": "The Blacklist (Stagioni 01-10)",
     "rawTitle": "The Blacklist (Stagioni 01-10)",
     "category": "POLIZIESCO GIALLO",
@@ -4961,7 +4994,7 @@
     "link": "https://t.me/c/4438644200/36/5577"
   },
   {
-    "id": "tv_0452",
+    "id": "tv_0455",
     "title": "The Blacklist Redemption (Stagione 01-01)",
     "rawTitle": "The Blacklist Redemption (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -4972,7 +5005,7 @@
     "link": "https://t.me/c/4438644200/36/5796"
   },
   {
-    "id": "tv_0453",
+    "id": "tv_0456",
     "title": "The Chelsea Detective (Stagioni 01-04)",
     "rawTitle": "The Chelsea Detective (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -4983,7 +5016,7 @@
     "link": "https://t.me/c/4438644200/36/11237"
   },
   {
-    "id": "tv_0454",
+    "id": "tv_0457",
     "title": "The Closer (Stagioni 01-07)",
     "rawTitle": "The Closer (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -4994,7 +5027,7 @@
     "link": "https://t.me/c/4438644200/36/8037"
   },
   {
-    "id": "tv_0455",
+    "id": "tv_0458",
     "title": "The Fall Caccia Al Serial killer (Stagioni 01-03)",
     "rawTitle": "The Fall Caccia Al Serial killer (Stagioni 01-03)",
     "category": "POLIZIESCO GIALLO",
@@ -5005,7 +5038,7 @@
     "link": "https://t.me/c/4438644200/36/6408"
   },
   {
-    "id": "tv_0456",
+    "id": "tv_0459",
     "title": "The Mentalist (Stagioni 01-07)",
     "rawTitle": "The Mentalist (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -5016,7 +5049,7 @@
     "link": "https://t.me/c/4438644200/36/5857"
   },
   {
-    "id": "tv_0457",
+    "id": "tv_0460",
     "title": "The Rookie (Stagioni 01-08)",
     "rawTitle": "The Rookie (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -5027,7 +5060,7 @@
     "link": "https://t.me/c/4438644200/36/11907"
   },
   {
-    "id": "tv_0458",
+    "id": "tv_0461",
     "title": "The Rookie Feds (Stagione 01-01)",
     "rawTitle": "The Rookie Feds (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5038,7 +5071,7 @@
     "link": "https://t.me/c/4438644200/36/12052"
   },
   {
-    "id": "tv_0459",
+    "id": "tv_0462",
     "title": "The Shield (Stagioni 01-07)",
     "rawTitle": "The Shield (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -5049,7 +5082,7 @@
     "link": "https://t.me/c/4438644200/36/11324"
   },
   {
-    "id": "tv_0460",
+    "id": "tv_0463",
     "title": "The Wire (Stagioni 01-05)",
     "rawTitle": "The Wire (Stagioni 01-05)",
     "category": "POLIZIESCO GIALLO",
@@ -5060,7 +5093,7 @@
     "link": "https://t.me/c/4438644200/36/7795"
   },
   {
-    "id": "tv_0461",
+    "id": "tv_0464",
     "title": "Tokyo Vice (Stagione 01-01)",
     "rawTitle": "Tokyo Vice (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5071,7 +5104,7 @@
     "link": "https://t.me/c/4438644200/36/6498"
   },
   {
-    "id": "tv_0462",
+    "id": "tv_0465",
     "title": "True Detective (Stagioni 01-04)",
     "rawTitle": "True Detective (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -5082,7 +5115,7 @@
     "link": "https://t.me/c/4438644200/36/6885"
   },
   {
-    "id": "tv_0463",
+    "id": "tv_0466",
     "title": "Un Passo Dal Cielo (Stagioni 01-08)",
     "rawTitle": "Un Passo Dal Cielo (Stagioni 01-08)",
     "category": "POLIZIESCO GIALLO",
@@ -5093,7 +5126,7 @@
     "link": "https://t.me/c/4438644200/38/1414"
   },
   {
-    "id": "tv_0464",
+    "id": "tv_0467",
     "title": "Una Finestra Vista Lago (Stagione 01-01)",
     "rawTitle": "Una Finestra Vista Lago (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5104,7 +5137,7 @@
     "link": "https://t.me/c/4438644200/38/11310"
   },
   {
-    "id": "tv_0465",
+    "id": "tv_0468",
     "title": "Unforgettable (Stagioni 01-04)",
     "rawTitle": "Unforgettable (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -5115,7 +5148,7 @@
     "link": "https://t.me/c/4438644200/38/9400"
   },
   {
-    "id": "tv_0466",
+    "id": "tv_0469",
     "title": "Vanina Un Vicequestore a Catania (Stagioni 01-02)",
     "rawTitle": "Vanina Un Vicequestore a Catania (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -5126,7 +5159,7 @@
     "link": "https://t.me/c/4438644200/40/7371"
   },
   {
-    "id": "tv_0467",
+    "id": "tv_0470",
     "title": "Veronica Mars (Stagioni 01-04)",
     "rawTitle": "Veronica Mars (Stagioni 01-04)",
     "category": "POLIZIESCO GIALLO",
@@ -5137,7 +5170,7 @@
     "link": "https://t.me/c/4438644200/40/8311"
   },
   {
-    "id": "tv_0468",
+    "id": "tv_0471",
     "title": "Viola Come Il Mare (Stagioni 01-02)",
     "rawTitle": "Viola Come Il Mare (Stagioni 01-02)",
     "category": "POLIZIESCO GIALLO",
@@ -5148,7 +5181,7 @@
     "link": "https://t.me/c/4438644200/40/6737"
   },
   {
-    "id": "tv_0469",
+    "id": "tv_0472",
     "title": "Vostra Onore (Stagione 01-01)",
     "rawTitle": "Vostra Onore (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5159,7 +5192,7 @@
     "link": "https://t.me/c/4438644200/40/9008"
   },
   {
-    "id": "tv_0470",
+    "id": "tv_0473",
     "title": "White Collar (Stagioni 01-06)",
     "rawTitle": "White Collar (Stagioni 01-06)",
     "category": "POLIZIESCO GIALLO",
@@ -5170,7 +5203,7 @@
     "link": "https://t.me/c/4438644200/9030/9031"
   },
   {
-    "id": "tv_0471",
+    "id": "tv_0474",
     "title": "Without a Trace Senza Traccia (Stagioni 01-07)",
     "rawTitle": "Without a Trace Senza Traccia (Stagioni 01-07)",
     "category": "POLIZIESCO GIALLO",
@@ -5181,7 +5214,7 @@
     "link": "https://t.me/c/4438644200/34/9913"
   },
   {
-    "id": "tv_0472",
+    "id": "tv_0475",
     "title": "X Files (Stagioni 01-11)",
     "rawTitle": "X Files (Stagioni 01-11)",
     "category": "POLIZIESCO GIALLO",
@@ -5192,7 +5225,7 @@
     "link": "https://t.me/c/4438644200/44/1094"
   },
   {
-    "id": "tv_0473",
+    "id": "tv_0476",
     "title": "Young Sherlock (Stagione 01-01)",
     "rawTitle": "Young Sherlock (Stagione 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5203,7 +5236,7 @@
     "link": "https://t.me/c/4438644200/34/6819"
   },
   {
-    "id": "tv_0474",
+    "id": "tv_0477",
     "title": "Unsolved (Stagioni 01-01)",
     "rawTitle": "Unsolved (Stagioni 01-01)",
     "category": "POLIZIESCO GIALLO",
@@ -5214,7 +5247,18 @@
     "link": "https://t.me/c/4438644200/38/12235"
   },
   {
-    "id": "tv_0475",
+    "id": "tv_0478",
+    "title": "Annika (Stagione 01-01)",
+    "rawTitle": "Annika (Stagione 01-01)",
+    "category": "POLIZIESCO GIALLO",
+    "sheet": "POLIZIESCO GIALLO",
+    "episodes": 6,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4438644200/2/12246"
+  },
+  {
+    "id": "tv_0479",
     "title": "A Tale of Two Cities (Stagione 01-01)",
     "rawTitle": "A Tale of Two Cities (Stagione 01-01)",
     "category": "STORICO",
@@ -5225,7 +5269,7 @@
     "link": "https://t.me/c/4412894508/2/1387"
   },
   {
-    "id": "tv_0476",
+    "id": "tv_0480",
     "title": "Beecham House (Stagione 01-01)",
     "rawTitle": "Beecham House (Stagione 01-01)",
     "category": "STORICO",
@@ -5236,7 +5280,7 @@
     "link": "https://t.me/c/4412894508/4/1527"
   },
   {
-    "id": "tv_0477",
+    "id": "tv_0481",
     "title": "Black Sails (Stagioni 01-04)",
     "rawTitle": "Black Sails (Stagioni 01-04)",
     "category": "STORICO",
@@ -5247,7 +5291,7 @@
     "link": "https://t.me/c/4412894508/4/899"
   },
   {
-    "id": "tv_0478",
+    "id": "tv_0482",
     "title": "Bridgerton (Stagioni 01-04)",
     "rawTitle": "Bridgerton (Stagioni 01-04)",
     "category": "STORICO",
@@ -5258,7 +5302,7 @@
     "link": "https://t.me/c/4412894508/4/141"
   },
   {
-    "id": "tv_0479",
+    "id": "tv_0483",
     "title": "Chernobyl (Stagione 01-01)",
     "rawTitle": "Chernobyl (Stagione 01-01)",
     "category": "STORICO",
@@ -5269,7 +5313,7 @@
     "link": "https://t.me/c/4412894508/6/191"
   },
   {
-    "id": "tv_0480",
+    "id": "tv_0484",
     "title": "Da Vinci's Demons (Stagioni 01-03)",
     "rawTitle": "Da Vinci's Demons (Stagioni 01-03)",
     "category": "STORICO",
@@ -5280,7 +5324,7 @@
     "link": "https://t.me/c/4412894508/8/851"
   },
   {
-    "id": "tv_0481",
+    "id": "tv_0485",
     "title": "Deutschland 83 (Stagione 01-01)",
     "rawTitle": "Deutschland 83 (Stagione 01-01)",
     "category": "STORICO",
@@ -5291,7 +5335,7 @@
     "link": "https://t.me/c/4412894508/8/1304"
   },
   {
-    "id": "tv_0482",
+    "id": "tv_0486",
     "title": "Deutschland 86 (Stagione 01-01)",
     "rawTitle": "Deutschland 86 (Stagione 01-01)",
     "category": "STORICO",
@@ -5302,7 +5346,7 @@
     "link": "https://t.me/c/4412894508/8/1313"
   },
   {
-    "id": "tv_0483",
+    "id": "tv_0487",
     "title": "Deutschland 89 (Stagioni 01-01)",
     "rawTitle": "Deutschland 89 (Stagioni 01-01)",
     "category": "STORICO",
@@ -5313,7 +5357,7 @@
     "link": "https://t.me/c/4412894508/8/1324"
   },
   {
-    "id": "tv_0484",
+    "id": "tv_0488",
     "title": "Domina (Stagioni 01-02)",
     "rawTitle": "Domina (Stagioni 01-02)",
     "category": "STORICO",
@@ -5324,7 +5368,7 @@
     "link": "https://t.me/c/4412894508/8/174"
   },
   {
-    "id": "tv_0485",
+    "id": "tv_0489",
     "title": "Downton Abbey (Stagioni 01-06)",
     "rawTitle": "Downton Abbey (Stagioni 01-06)",
     "category": "STORICO",
@@ -5335,7 +5379,7 @@
     "link": "https://t.me/c/4412894508/8/197"
   },
   {
-    "id": "tv_0486",
+    "id": "tv_0490",
     "title": "East Of Eden (Stagione 01-01)",
     "rawTitle": "East Of Eden (Stagione 01-01)",
     "category": "STORICO",
@@ -5346,7 +5390,7 @@
     "link": "https://t.me/c/4412894508/10/1333"
   },
   {
-    "id": "tv_0487",
+    "id": "tv_0491",
     "title": "Elisa di Rivombrosa (Stagioni 01-02)",
     "rawTitle": "Elisa di Rivombrosa (Stagioni 01-02)",
     "category": "STORICO",
@@ -5357,7 +5401,7 @@
     "link": "https://t.me/c/4412894508/10/1201"
   },
   {
-    "id": "tv_0488",
+    "id": "tv_0492",
     "title": "I Borgia (Serie Televisiva Canadese Stagioni 01-03)",
     "rawTitle": "I Borgia (Serie Televisiva Canadese Stagioni 01-03)",
     "category": "STORICO",
@@ -5368,7 +5412,7 @@
     "link": "https://t.me/c/4412894508/18/768"
   },
   {
-    "id": "tv_0489",
+    "id": "tv_0493",
     "title": "I Borgia (Serie Televisiva Francese Stagioni 01-03)",
     "rawTitle": "I Borgia (Serie Televisiva Francese Stagioni 01-03)",
     "category": "STORICO",
@@ -5379,7 +5423,7 @@
     "link": "https://t.me/c/4412894508/18/729"
   },
   {
-    "id": "tv_0490",
+    "id": "tv_0494",
     "title": "I Medici Stagioni (Stagioni 01-03)",
     "rawTitle": "I Medici Stagioni (Stagioni 01-03)",
     "category": "STORICO",
@@ -5390,7 +5434,7 @@
     "link": "https://t.me/c/4412894508/18/53"
   },
   {
-    "id": "tv_0491",
+    "id": "tv_0495",
     "title": "Knightfall (Stagioni 01-02)",
     "rawTitle": "Knightfall (Stagioni 01-02)",
     "category": "STORICO",
@@ -5401,7 +5445,7 @@
     "link": "https://t.me/c/4412894508/48/880"
   },
   {
-    "id": "tv_0492",
+    "id": "tv_0496",
     "title": "La legge di Lidia Poet (Stagioni 01-03)",
     "rawTitle": "La legge di Lidia Poet (Stagioni 01-03)",
     "category": "STORICO",
@@ -5412,7 +5456,7 @@
     "link": "https://t.me/c/4412894508/20/250"
   },
   {
-    "id": "tv_0493",
+    "id": "tv_0497",
     "title": "La Vita Promessa (Stagioni 01-02)",
     "rawTitle": "La Vita Promessa (Stagioni 01-02)",
     "category": "STORICO",
@@ -5423,7 +5467,7 @@
     "link": "https://t.me/c/4412894508/20/1281"
   },
   {
-    "id": "tv_0494",
+    "id": "tv_0498",
     "title": "L'ora Inchiostro Contro Piombo (Stagione 01-01)",
     "rawTitle": "L'ora Inchiostro Contro Piombo (Stagione 01-01)",
     "category": "STORICO",
@@ -5434,7 +5478,7 @@
     "link": "https://t.me/c/4412894508/20/1289"
   },
   {
-    "id": "tv_0495",
+    "id": "tv_0499",
     "title": "Marco Polo (1982 Stagione 01-01)",
     "rawTitle": "Marco Polo (1982 Stagione 01-01)",
     "category": "STORICO",
@@ -5445,7 +5489,7 @@
     "link": "https://t.me/c/4412894508/22/798"
   },
   {
-    "id": "tv_0496",
+    "id": "tv_0500",
     "title": "Marco Polo (2014 Stagioni 01-02)",
     "rawTitle": "Marco Polo (2014 Stagioni 01-02)",
     "category": "STORICO",
@@ -5456,7 +5500,7 @@
     "link": "https://t.me/c/4412894508/22/807"
   },
   {
-    "id": "tv_0497",
+    "id": "tv_0501",
     "title": "MASH (Stagioni 01-10)",
     "rawTitle": "MASH (Stagioni 01-10)",
     "category": "STORICO",
@@ -5467,7 +5511,7 @@
     "link": "https://t.me/c/4412894508/22/964"
   },
   {
-    "id": "tv_0498",
+    "id": "tv_0502",
     "title": "Morbo K Chi Salva Una Vita Salva Il Mondo Intero (Stagione 01-01)",
     "rawTitle": "Morbo K Chi Salva Una Vita Salva Il Mondo Intero (Stagione 01-01)",
     "category": "STORICO",
@@ -5478,7 +5522,7 @@
     "link": "https://t.me/c/4412894508/22/1352"
   },
   {
-    "id": "tv_0499",
+    "id": "tv_0503",
     "title": "Orgoglio (Stagioni 01-03)",
     "rawTitle": "Orgoglio (Stagioni 01-03)",
     "category": "STORICO",
@@ -5489,7 +5533,7 @@
     "link": "https://t.me/c/4412894508/26/1228"
   },
   {
-    "id": "tv_0500",
+    "id": "tv_0504",
     "title": "Orgoglio e Pregiudizio (Serie 1957 Stagione 01-01)",
     "rawTitle": "Orgoglio e Pregiudizio (Serie 1957 Stagione 01-01)",
     "category": "STORICO",
@@ -5500,7 +5544,7 @@
     "link": "https://t.me/c/4412894508/26/1275"
   },
   {
-    "id": "tv_0501",
+    "id": "tv_0505",
     "title": "Orgoglio e Pregiudizio (Stagione 01-06)",
     "rawTitle": "Orgoglio e Pregiudizio (Stagione 01-06)",
     "category": "STORICO",
@@ -5511,7 +5555,7 @@
     "link": "https://t.me/c/4412894508/26/1268"
   },
   {
-    "id": "tv_0502",
+    "id": "tv_0506",
     "title": "Outlander (Stagioni 01-08)",
     "rawTitle": "Outlander (Stagioni 01-08)",
     "category": "STORICO",
@@ -5522,7 +5566,7 @@
     "link": "https://t.me/c/4412894508/26/502"
   },
   {
-    "id": "tv_0503",
+    "id": "tv_0507",
     "title": "Outlander Blood of My Blood (Stagione 01-01)",
     "rawTitle": "Outlander Blood of My Blood (Stagione 01-01)",
     "category": "STORICO",
@@ -5533,7 +5577,7 @@
     "link": "https://t.me/c/4412894508/26/604"
   },
   {
-    "id": "tv_0504",
+    "id": "tv_0508",
     "title": "Poldark (Stagioni 01-05)",
     "rawTitle": "Poldark (Stagioni 01-05)",
     "category": "STORICO",
@@ -5544,7 +5588,7 @@
     "link": "https://t.me/c/4412894508/28/615"
   },
   {
-    "id": "tv_0505",
+    "id": "tv_0509",
     "title": "Prima Di Noi (Stagione 01-01)",
     "rawTitle": "Prima Di Noi (Stagione 01-01)",
     "category": "STORICO",
@@ -5555,7 +5599,7 @@
     "link": "https://t.me/c/4412894508/28/1341"
   },
   {
-    "id": "tv_0506",
+    "id": "tv_0510",
     "title": "Reign (Stagioni 01-04)",
     "rawTitle": "Reign (Stagioni 01-04)",
     "category": "STORICO",
@@ -5566,7 +5610,7 @@
     "link": "https://t.me/c/4412894508/32/1392"
   },
   {
-    "id": "tv_0507",
+    "id": "tv_0511",
     "title": "Rivals (Stagioni 01-02)",
     "rawTitle": "Rivals (Stagioni 01-02)",
     "category": "STORICO",
@@ -5577,7 +5621,7 @@
     "link": "https://t.me/c/4412894508/32/1357"
   },
   {
-    "id": "tv_0508",
+    "id": "tv_0512",
     "title": "Rome (Stagioni 01-02)",
     "rawTitle": "Rome (Stagioni 01-02)",
     "category": "STORICO",
@@ -5588,7 +5632,7 @@
     "link": "https://t.me/c/4412894508/32/828"
   },
   {
-    "id": "tv_0509",
+    "id": "tv_0513",
     "title": "Sanditon (Stagioni 01-03)",
     "rawTitle": "Sanditon (Stagioni 01-03)",
     "category": "STORICO",
@@ -5599,7 +5643,7 @@
     "link": "https://t.me/c/4412894508/34/1472"
   },
   {
-    "id": "tv_0510",
+    "id": "tv_0514",
     "title": "Shogun (1980 Stagione 01-01)",
     "rawTitle": "Shogun (1980 Stagione 01-01)",
     "category": "STORICO",
@@ -5610,7 +5654,7 @@
     "link": "https://t.me/c/4412894508/34/280"
   },
   {
-    "id": "tv_0511",
+    "id": "tv_0515",
     "title": "Shogun (Stagione 01-01)",
     "rawTitle": "Shogun (Stagione 01-01)",
     "category": "STORICO",
@@ -5621,7 +5665,7 @@
     "link": "https://t.me/c/4412894508/34/269"
   },
   {
-    "id": "tv_0512",
+    "id": "tv_0516",
     "title": "Spartacus (Stagioni 01-04)",
     "rawTitle": "Spartacus (Stagioni 01-04)",
     "category": "STORICO",
@@ -5632,7 +5676,7 @@
     "link": "https://t.me/c/4412894508/34/285"
   },
   {
-    "id": "tv_0513",
+    "id": "tv_0517",
     "title": "Spartacus House of Ashur (Stagione 01-01)",
     "rawTitle": "Spartacus House of Ashur (Stagione 01-01)",
     "category": "STORICO",
@@ -5643,7 +5687,7 @@
     "link": "https://t.me/c/4412894508/34/325"
   },
   {
-    "id": "tv_0514",
+    "id": "tv_0518",
     "title": "The Crown (Stagioni 01-06)",
     "rawTitle": "The Crown (Stagioni 01-06)",
     "category": "STORICO",
@@ -5654,7 +5698,7 @@
     "link": "https://t.me/c/4412894508/36/79"
   },
   {
-    "id": "tv_0515",
+    "id": "tv_0519",
     "title": "The Gilded Age (Stagioni 01-04)",
     "rawTitle": "The Gilded Age (Stagioni 01-04)",
     "category": "STORICO",
@@ -5665,7 +5709,7 @@
     "link": "https://t.me/c/4412894508/36/1493"
   },
   {
-    "id": "tv_0516",
+    "id": "tv_0520",
     "title": "The Greatest (Stagione 01-01)",
     "rawTitle": "The Greatest (Stagione 01-01)",
     "category": "STORICO",
@@ -5676,7 +5720,7 @@
     "link": "https://t.me/c/4412894508/36/1378"
   },
   {
-    "id": "tv_0517",
+    "id": "tv_0521",
     "title": "The Last Kingdom (Stagioni 01-05)",
     "rawTitle": "The Last Kingdom (Stagioni 01-05)",
     "category": "STORICO",
@@ -5687,7 +5731,7 @@
     "link": "https://t.me/c/4412894508/36/451"
   },
   {
-    "id": "tv_0518",
+    "id": "tv_0522",
     "title": "The Tudors (Stagioni 01-04)",
     "rawTitle": "The Tudors (Stagioni 01-04)",
     "category": "STORICO",
@@ -5698,7 +5742,7 @@
     "link": "https://t.me/c/4412894508/36/690"
   },
   {
-    "id": "tv_0519",
+    "id": "tv_0523",
     "title": "Versailles (Stagioni 01-03)",
     "rawTitle": "Versailles (Stagioni 01-03)",
     "category": "STORICO",
@@ -5709,7 +5753,7 @@
     "link": "https://t.me/c/4412894508/40/659"
   },
   {
-    "id": "tv_0520",
+    "id": "tv_0524",
     "title": "Victoria (Stagioni 01-03)",
     "rawTitle": "Victoria (Stagioni 01-03)",
     "category": "STORICO",
@@ -5720,7 +5764,7 @@
     "link": "https://t.me/c/4412894508/40/938"
   },
   {
-    "id": "tv_0521",
+    "id": "tv_0525",
     "title": "Vikings (Stagioni 01-06)",
     "rawTitle": "Vikings (Stagioni 01-06)",
     "category": "STORICO",
@@ -5731,7 +5775,7 @@
     "link": "https://t.me/c/4412894508/40/336"
   },
   {
-    "id": "tv_0522",
+    "id": "tv_0526",
     "title": "Vikings Valhalla (Stagioni 01-03)",
     "rawTitle": "Vikings Valhalla (Stagioni 01-03)",
     "category": "STORICO",
@@ -5742,7 +5786,7 @@
     "link": "https://t.me/c/4412894508/40/426"
   },
   {
-    "id": "tv_0523",
+    "id": "tv_0527",
     "title": "Whiskey On The Rocks (Stagione 01-01)",
     "rawTitle": "Whiskey On The Rocks (Stagione 01-01)",
     "category": "STORICO",
@@ -5753,7 +5797,7 @@
     "link": "https://t.me/c/4412894508/1534/1536"
   },
   {
-    "id": "tv_0524",
+    "id": "tv_0528",
     "title": "Those About To Die (Stagione 01-01)",
     "rawTitle": "Those About To Die (Stagione 01-01)",
     "category": "STORICO",
@@ -5764,7 +5808,7 @@
     "link": "https://t.me/c/4412894508/36/1543"
   },
   {
-    "id": "tv_0525",
+    "id": "tv_0529",
     "title": "The Buccaneers (Stagioni 01-02)",
     "rawTitle": "The Buccaneers (Stagioni 01-02)",
     "category": "STORICO",
@@ -5775,7 +5819,7 @@
     "link": "https://t.me/c/4412894508/36/1554"
   },
   {
-    "id": "tv_0526",
+    "id": "tv_0530",
     "title": "The Chosen (Stagioni 01-06)",
     "rawTitle": "The Chosen (Stagioni 01-06)",
     "category": "STORICO",
@@ -5786,7 +5830,18 @@
     "link": "https://t.me/c/4412894508/36/1571"
   },
   {
-    "id": "tv_0527",
+    "id": "tv_0531",
+    "title": "112263 (Stagione 01-01)",
+    "rawTitle": "112263 (Stagione 01-01)",
+    "category": "STORICO",
+    "sheet": "STORICO",
+    "episodes": 8,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4412894508/50/1619"
+  },
+  {
+    "id": "tv_0532",
     "title": "13 Reasons Why (Stagioni 01-04)",
     "rawTitle": "13 Reasons Why (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -5797,7 +5852,7 @@
     "link": "https://t.me/c/4394716378/50/2054"
   },
   {
-    "id": "tv_0528",
+    "id": "tv_0533",
     "title": "1992 (Stagione 01-01)",
     "rawTitle": "1992 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5808,7 +5863,7 @@
     "link": "https://t.me/c/4394716378/50/4877"
   },
   {
-    "id": "tv_0529",
+    "id": "tv_0534",
     "title": "1993 (Stagione 01-01)",
     "rawTitle": "1993 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5819,7 +5874,7 @@
     "link": "https://t.me/c/4394716378/50/4888"
   },
   {
-    "id": "tv_0530",
+    "id": "tv_0535",
     "title": "1994 (Stagione 01-01)",
     "rawTitle": "1994 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5830,7 +5885,7 @@
     "link": "https://t.me/c/4394716378/50/4896"
   },
   {
-    "id": "tv_0531",
+    "id": "tv_0536",
     "title": "24 (Stagioni 01-08)",
     "rawTitle": "24 (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -5841,7 +5896,7 @@
     "link": "https://t.me/c/4394716378/50/2611"
   },
   {
-    "id": "tv_0532",
+    "id": "tv_0537",
     "title": "Ally McBeal (Stagioni 01-05)",
     "rawTitle": "Ally McBeal (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -5852,7 +5907,7 @@
     "link": "https://t.me/c/4394716378/2/5759"
   },
   {
-    "id": "tv_0533",
+    "id": "tv_0538",
     "title": "Alto Mare (Stagioni 01-03)",
     "rawTitle": "Alto Mare (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -5863,7 +5918,7 @@
     "link": "https://t.me/c/4394716378/2/4990"
   },
   {
-    "id": "tv_0534",
+    "id": "tv_0539",
     "title": "Anima Gemella (Stagione 01-01)",
     "rawTitle": "Anima Gemella (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5874,7 +5929,7 @@
     "link": "https://t.me/c/4394716378/2/5900"
   },
   {
-    "id": "tv_0535",
+    "id": "tv_0540",
     "title": "Avvocato Di Difesa The Lincoln Lawyer (Stagioni 01-04)",
     "rawTitle": "Avvocato Di Difesa The Lincoln Lawyer (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -5885,7 +5940,7 @@
     "link": "https://t.me/c/4394716378/2/2155"
   },
   {
-    "id": "tv_0536",
+    "id": "tv_0541",
     "title": "Baby (Stagioni 01- 03)",
     "rawTitle": "Baby (Stagioni 01- 03)",
     "category": "THRILLER DRAMMATICO",
@@ -5896,7 +5951,7 @@
     "link": "https://t.me/c/4394716378/4/88"
   },
   {
-    "id": "tv_0537",
+    "id": "tv_0542",
     "title": "Bang Bang Baby (Stagione 01-01)",
     "rawTitle": "Bang Bang Baby (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5907,7 +5962,7 @@
     "link": "https://t.me/c/4394716378/4/1457"
   },
   {
-    "id": "tv_0538",
+    "id": "tv_0543",
     "title": "Barry (Stagioni 01-04)",
     "rawTitle": "Barry (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -5918,7 +5973,7 @@
     "link": "https://t.me/c/4394716378/4/1739"
   },
   {
-    "id": "tv_0539",
+    "id": "tv_0544",
     "title": "Beef Lo Scontro (Stagioni 01-02)",
     "rawTitle": "Beef Lo Scontro (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -5929,7 +5984,7 @@
     "link": "https://t.me/c/4394716378/4/3382"
   },
   {
-    "id": "tv_0540",
+    "id": "tv_0545",
     "title": "Benvenuti a Eden (Stagioni 01-02)",
     "rawTitle": "Benvenuti a Eden (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -5940,7 +5995,7 @@
     "link": "https://t.me/c/4394716378/4/5685"
   },
   {
-    "id": "tv_0541",
+    "id": "tv_0546",
     "title": "Better Than Us (Stagione 01-01)",
     "rawTitle": "Better Than Us (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5951,7 +6006,7 @@
     "link": "https://t.me/c/4394716378/4/5013"
   },
   {
-    "id": "tv_0542",
+    "id": "tv_0547",
     "title": "Big Little Lies (Stagioni 01-02)",
     "rawTitle": "Big Little Lies (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -5962,7 +6017,7 @@
     "link": "https://t.me/c/4394716378/4/2429"
   },
   {
-    "id": "tv_0543",
+    "id": "tv_0548",
     "title": "Biohacker (Stagioni 01-02)",
     "rawTitle": "Biohacker (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -5973,7 +6028,7 @@
     "link": "https://t.me/c/4394716378/4/4864"
   },
   {
-    "id": "tv_0544",
+    "id": "tv_0549",
     "title": "Blocco 181 (Stagioni 01-01)",
     "rawTitle": "Blocco 181 (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5984,7 +6039,7 @@
     "link": "https://t.me/c/4394716378/4/2256"
   },
   {
-    "id": "tv_0545",
+    "id": "tv_0550",
     "title": "Bodyguard (Stagione 01-01)",
     "rawTitle": "Bodyguard (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -5995,7 +6050,7 @@
     "link": "https://t.me/c/4394716378/4/2569"
   },
   {
-    "id": "tv_0546",
+    "id": "tv_0551",
     "title": "Broadchurch (Stagioni 01-03)",
     "rawTitle": "Broadchurch (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6006,7 +6061,7 @@
     "link": "https://t.me/c/4394716378/4/1649"
   },
   {
-    "id": "tv_0547",
+    "id": "tv_0552",
     "title": "Brothers & Sisters (Stagioni 01-05)",
     "rawTitle": "Brothers & Sisters (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6017,7 +6072,7 @@
     "link": "https://t.me/c/4394716378/4/5030"
   },
   {
-    "id": "tv_0548",
+    "id": "tv_0553",
     "title": "Cape Fear (Stagione 01-01)",
     "rawTitle": "Cape Fear (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6028,7 +6083,7 @@
     "link": "https://t.me/c/4394716378/6/6051"
   },
   {
-    "id": "tv_0549",
+    "id": "tv_0554",
     "title": "Che fine ha fatto Sara? (Stagioni 01-03)",
     "rawTitle": "Che fine ha fatto Sara? (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6039,7 +6094,7 @@
     "link": "https://t.me/c/4394716378/6/4710"
   },
   {
-    "id": "tv_0550",
+    "id": "tv_0555",
     "title": "Chiamami Ancora Amore (Stagione 01-01)",
     "rawTitle": "Chiamami Ancora Amore (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6050,7 +6105,7 @@
     "link": "https://t.me/c/4394716378/6/5244"
   },
   {
-    "id": "tv_0551",
+    "id": "tv_0556",
     "title": "Chiamatemi Anna (Stagioni 01-03)",
     "rawTitle": "Chiamatemi Anna (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6061,7 +6116,7 @@
     "link": "https://t.me/c/4394716378/6/1468"
   },
   {
-    "id": "tv_0552",
+    "id": "tv_0557",
     "title": "Chicago Med (Stagioni 01-11)",
     "rawTitle": "Chicago Med (Stagioni 01-11)",
     "category": "THRILLER DRAMMATICO",
@@ -6072,7 +6127,7 @@
     "link": "https://t.me/c/4394716378/6/274"
   },
   {
-    "id": "tv_0553",
+    "id": "tv_0558",
     "title": "Christian (Stagioni 01-02)",
     "rawTitle": "Christian (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6083,7 +6138,7 @@
     "link": "https://t.me/c/4394716378/6/2462"
   },
   {
-    "id": "tv_0554",
+    "id": "tv_0559",
     "title": "Cinque In Famiglia (Stagioni 01-06)",
     "rawTitle": "Cinque In Famiglia (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6094,7 +6149,7 @@
     "link": "https://t.me/c/4394716378/6/4408"
   },
   {
-    "id": "tv_0555",
+    "id": "tv_0560",
     "title": "Circeo (Stagione 01-01)",
     "rawTitle": "Circeo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6105,7 +6160,7 @@
     "link": "https://t.me/c/4394716378/6/5196"
   },
   {
-    "id": "tv_0556",
+    "id": "tv_0561",
     "title": "Cobra Kai (Stagioni 01-06)",
     "rawTitle": "Cobra Kai (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6116,7 +6171,7 @@
     "link": "https://t.me/c/4394716378/6/2354"
   },
   {
-    "id": "tv_0557",
+    "id": "tv_0562",
     "title": "Cuori (Stagioni 01-03)",
     "rawTitle": "Cuori (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6127,7 +6182,7 @@
     "link": "https://t.me/c/4394716378/6/5918"
   },
   {
-    "id": "tv_0558",
+    "id": "tv_0563",
     "title": "Dark (Stagioni 01-03)",
     "rawTitle": "Dark (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6138,7 +6193,7 @@
     "link": "https://t.me/c/4394716378/8/1496"
   },
   {
-    "id": "tv_0559",
+    "id": "tv_0564",
     "title": "Diavoli (Stagioni 01-02)",
     "rawTitle": "Diavoli (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6149,7 +6204,7 @@
     "link": "https://t.me/c/4394716378/8/1438"
   },
   {
-    "id": "tv_0560",
+    "id": "tv_0565",
     "title": "Doc Nelle Tue Mani (Stagioni 01-03)",
     "rawTitle": "Doc Nelle Tue Mani (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6160,7 +6215,7 @@
     "link": "https://t.me/c/4394716378/8/2842"
   },
   {
-    "id": "tv_0561",
+    "id": "tv_0566",
     "title": "Dr House Medical Division (Stagioni 01-08)",
     "rawTitle": "Dr House Medical Division (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6171,7 +6226,7 @@
     "link": "https://t.me/c/4394716378/8/3654"
   },
   {
-    "id": "tv_0562",
+    "id": "tv_0567",
     "title": "Elite (Stagioni 01-08)",
     "rawTitle": "Elite (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6182,7 +6237,7 @@
     "link": "https://t.me/c/4394716378/10/1674"
   },
   {
-    "id": "tv_0563",
+    "id": "tv_0568",
     "title": "ER Medici In Prima Linea (Stagioni 01-15)",
     "rawTitle": "ER Medici In Prima Linea (Stagioni 01-15)",
     "category": "THRILLER DRAMMATICO",
@@ -6193,7 +6248,7 @@
     "link": "https://t.me/c/4394716378/10/5353"
   },
   {
-    "id": "tv_0564",
+    "id": "tv_0569",
     "title": "Euphoria (Stagioni 01-03)",
     "rawTitle": "Euphoria (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6204,7 +6259,7 @@
     "link": "https://t.me/c/4394716378/10/2583"
   },
   {
-    "id": "tv_0565",
+    "id": "tv_0570",
     "title": "Everwood (Stagioni 01-04)",
     "rawTitle": "Everwood (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6215,7 +6270,7 @@
     "link": "https://t.me/c/4394716378/10/4114"
   },
   {
-    "id": "tv_0566",
+    "id": "tv_0571",
     "title": "Felicity (Stagioni 01-04)",
     "rawTitle": "Felicity (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6226,7 +6281,7 @@
     "link": "https://t.me/c/4394716378/12/2891"
   },
   {
-    "id": "tv_0567",
+    "id": "tv_0572",
     "title": "Friday Night Lights (Stagioni 01-05)",
     "rawTitle": "Friday Night Lights (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6237,7 +6292,7 @@
     "link": "https://t.me/c/4394716378/12/4204"
   },
   {
-    "id": "tv_0568",
+    "id": "tv_0573",
     "title": "Gangs of Milano Le Nuove Storie Del Blocco (Stagione 01-01)",
     "rawTitle": "Gangs of Milano Le Nuove Storie Del Blocco (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6248,7 +6303,7 @@
     "link": "https://t.me/c/4394716378/14/2420"
   },
   {
-    "id": "tv_0569",
+    "id": "tv_0574",
     "title": "Girl Taken (Stagione 01-01)",
     "rawTitle": "Girl Taken (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6259,7 +6314,7 @@
     "link": "https://t.me/c/4394716378/14/5999"
   },
   {
-    "id": "tv_0570",
+    "id": "tv_0575",
     "title": "Gli Orologi Del Diavolo (Stagione 01-01)",
     "rawTitle": "Gli Orologi Del Diavolo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6270,7 +6325,7 @@
     "link": "https://t.me/c/4394716378/14/5235"
   },
   {
-    "id": "tv_0571",
+    "id": "tv_0576",
     "title": "Good Trouble (Stagioni 01-05)",
     "rawTitle": "Good Trouble (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6281,7 +6336,7 @@
     "link": "https://t.me/c/4394716378/14/4025"
   },
   {
-    "id": "tv_0572",
+    "id": "tv_0577",
     "title": "Gossip Girl (Stagioni 01-06)",
     "rawTitle": "Gossip Girl (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6292,7 +6347,7 @@
     "link": "https://t.me/c/4394716378/14/2976"
   },
   {
-    "id": "tv_0573",
+    "id": "tv_0578",
     "title": "Half Man (Stagione 01-01)",
     "rawTitle": "Half Man (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6303,7 +6358,7 @@
     "link": "https://t.me/c/4394716378/16/4770"
   },
   {
-    "id": "tv_0574",
+    "id": "tv_0579",
     "title": "His e Hers (Stagione 01-01)",
     "rawTitle": "His e Hers (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6314,7 +6369,7 @@
     "link": "https://t.me/c/4394716378/16/5984"
   },
   {
-    "id": "tv_0575",
+    "id": "tv_0580",
     "title": "Homeland Caccia Alla Spia (Stagioni 01-08)",
     "rawTitle": "Homeland Caccia Alla Spia (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6325,7 +6380,7 @@
     "link": "https://t.me/c/4394716378/16/494"
   },
   {
-    "id": "tv_0576",
+    "id": "tv_0581",
     "title": "House of Cards (Stagioni 01-06)",
     "rawTitle": "House of Cards (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6336,7 +6391,7 @@
     "link": "https://t.me/c/4394716378/16/841"
   },
   {
-    "id": "tv_0577",
+    "id": "tv_0582",
     "title": "I Fantastici 5 (Stagione 01-01)",
     "rawTitle": "I Fantastici 5 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6347,7 +6402,7 @@
     "link": "https://t.me/c/4394716378/18/5979"
   },
   {
-    "id": "tv_0578",
+    "id": "tv_0583",
     "title": "I Soprano (Stagioni 01-06)",
     "rawTitle": "I Soprano (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6358,7 +6413,7 @@
     "link": "https://t.me/c/4394716378/18/3832"
   },
   {
-    "id": "tv_0579",
+    "id": "tv_0584",
     "title": "Il Molo Rosso (Stagioni 01-02)",
     "rawTitle": "Il Molo Rosso (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6369,7 +6424,7 @@
     "link": "https://t.me/c/4394716378/18/4693"
   },
   {
-    "id": "tv_0580",
+    "id": "tv_0585",
     "title": "Il Re (Stagioni 01-02)",
     "rawTitle": "Il Re (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6380,7 +6435,7 @@
     "link": "https://t.me/c/4394716378/18/2816"
   },
   {
-    "id": "tv_0581",
+    "id": "tv_0586",
     "title": "Industry (Stagioni 01-04)",
     "rawTitle": "Industry (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6391,7 +6446,7 @@
     "link": "https://t.me/c/4394716378/18/6093"
   },
   {
-    "id": "tv_0582",
+    "id": "tv_0587",
     "title": "Jack Ryan (Stagioni 01-04)",
     "rawTitle": "Jack Ryan (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6402,7 +6457,7 @@
     "link": "https://t.me/c/4394716378/2291/2292"
   },
   {
-    "id": "tv_0583",
+    "id": "tv_0588",
     "title": "Killing Eve (Stagioni 01-04)",
     "rawTitle": "Killing Eve (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6413,7 +6468,7 @@
     "link": "https://t.me/c/4394716378/48/1405"
   },
   {
-    "id": "tv_0584",
+    "id": "tv_0589",
     "title": "La Mafia Uccide Solo D'estate (Stagioni 01-02)",
     "rawTitle": "La Mafia Uccide Solo D'estate (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6424,7 +6479,7 @@
     "link": "https://t.me/c/4394716378/20/3620"
   },
   {
-    "id": "tv_0585",
+    "id": "tv_0590",
     "title": "La Sposa (Stagione 01-01)",
     "rawTitle": "La Sposa (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6435,7 +6490,7 @@
     "link": "https://t.me/c/4394716378/20/5192"
   },
   {
-    "id": "tv_0586",
+    "id": "tv_0591",
     "title": "La Voce Che Hai Dentro (Stagione 01-01)",
     "rawTitle": "La Voce Che Hai Dentro (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6446,7 +6501,7 @@
     "link": "https://t.me/c/4394716378/20/5968"
   },
   {
-    "id": "tv_0587",
+    "id": "tv_0592",
     "title": "L'Amica Geniale (Stagioni 01-04)",
     "rawTitle": "L'Amica Geniale (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6457,7 +6512,7 @@
     "link": "https://t.me/c/4394716378/20/53"
   },
   {
-    "id": "tv_0588",
+    "id": "tv_0593",
     "title": "Le Fate Ignoranti (Stagione 01-01)",
     "rawTitle": "Le Fate Ignoranti (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6468,7 +6523,7 @@
     "link": "https://t.me/c/4394716378/20/2274"
   },
   {
-    "id": "tv_0589",
+    "id": "tv_0594",
     "title": "Le Ragazze Del Centralino (Stagioni 01-05)",
     "rawTitle": "Le Ragazze Del Centralino (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6479,7 +6534,7 @@
     "link": "https://t.me/c/4394716378/20/4947"
   },
   {
-    "id": "tv_0590",
+    "id": "tv_0595",
     "title": "Le Regole Del Delitto Perfetto (Stagioni 01-06)",
     "rawTitle": "Le Regole Del Delitto Perfetto (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6490,7 +6545,7 @@
     "link": "https://t.me/c/4394716378/20/1314"
   },
   {
-    "id": "tv_0591",
+    "id": "tv_0596",
     "title": "Lea Un Nuovo Giorno (Stagioni 01-02)",
     "rawTitle": "Lea Un Nuovo Giorno (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6501,7 +6556,7 @@
     "link": "https://t.me/c/4394716378/20/5203"
   },
   {
-    "id": "tv_0592",
+    "id": "tv_0597",
     "title": "Liberi Sognatori (Stagione 01-01)",
     "rawTitle": "Liberi Sognatori (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6512,7 +6567,7 @@
     "link": "https://t.me/c/4394716378/20/5974"
   },
   {
-    "id": "tv_0593",
+    "id": "tv_0598",
     "title": "L'isola Di Pietro (Stagioni 01-03)",
     "rawTitle": "L'isola Di Pietro (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6523,7 +6578,7 @@
     "link": "https://t.me/c/4394716378/20/5872"
   },
   {
-    "id": "tv_0594",
+    "id": "tv_0599",
     "title": "L'Onore e il Rispetto (Stagioni 01-05)",
     "rawTitle": "L'Onore e il Rispetto (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6534,7 +6589,7 @@
     "link": "https://t.me/c/4394716378/20/4736"
   },
   {
-    "id": "tv_0595",
+    "id": "tv_0600",
     "title": "Luce Dei Tuoi Occhi (Stagione 01-02)",
     "rawTitle": "Luce Dei Tuoi Occhi (Stagione 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6545,7 +6600,7 @@
     "link": "https://t.me/c/4394716378/20/4912"
   },
   {
-    "id": "tv_0596",
+    "id": "tv_0601",
     "title": "Lucky (Stagioni 01-01)",
     "rawTitle": "Lucky (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6556,7 +6611,7 @@
     "link": "https://t.me/c/4394716378/20/6042"
   },
   {
-    "id": "tv_0597",
+    "id": "tv_0602",
     "title": "M. Il Figlio Del Secolo (Stagione 01-01)",
     "rawTitle": "M. Il Figlio Del Secolo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6567,7 +6622,7 @@
     "link": "https://t.me/c/4394716378/22/3645"
   },
   {
-    "id": "tv_0598",
+    "id": "tv_0603",
     "title": "Mad Men (Stagioni 01-07)",
     "rawTitle": "Mad Men (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -6578,7 +6633,7 @@
     "link": "https://t.me/c/4394716378/22/591"
   },
   {
-    "id": "tv_0599",
+    "id": "tv_0604",
     "title": "Manifest (Stagioni 01-04)",
     "rawTitle": "Manifest (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6589,7 +6644,7 @@
     "link": "https://t.me/c/4394716378/22/133"
   },
   {
-    "id": "tv_0600",
+    "id": "tv_0605",
     "title": "Maria Corleone (Stagioni 01-02)",
     "rawTitle": "Maria Corleone (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6600,7 +6655,7 @@
     "link": "https://t.me/c/4394716378/22/3588"
   },
   {
-    "id": "tv_0601",
+    "id": "tv_0606",
     "title": "Mindhunter (Stagioni 01-2)",
     "rawTitle": "Mindhunter (Stagioni 01-2)",
     "category": "THRILLER DRAMMATICO",
@@ -6611,7 +6666,7 @@
     "link": "https://t.me/c/4394716378/22/1523"
   },
   {
-    "id": "tv_0602",
+    "id": "tv_0607",
     "title": "Minerva La Scuola (Stagione 01-01)",
     "rawTitle": "Minerva La Scuola (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6622,7 +6677,7 @@
     "link": "https://t.me/c/4394716378/22/6142"
   },
   {
-    "id": "tv_0603",
+    "id": "tv_0608",
     "title": "Nip Tuck (Stagioni 01-06)",
     "rawTitle": "Nip Tuck (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6633,7 +6688,7 @@
     "link": "https://t.me/c/4394716378/24/5252"
   },
   {
-    "id": "tv_0604",
+    "id": "tv_0609",
     "title": "Noi (Stagione 01-01)",
     "rawTitle": "Noi (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6644,7 +6699,7 @@
     "link": "https://t.me/c/4394716378/24/5166"
   },
   {
-    "id": "tv_0605",
+    "id": "tv_0610",
     "title": "Occupied (Stagioni 01-02",
     "rawTitle": "Occupied (Stagioni 01-02",
     "category": "THRILLER DRAMMATICO",
@@ -6655,7 +6710,7 @@
     "link": "https://t.me/c/4394716378/26/6269"
   },
   {
-    "id": "tv_0606",
+    "id": "tv_0611",
     "title": "Omicidio a Easttown (Stagione 01-01)",
     "rawTitle": "Omicidio a Easttown (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6666,7 +6721,7 @@
     "link": "https://t.me/c/4394716378/26/2283"
   },
   {
-    "id": "tv_0607",
+    "id": "tv_0612",
     "title": "Oz (Stagioni 01-06)",
     "rawTitle": "Oz (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6677,7 +6732,7 @@
     "link": "https://t.me/c/4394716378/26/5702"
   },
   {
-    "id": "tv_0608",
+    "id": "tv_0613",
     "title": "Ozark (Stagioni 01-04)",
     "rawTitle": "Ozark (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6688,7 +6743,7 @@
     "link": "https://t.me/c/4394716378/26/1543"
   },
   {
-    "id": "tv_0609",
+    "id": "tv_0614",
     "title": "Parenthood (Stagioni 01-06)",
     "rawTitle": "Parenthood (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6699,7 +6754,7 @@
     "link": "https://t.me/c/4394716378/28/4281"
   },
   {
-    "id": "tv_0610",
+    "id": "tv_0615",
     "title": "Peaky Blinders (Stagioni 01-06)",
     "rawTitle": "Peaky Blinders (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6710,7 +6765,7 @@
     "link": "https://t.me/c/4394716378/28/237"
   },
   {
-    "id": "tv_0611",
+    "id": "tv_0616",
     "title": "Portobello (Stagione 01-01)",
     "rawTitle": "Portobello (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6721,7 +6776,7 @@
     "link": "https://t.me/c/4394716378/28/6026"
   },
   {
-    "id": "tv_0612",
+    "id": "tv_0617",
     "title": "Pretty Little Liars (Stagioni 01-07)",
     "rawTitle": "Pretty Little Liars (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -6732,7 +6787,7 @@
     "link": "https://t.me/c/4394716378/28/3191"
   },
   {
-    "id": "tv_0613",
+    "id": "tv_0618",
     "title": "Pretty Little Liars Original Sin (Stagioni 01-02)",
     "rawTitle": "Pretty Little Liars Original Sin (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6743,7 +6798,7 @@
     "link": "https://t.me/c/4394716378/28/3352"
   },
   {
-    "id": "tv_0614",
+    "id": "tv_0619",
     "title": "Pretty Little Liars The Perfectionists (Stagione 01-01)",
     "rawTitle": "Pretty Little Liars The Perfectionists (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6754,7 +6809,7 @@
     "link": "https://t.me/c/4394716378/28/3371"
   },
   {
-    "id": "tv_0615",
+    "id": "tv_0620",
     "title": "Prisma (Stagioni 01-01)",
     "rawTitle": "Prisma (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6765,7 +6820,7 @@
     "link": "https://t.me/c/4394716378/28/5140"
   },
   {
-    "id": "tv_0616",
+    "id": "tv_0621",
     "title": "Prodigal Son (Stagioni 01-02)",
     "rawTitle": "Prodigal Son (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6776,7 +6831,7 @@
     "link": "https://t.me/c/4394716378/28/6235"
   },
   {
-    "id": "tv_0617",
+    "id": "tv_0622",
     "title": "Revenge (Stagioni 01-04)",
     "rawTitle": "Revenge (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6787,7 +6842,7 @@
     "link": "https://t.me/c/4394716378/32/1964"
   },
   {
-    "id": "tv_0618",
+    "id": "tv_0623",
     "title": "Riverdale (Stagioni 01-07)",
     "rawTitle": "Riverdale (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -6798,7 +6853,7 @@
     "link": "https://t.me/c/4394716378/32/1176"
   },
   {
-    "id": "tv_0619",
+    "id": "tv_0624",
     "title": "Rosy Abate La Serie (Stagioni 01-2)",
     "rawTitle": "Rosy Abate La Serie (Stagioni 01-2)",
     "category": "THRILLER DRAMMATICO",
@@ -6809,7 +6864,7 @@
     "link": "https://t.me/c/4394716378/32/2245"
   },
   {
-    "id": "tv_0620",
+    "id": "tv_0625",
     "title": "Russian Doll (Stagioni 01-02)",
     "rawTitle": "Russian Doll (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6820,7 +6875,7 @@
     "link": "https://t.me/c/4394716378/32/2523"
   },
   {
-    "id": "tv_0621",
+    "id": "tv_0626",
     "title": "Scandal (Stagioni 01-07)",
     "rawTitle": "Scandal (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -6831,7 +6886,7 @@
     "link": "https://t.me/c/4394716378/34/1051"
   },
   {
-    "id": "tv_0622",
+    "id": "tv_0627",
     "title": "Scrubs Medici Ai Primi Ferri (Stagioni 01-10)",
     "rawTitle": "Scrubs Medici Ai Primi Ferri (Stagioni 01-10)",
     "category": "THRILLER DRAMMATICO",
@@ -6842,7 +6897,7 @@
     "link": "https://t.me/c/4394716378/34/1772"
   },
   {
-    "id": "tv_0623",
+    "id": "tv_0628",
     "title": "Sharp Objects (Stagione 01-01)",
     "rawTitle": "Sharp Objects (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6853,7 +6908,7 @@
     "link": "https://t.me/c/4394716378/34/2453"
   },
   {
-    "id": "tv_0624",
+    "id": "tv_0629",
     "title": "Siviglia 1992 (Stagione 01-01)",
     "rawTitle": "Siviglia 1992 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6864,7 +6919,7 @@
     "link": "https://t.me/c/4394716378/34/4907"
   },
   {
-    "id": "tv_0625",
+    "id": "tv_0630",
     "title": "Six Feet Under (Stagioni 01-05)",
     "rawTitle": "Six Feet Under (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6875,7 +6930,7 @@
     "link": "https://t.me/c/4394716378/34/4552"
   },
   {
-    "id": "tv_0626",
+    "id": "tv_0631",
     "title": "Sopravvissuti (Stagione 01-01)",
     "rawTitle": "Sopravvissuti (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6886,7 +6941,7 @@
     "link": "https://t.me/c/4394716378/34/5179"
   },
   {
-    "id": "tv_0627",
+    "id": "tv_0632",
     "title": "Squid Game (Stagioni 01-03)",
     "rawTitle": "Squid Game (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6897,7 +6952,7 @@
     "link": "https://t.me/c/4394716378/34/2323"
   },
   {
-    "id": "tv_0628",
+    "id": "tv_0633",
     "title": "Stalk (Stagioni 01-03)",
     "rawTitle": "Stalk (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6908,7 +6963,7 @@
     "link": "https://t.me/c/4394716378/34/6062"
   },
   {
-    "id": "tv_0629",
+    "id": "tv_0634",
     "title": "Storia Di Una Famiglia Perbene (Stagioni 01-02)",
     "rawTitle": "Storia Di Una Famiglia Perbene (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6919,7 +6974,7 @@
     "link": "https://t.me/c/4394716378/34/5891"
   },
   {
-    "id": "tv_0630",
+    "id": "tv_0635",
     "title": "Studio Battaglia (Stagioni 01-02)",
     "rawTitle": "Studio Battaglia (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6930,7 +6985,7 @@
     "link": "https://t.me/c/4394716378/34/5220"
   },
   {
-    "id": "tv_0631",
+    "id": "tv_0636",
     "title": "Succession (Stagioni 01-04)",
     "rawTitle": "Succession (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6941,7 +6996,7 @@
     "link": "https://t.me/c/4394716378/34/196"
   },
   {
-    "id": "tv_0632",
+    "id": "tv_0637",
     "title": "Suits (Stagioni 01-09)",
     "rawTitle": "Suits (Stagioni 01-09)",
     "category": "THRILLER DRAMMATICO",
@@ -6952,7 +7007,7 @@
     "link": "https://t.me/c/4394716378/34/915"
   },
   {
-    "id": "tv_0633",
+    "id": "tv_0638",
     "title": "Summertime (Stagioni 01-03)",
     "rawTitle": "Summertime (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6963,7 +7018,7 @@
     "link": "https://t.me/c/4394716378/34/108"
   },
   {
-    "id": "tv_0634",
+    "id": "tv_0639",
     "title": "Supersex (Stagione 01-01)",
     "rawTitle": "Supersex (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6974,7 +7029,7 @@
     "link": "https://t.me/c/4394716378/34/2346"
   },
   {
-    "id": "tv_0635",
+    "id": "tv_0640",
     "title": "Switched At Birth (Stagioni 01-04)",
     "rawTitle": "Switched At Birth (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6985,7 +7040,7 @@
     "link": "https://t.me/c/4394716378/34/3401"
   },
   {
-    "id": "tv_0636",
+    "id": "tv_0641",
     "title": "Terminal List (Stagione 01-01)",
     "rawTitle": "Terminal List (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6996,7 +7051,7 @@
     "link": "https://t.me/c/4394716378/36/2506"
   },
   {
-    "id": "tv_0637",
+    "id": "tv_0642",
     "title": "The Altruists (Stagione 01-01)",
     "rawTitle": "The Altruists (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7007,7 +7062,7 @@
     "link": "https://t.me/c/4394716378/36/6133"
   },
   {
-    "id": "tv_0638",
+    "id": "tv_0643",
     "title": "The Americans (Stagioni 01-06)",
     "rawTitle": "The Americans (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7018,7 +7073,7 @@
     "link": "https://t.me/c/4394716378/36/6159"
   },
   {
-    "id": "tv_0639",
+    "id": "tv_0644",
     "title": "The Fosters (Stagioni 01-05)",
     "rawTitle": "The Fosters (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7029,7 +7084,7 @@
     "link": "https://t.me/c/4394716378/36/3919"
   },
   {
-    "id": "tv_0640",
+    "id": "tv_0645",
     "title": "The Good Daughter (Stagione 01-01)",
     "rawTitle": "The Good Daughter (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7040,7 +7095,7 @@
     "link": "https://t.me/c/4394716378/36/6126"
   },
   {
-    "id": "tv_0641",
+    "id": "tv_0646",
     "title": "The Good Fight (Stagioni 01-06)",
     "rawTitle": "The Good Fight (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7051,7 +7106,7 @@
     "link": "https://t.me/c/4394716378/36/1588"
   },
   {
-    "id": "tv_0642",
+    "id": "tv_0647",
     "title": "The Good Wife (Stagioni 01-07)",
     "rawTitle": "The Good Wife (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7062,7 +7117,7 @@
     "link": "https://t.me/c/4394716378/36/684"
   },
   {
-    "id": "tv_0643",
+    "id": "tv_0648",
     "title": "The Night Agent (Stagioni 01-03)",
     "rawTitle": "The Night Agent (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7073,7 +7128,7 @@
     "link": "https://t.me/c/4394716378/36/2475"
   },
   {
-    "id": "tv_0644",
+    "id": "tv_0649",
     "title": "The Night Of (Stagione 01-01)",
     "rawTitle": "The Night Of (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7084,7 +7139,7 @@
     "link": "https://t.me/c/4394716378/36/2833"
   },
   {
-    "id": "tv_0645",
+    "id": "tv_0650",
     "title": "The OC (Stagioni 01-04)",
     "rawTitle": "The OC (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7095,7 +7150,7 @@
     "link": "https://t.me/c/4394716378/36/3098"
   },
   {
-    "id": "tv_0646",
+    "id": "tv_0651",
     "title": "The Terminal List Lupo Nero (Stagioni 01-01)",
     "rawTitle": "The Terminal List Lupo Nero (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7106,7 +7161,7 @@
     "link": "https://t.me/c/4394716378/36/2515"
   },
   {
-    "id": "tv_0647",
+    "id": "tv_0652",
     "title": "The Undoing (Stagioni 01-01)",
     "rawTitle": "The Undoing (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7117,7 +7172,7 @@
     "link": "https://t.me/c/4394716378/36/2576"
   },
   {
-    "id": "tv_0648",
+    "id": "tv_0653",
     "title": "Toy Boy (Stagioni 01-02)",
     "rawTitle": "Toy Boy (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7128,7 +7183,7 @@
     "link": "https://t.me/c/4394716378/36/4925"
   },
   {
-    "id": "tv_0649",
+    "id": "tv_0654",
     "title": "Trinity 2026 (Stagioni 01-01)",
     "rawTitle": "Trinity 2026 (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7139,7 +7194,7 @@
     "link": "https://t.me/c/4394716378/36/6151"
   },
   {
-    "id": "tv_0650",
+    "id": "tv_0655",
     "title": "Tulsa King (Stagioni 01-03)",
     "rawTitle": "Tulsa King (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7150,7 +7205,7 @@
     "link": "https://t.me/c/4394716378/36/2539"
   },
   {
-    "id": "tv_0651",
+    "id": "tv_0656",
     "title": "Twin Peaks (Stagioni 01-03)",
     "rawTitle": "Twin Peaks (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7161,7 +7216,7 @@
     "link": "https://t.me/c/4394716378/36/2196"
   },
   {
-    "id": "tv_0652",
+    "id": "tv_0657",
     "title": "Unbelievable (Stagione 01-01)",
     "rawTitle": "Unbelievable (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7172,7 +7227,7 @@
     "link": "https://t.me/c/4394716378/38/2444"
   },
   {
-    "id": "tv_0653",
+    "id": "tv_0658",
     "title": "Under Salt Marsh (Stagione 01-01)",
     "rawTitle": "Under Salt Marsh (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7183,7 +7238,7 @@
     "link": "https://t.me/c/4394716378/38/5991"
   },
   {
-    "id": "tv_0654",
+    "id": "tv_0659",
     "title": "Un'estate Fa (Stagione 01-01)",
     "rawTitle": "Un'estate Fa (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7194,7 +7249,7 @@
     "link": "https://t.me/c/4394716378/38/5157"
   },
   {
-    "id": "tv_0655",
+    "id": "tv_0660",
     "title": "Vanished (2026 Stagione 01-01)",
     "rawTitle": "Vanished (2026 Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7205,7 +7260,7 @@
     "link": "https://t.me/c/4394716378/40/6006"
   },
   {
-    "id": "tv_0656",
+    "id": "tv_0661",
     "title": "Vanished (Stagione 01-01)",
     "rawTitle": "Vanished (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7216,7 +7271,7 @@
     "link": "https://t.me/c/4394716378/40/6011"
   },
   {
-    "id": "tv_0657",
+    "id": "tv_0662",
     "title": "Velvet (Stagioni 01-04)",
     "rawTitle": "Velvet (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7227,7 +7282,7 @@
     "link": "https://t.me/c/4394716378/40/4786"
   },
   {
-    "id": "tv_0658",
+    "id": "tv_0663",
     "title": "Velvet Collection (Stagioni 01-02)",
     "rawTitle": "Velvet Collection (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7238,7 +7293,7 @@
     "link": "https://t.me/c/4394716378/40/4842"
   },
   {
-    "id": "tv_0659",
+    "id": "tv_0664",
     "title": "Vincenzo Malinconico Avvocato D'insuccesso (Stagioni 01-02)",
     "rawTitle": "Vincenzo Malinconico Avvocato D'insuccesso (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7249,7 +7304,7 @@
     "link": "https://t.me/c/4394716378/40/5905"
   },
   {
-    "id": "tv_0660",
+    "id": "tv_0665",
     "title": "Vis a Vis Il Prezzo Del Riscatto (Stagioni 01-04)",
     "rawTitle": "Vis a Vis Il Prezzo Del Riscatto (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7260,7 +7315,7 @@
     "link": "https://t.me/c/4394716378/40/4643"
   },
   {
-    "id": "tv_0661",
+    "id": "tv_0666",
     "title": "Vis a Vis L'Oasis (Stagione 01-01)",
     "rawTitle": "Vis a Vis L'Oasis (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7271,7 +7326,7 @@
     "link": "https://t.me/c/4394716378/40/4684"
   },
   {
-    "id": "tv_0662",
+    "id": "tv_0667",
     "title": "Vladimir (Stagione 01-01)",
     "rawTitle": "Vladimir (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7282,7 +7337,7 @@
     "link": "https://t.me/c/4394716378/40/6033"
   },
   {
-    "id": "tv_0663",
+    "id": "tv_0668",
     "title": "You (Stagioni 01-05)",
     "rawTitle": "You (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7293,7 +7348,7 @@
     "link": "https://t.me/c/4394716378/46/2104"
   },
   {
-    "id": "tv_0664",
+    "id": "tv_0669",
     "title": "Young Royals (Stagioni 01-03)",
     "rawTitle": "Young Royals (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7304,7 +7359,7 @@
     "link": "https://t.me/c/4394716378/46/6288"
   },
   {
-    "id": "tv_0665",
+    "id": "tv_0670",
     "title": "ZeroZeroZero (Stagione 01-01)",
     "rawTitle": "ZeroZeroZero (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7315,7 +7370,7 @@
     "link": "https://t.me/c/4394716378/42/5959"
   },
   {
-    "id": "tv_0666",
+    "id": "tv_0671",
     "title": "Veleno (Stagione 01-01)",
     "rawTitle": "Veleno (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7326,7 +7381,7 @@
     "link": "https://t.me/c/4394716378/40/6308"
   },
   {
-    "id": "tv_0667",
+    "id": "tv_0672",
     "title": "Uno Di Noi Sta Mentendo (Stagioni 01-02)",
     "rawTitle": "Uno Di Noi Sta Mentendo (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7337,7 +7392,7 @@
     "link": "https://t.me/c/4394716378/38/6314"
   },
   {
-    "id": "tv_0668",
+    "id": "tv_0673",
     "title": "Unwanted (Stagione 01-01)",
     "rawTitle": "Unwanted (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7348,7 +7403,7 @@
     "link": "https://t.me/c/4394716378/38/6331"
   },
   {
-    "id": "tv_0669",
+    "id": "tv_0674",
     "title": "The Veil (Stagione 01-01)",
     "rawTitle": "The Veil (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7359,7 +7414,7 @@
     "link": "https://t.me/c/4394716378/36/6340"
   },
   {
-    "id": "tv_0670",
+    "id": "tv_0675",
     "title": "The Perfect Couple (Stagione 01-01)",
     "rawTitle": "The Perfect Couple (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7370,7 +7425,7 @@
     "link": "https://t.me/c/4394716378/36/6347"
   },
   {
-    "id": "tv_0671",
+    "id": "tv_0676",
     "title": "The Family (Stagioni 01-02)",
     "rawTitle": "The Family (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7381,7 +7436,7 @@
     "link": "https://t.me/c/4394716378/36/6354"
   },
   {
-    "id": "tv_0672",
+    "id": "tv_0677",
     "title": "The Practice Professione Avvocati (Stagioni 01-08)",
     "rawTitle": "The Practice Professione Avvocati (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -7392,7 +7447,7 @@
     "link": "https://t.me/c/4394716378/36/6450"
   },
   {
-    "id": "tv_0673",
+    "id": "tv_0678",
     "title": "Nancy Drew (Stagioni 01-04)",
     "rawTitle": "Nancy Drew (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7403,7 +7458,7 @@
     "link": "https://t.me/c/4394716378/24/6619"
   },
   {
-    "id": "tv_0674",
+    "id": "tv_0679",
     "title": "Neve alle Azzore (Stagione 01-01)",
     "rawTitle": "Neve alle Azzore (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7414,7 +7469,7 @@
     "link": "https://t.me/c/4394716378/24/6682"
   },
   {
-    "id": "tv_0675",
+    "id": "tv_0680",
     "title": "Non Mentire (Stagione 01-01)",
     "rawTitle": "Non Mentire (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7425,7 +7480,7 @@
     "link": "https://t.me/c/4394716378/24/6690"
   },
   {
-    "id": "tv_0676",
+    "id": "tv_0681",
     "title": "Frammenti Di Lei (Stagione 01-01)",
     "rawTitle": "Frammenti Di Lei (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7436,7 +7491,7 @@
     "link": "https://t.me/c/4394716378/12/6697"
   },
   {
-    "id": "tv_0677",
+    "id": "tv_0682",
     "title": "Fascino Fatale (Stagioni 01-03)",
     "rawTitle": "Fascino Fatale (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7447,7 +7502,40 @@
     "link": "https://t.me/c/4394716378/12/6706"
   },
   {
-    "id": "tv_0678",
+    "id": "tv_0683",
+    "title": "Animal Kingdom (Stagioni 01-06)",
+    "rawTitle": "Animal Kingdom (Stagioni 01-06)",
+    "category": "THRILLER DRAMMATICO",
+    "sheet": "THRILLER DRAMMATICO",
+    "episodes": 75,
+    "seasons": "6 Stagioni",
+    "totalSeasons": 6,
+    "link": "https://t.me/c/4394716378/2/6742"
+  },
+  {
+    "id": "tv_0684",
+    "title": "Anime False (Stagione 01-01)",
+    "rawTitle": "Anime False (Stagione 01-01)",
+    "category": "THRILLER DRAMMATICO",
+    "sheet": "THRILLER DRAMMATICO",
+    "episodes": 7,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4394716378/2/6818"
+  },
+  {
+    "id": "tv_0685",
+    "title": "Anatomia Di Uno Scandalo (Stagione 01-01)",
+    "rawTitle": "Anatomia Di Uno Scandalo (Stagione 01-01)",
+    "category": "THRILLER DRAMMATICO",
+    "sheet": "THRILLER DRAMMATICO",
+    "episodes": 6,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4394716378/2/6826"
+  },
+  {
+    "id": "tv_0686",
     "title": "1883 (Stagione 01-10)",
     "rawTitle": "1883 (Stagione 01-10)",
     "category": "WESTERN",
@@ -7458,7 +7546,7 @@
     "link": "https://t.me/c/3876505532/50/123"
   },
   {
-    "id": "tv_0679",
+    "id": "tv_0687",
     "title": "1923 (Stagioni 01-02)",
     "rawTitle": "1923 (Stagioni 01-02)",
     "category": "WESTERN",
@@ -7469,7 +7557,7 @@
     "link": "https://t.me/c/3876505532/50/134"
   },
   {
-    "id": "tv_0680",
+    "id": "tv_0688",
     "title": "Deadwood (Stagioni 01-03)",
     "rawTitle": "Deadwood (Stagioni 01-03)",
     "category": "WESTERN",
@@ -7480,7 +7568,7 @@
     "link": "https://t.me/c/3876505532/8/161"
   },
   {
-    "id": "tv_0681",
+    "id": "tv_0689",
     "title": "Dutton Ranch (Stagione 01-01)",
     "rawTitle": "Dutton Ranch (Stagione 01-01)",
     "category": "WESTERN",
@@ -7491,7 +7579,7 @@
     "link": "https://t.me/c/3876505532/8/150"
   },
   {
-    "id": "tv_0682",
+    "id": "tv_0690",
     "title": "Justified (Stagioni 01-06)",
     "rawTitle": "Justified (Stagioni 01-06)",
     "category": "WESTERN",
@@ -7502,7 +7590,7 @@
     "link": "https://t.me/c/3876505532/241/242"
   },
   {
-    "id": "tv_0683",
+    "id": "tv_0691",
     "title": "Justified City Primeval (Stagioni 01-01)",
     "rawTitle": "Justified City Primeval (Stagioni 01-01)",
     "category": "WESTERN",
@@ -7513,7 +7601,7 @@
     "link": "https://t.me/c/3876505532/241/321"
   },
   {
-    "id": "tv_0684",
+    "id": "tv_0692",
     "title": "Marshals A Yellowstone Story (Stagioni 01-02)",
     "rawTitle": "Marshals A Yellowstone Story (Stagioni 01-02)",
     "category": "WESTERN",
@@ -7524,7 +7612,7 @@
     "link": "https://t.me/c/3876505532/46/106"
   },
   {
-    "id": "tv_0685",
+    "id": "tv_0693",
     "title": "Outer Range (Stagioni 01-02)",
     "rawTitle": "Outer Range (Stagioni 01-02)",
     "category": "WESTERN",
@@ -7535,7 +7623,7 @@
     "link": "https://t.me/c/3876505532/26/225"
   },
   {
-    "id": "tv_0686",
+    "id": "tv_0694",
     "title": "When Calls the Heart (Stagioni 01-06)",
     "rawTitle": "When Calls the Heart (Stagioni 01-06)",
     "category": "WESTERN",
@@ -7546,7 +7634,7 @@
     "link": "https://t.me/c/3876505532/198/330"
   },
   {
-    "id": "tv_0687",
+    "id": "tv_0695",
     "title": "Wynonna Earp (Stagioni 01-02)",
     "rawTitle": "Wynonna Earp (Stagioni 01-02)",
     "category": "WESTERN",
@@ -7557,7 +7645,7 @@
     "link": "https://t.me/c/3876505532/198/199"
   },
   {
-    "id": "tv_0688",
+    "id": "tv_0696",
     "title": "Yellowstone (Stagioni 01-05)",
     "rawTitle": "Yellowstone (Stagioni 01-05)",
     "category": "WESTERN",
