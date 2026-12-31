@@ -6304,6 +6304,28 @@
   },
   {
     "id": "tv_0574",
+    "title": "Caterina La Grande (Stagione 01-01)",
+    "rawTitle": "Caterina La Grande (Stagione 01-01)",
+    "category": "STORICO",
+    "sheet": "STORICO",
+    "episodes": 4,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4412894508/6/1755"
+  },
+  {
+    "id": "tv_0575",
+    "title": "The Great (Stagioni 01-03)",
+    "rawTitle": "The Great (Stagioni 01-03)",
+    "category": "STORICO",
+    "sheet": "STORICO",
+    "episodes": 30,
+    "seasons": "3 Stagioni",
+    "totalSeasons": 3,
+    "link": "https://t.me/c/4412894508/36/1760"
+  },
+  {
+    "id": "tv_0576",
     "title": "13 Reasons Why (Stagioni 01-04)",
     "rawTitle": "13 Reasons Why (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6314,7 +6336,7 @@
     "link": "https://t.me/c/4394716378/50/2054"
   },
   {
-    "id": "tv_0575",
+    "id": "tv_0577",
     "title": "1992 (Stagione 01-01)",
     "rawTitle": "1992 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6325,7 +6347,7 @@
     "link": "https://t.me/c/4394716378/50/4877"
   },
   {
-    "id": "tv_0576",
+    "id": "tv_0578",
     "title": "1993 (Stagione 01-01)",
     "rawTitle": "1993 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6336,7 +6358,7 @@
     "link": "https://t.me/c/4394716378/50/4888"
   },
   {
-    "id": "tv_0577",
+    "id": "tv_0579",
     "title": "1994 (Stagione 01-01)",
     "rawTitle": "1994 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6347,7 +6369,7 @@
     "link": "https://t.me/c/4394716378/50/4896"
   },
   {
-    "id": "tv_0578",
+    "id": "tv_0580",
     "title": "24 (Stagioni 01-08)",
     "rawTitle": "24 (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6358,7 +6380,7 @@
     "link": "https://t.me/c/4394716378/50/2611"
   },
   {
-    "id": "tv_0579",
+    "id": "tv_0581",
     "title": "Accused (Stagioni 01-02)",
     "rawTitle": "Accused (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6369,7 +6391,7 @@
     "link": "https://t.me/c/4394716378/2/6852"
   },
   {
-    "id": "tv_0580",
+    "id": "tv_0582",
     "title": "Adolescence (Stagione 01-01)",
     "rawTitle": "Adolescence (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6380,7 +6402,7 @@
     "link": "https://t.me/c/4394716378/2/6847"
   },
   {
-    "id": "tv_0581",
+    "id": "tv_0583",
     "title": "Affari Segreti Di Damigelle (Stagione 01-01)",
     "rawTitle": "Affari Segreti Di Damigelle (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6391,7 +6413,7 @@
     "link": "https://t.me/c/4394716378/2/6840"
   },
   {
-    "id": "tv_0582",
+    "id": "tv_0584",
     "title": "Alfredino Una Storia Italiana (Stagione 01-01)",
     "rawTitle": "Alfredino Una Storia Italiana (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6402,7 +6424,7 @@
     "link": "https://t.me/c/4394716378/2/6876"
   },
   {
-    "id": "tv_0583",
+    "id": "tv_0585",
     "title": "Ally McBeal (Stagioni 01-05)",
     "rawTitle": "Ally McBeal (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6413,7 +6435,7 @@
     "link": "https://t.me/c/4394716378/2/5759"
   },
   {
-    "id": "tv_0584",
+    "id": "tv_0586",
     "title": "Alto Mare (Stagioni 01-03)",
     "rawTitle": "Alto Mare (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6424,7 +6446,7 @@
     "link": "https://t.me/c/4394716378/2/4990"
   },
   {
-    "id": "tv_0585",
+    "id": "tv_0587",
     "title": "Anatomia Di Uno Scandalo (Stagione 01-01)",
     "rawTitle": "Anatomia Di Uno Scandalo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6435,7 +6457,7 @@
     "link": "https://t.me/c/4394716378/2/6826"
   },
   {
-    "id": "tv_0586",
+    "id": "tv_0588",
     "title": "Anima Gemella (Stagione 01-01)",
     "rawTitle": "Anima Gemella (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6446,7 +6468,7 @@
     "link": "https://t.me/c/4394716378/2/5900"
   },
   {
-    "id": "tv_0587",
+    "id": "tv_0589",
     "title": "Animal Kingdom (Stagioni 01-06)",
     "rawTitle": "Animal Kingdom (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6457,7 +6479,7 @@
     "link": "https://t.me/c/4394716378/2/6742"
   },
   {
-    "id": "tv_0588",
+    "id": "tv_0590",
     "title": "Anime False (Stagione 01-01)",
     "rawTitle": "Anime False (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6468,7 +6490,7 @@
     "link": "https://t.me/c/4394716378/2/6818"
   },
   {
-    "id": "tv_0589",
+    "id": "tv_0591",
     "title": "Annika Crime Reporter (Stagione 01-06)",
     "rawTitle": "Annika Crime Reporter (Stagione 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6479,7 +6501,7 @@
     "link": "https://t.me/c/4394716378/2/6833"
   },
   {
-    "id": "tv_0590",
+    "id": "tv_0592",
     "title": "Avvocato Di Difesa The Lincoln Lawyer (Stagioni 01-04)",
     "rawTitle": "Avvocato Di Difesa The Lincoln Lawyer (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6490,7 +6512,7 @@
     "link": "https://t.me/c/4394716378/2/2155"
   },
   {
-    "id": "tv_0591",
+    "id": "tv_0593",
     "title": "Baby (Stagioni 01- 03)",
     "rawTitle": "Baby (Stagioni 01- 03)",
     "category": "THRILLER DRAMMATICO",
@@ -6501,7 +6523,7 @@
     "link": "https://t.me/c/4394716378/4/88"
   },
   {
-    "id": "tv_0592",
+    "id": "tv_0594",
     "title": "Bang Bang Baby (Stagione 01-01)",
     "rawTitle": "Bang Bang Baby (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6512,7 +6534,7 @@
     "link": "https://t.me/c/4394716378/4/1457"
   },
   {
-    "id": "tv_0593",
+    "id": "tv_0595",
     "title": "Barry (Stagioni 01-04)",
     "rawTitle": "Barry (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6523,7 +6545,7 @@
     "link": "https://t.me/c/4394716378/4/1739"
   },
   {
-    "id": "tv_0594",
+    "id": "tv_0596",
     "title": "Beef Lo Scontro (Stagioni 01-02)",
     "rawTitle": "Beef Lo Scontro (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6534,7 +6556,7 @@
     "link": "https://t.me/c/4394716378/4/3382"
   },
   {
-    "id": "tv_0595",
+    "id": "tv_0597",
     "title": "Benvenuti a Eden (Stagioni 01-02)",
     "rawTitle": "Benvenuti a Eden (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6545,7 +6567,7 @@
     "link": "https://t.me/c/4394716378/4/5685"
   },
   {
-    "id": "tv_0596",
+    "id": "tv_0598",
     "title": "Better Than Us (Stagione 01-01)",
     "rawTitle": "Better Than Us (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6556,7 +6578,7 @@
     "link": "https://t.me/c/4394716378/4/5013"
   },
   {
-    "id": "tv_0597",
+    "id": "tv_0599",
     "title": "Big Little Lies (Stagioni 01-02)",
     "rawTitle": "Big Little Lies (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6567,7 +6589,7 @@
     "link": "https://t.me/c/4394716378/4/2429"
   },
   {
-    "id": "tv_0598",
+    "id": "tv_0600",
     "title": "Biohackers (Stagioni 01-02)",
     "rawTitle": "Biohackers (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6578,7 +6600,7 @@
     "link": "https://t.me/c/4394716378/4/4864"
   },
   {
-    "id": "tv_0599",
+    "id": "tv_0601",
     "title": "Blocco 181 (Stagioni 01-01)",
     "rawTitle": "Blocco 181 (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6589,7 +6611,7 @@
     "link": "https://t.me/c/4394716378/4/2256"
   },
   {
-    "id": "tv_0600",
+    "id": "tv_0602",
     "title": "Blood e Water (Stagioni 01-04)",
     "rawTitle": "Blood e Water (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6600,7 +6622,7 @@
     "link": "https://t.me/c/4394716378/4/6881"
   },
   {
-    "id": "tv_0601",
+    "id": "tv_0603",
     "title": "Bodies (Stagione 01-01)",
     "rawTitle": "Bodies (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6611,7 +6633,7 @@
     "link": "https://t.me/c/4394716378/4/6907"
   },
   {
-    "id": "tv_0602",
+    "id": "tv_0604",
     "title": "Bodyguard (Stagione 01-01)",
     "rawTitle": "Bodyguard (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6622,7 +6644,7 @@
     "link": "https://t.me/c/4394716378/4/2569"
   },
   {
-    "id": "tv_0603",
+    "id": "tv_0605",
     "title": "Broadchurch (Stagioni 01-03)",
     "rawTitle": "Broadchurch (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6633,7 +6655,7 @@
     "link": "https://t.me/c/4394716378/4/1649"
   },
   {
-    "id": "tv_0604",
+    "id": "tv_0606",
     "title": "Brothers & Sisters (Stagioni 01-05)",
     "rawTitle": "Brothers & Sisters (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6644,7 +6666,7 @@
     "link": "https://t.me/c/4394716378/4/5030"
   },
   {
-    "id": "tv_0605",
+    "id": "tv_0607",
     "title": "Bull (Stagioni 01-06)",
     "rawTitle": "Bull (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6655,7 +6677,7 @@
     "link": "https://t.me/c/4394716378/4/6916"
   },
   {
-    "id": "tv_0606",
+    "id": "tv_0608",
     "title": "Cape Fear (Stagione 01-01)",
     "rawTitle": "Cape Fear (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6666,7 +6688,7 @@
     "link": "https://t.me/c/4394716378/6/6051"
   },
   {
-    "id": "tv_0607",
+    "id": "tv_0609",
     "title": "Che fine ha fatto Sara? (Stagioni 01-03)",
     "rawTitle": "Che fine ha fatto Sara? (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6677,7 +6699,7 @@
     "link": "https://t.me/c/4394716378/6/4710"
   },
   {
-    "id": "tv_0608",
+    "id": "tv_0610",
     "title": "Chiamami Ancora Amore (Stagione 01-01)",
     "rawTitle": "Chiamami Ancora Amore (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6688,7 +6710,7 @@
     "link": "https://t.me/c/4394716378/6/5244"
   },
   {
-    "id": "tv_0609",
+    "id": "tv_0611",
     "title": "Chiamatemi Anna (Stagioni 01-03)",
     "rawTitle": "Chiamatemi Anna (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6699,7 +6721,7 @@
     "link": "https://t.me/c/4394716378/6/1468"
   },
   {
-    "id": "tv_0610",
+    "id": "tv_0612",
     "title": "Chicago Med (Stagioni 01-11)",
     "rawTitle": "Chicago Med (Stagioni 01-11)",
     "category": "THRILLER DRAMMATICO",
@@ -6710,7 +6732,7 @@
     "link": "https://t.me/c/4394716378/6/274"
   },
   {
-    "id": "tv_0611",
+    "id": "tv_0613",
     "title": "Christian (Stagioni 01-02)",
     "rawTitle": "Christian (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6721,7 +6743,7 @@
     "link": "https://t.me/c/4394716378/6/2462"
   },
   {
-    "id": "tv_0612",
+    "id": "tv_0614",
     "title": "Cinque In Famiglia (Stagioni 01-06)",
     "rawTitle": "Cinque In Famiglia (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6732,7 +6754,7 @@
     "link": "https://t.me/c/4394716378/6/4408"
   },
   {
-    "id": "tv_0613",
+    "id": "tv_0615",
     "title": "Circeo (Stagione 01-01)",
     "rawTitle": "Circeo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6743,7 +6765,7 @@
     "link": "https://t.me/c/4394716378/6/5196"
   },
   {
-    "id": "tv_0614",
+    "id": "tv_0616",
     "title": "Cobra Kai (Stagioni 01-06)",
     "rawTitle": "Cobra Kai (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6754,7 +6776,7 @@
     "link": "https://t.me/c/4394716378/6/2354"
   },
   {
-    "id": "tv_0615",
+    "id": "tv_0617",
     "title": "Cuori (Stagioni 01-03)",
     "rawTitle": "Cuori (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6765,7 +6787,7 @@
     "link": "https://t.me/c/4394716378/6/5918"
   },
   {
-    "id": "tv_0616",
+    "id": "tv_0618",
     "title": "Dark (Stagioni 01-03)",
     "rawTitle": "Dark (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6776,7 +6798,7 @@
     "link": "https://t.me/c/4394716378/8/1496"
   },
   {
-    "id": "tv_0617",
+    "id": "tv_0619",
     "title": "Diavoli (Stagioni 01-02)",
     "rawTitle": "Diavoli (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -6787,7 +6809,7 @@
     "link": "https://t.me/c/4394716378/8/1438"
   },
   {
-    "id": "tv_0618",
+    "id": "tv_0620",
     "title": "Doc Nelle Tue Mani (Stagioni 01-03)",
     "rawTitle": "Doc Nelle Tue Mani (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6798,7 +6820,7 @@
     "link": "https://t.me/c/4394716378/8/2842"
   },
   {
-    "id": "tv_0619",
+    "id": "tv_0621",
     "title": "Dr House Medical Division (Stagioni 01-08)",
     "rawTitle": "Dr House Medical Division (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6809,7 +6831,7 @@
     "link": "https://t.me/c/4394716378/8/3654"
   },
   {
-    "id": "tv_0620",
+    "id": "tv_0622",
     "title": "Elite (Stagioni 01-08)",
     "rawTitle": "Elite (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6820,7 +6842,7 @@
     "link": "https://t.me/c/4394716378/10/1674"
   },
   {
-    "id": "tv_0621",
+    "id": "tv_0623",
     "title": "ER Medici In Prima Linea (Stagioni 01-15)",
     "rawTitle": "ER Medici In Prima Linea (Stagioni 01-15)",
     "category": "THRILLER DRAMMATICO",
@@ -6831,7 +6853,7 @@
     "link": "https://t.me/c/4394716378/10/5353"
   },
   {
-    "id": "tv_0622",
+    "id": "tv_0624",
     "title": "Euphoria (Stagioni 01-03)",
     "rawTitle": "Euphoria (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6842,7 +6864,7 @@
     "link": "https://t.me/c/4394716378/10/2583"
   },
   {
-    "id": "tv_0623",
+    "id": "tv_0625",
     "title": "Everwood (Stagioni 01-04)",
     "rawTitle": "Everwood (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6853,7 +6875,7 @@
     "link": "https://t.me/c/4394716378/10/4114"
   },
   {
-    "id": "tv_0624",
+    "id": "tv_0626",
     "title": "Fascino Fatale (Stagioni 01-03)",
     "rawTitle": "Fascino Fatale (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -6864,7 +6886,7 @@
     "link": "https://t.me/c/4394716378/12/6706"
   },
   {
-    "id": "tv_0625",
+    "id": "tv_0627",
     "title": "Felicity (Stagioni 01-04)",
     "rawTitle": "Felicity (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -6875,7 +6897,7 @@
     "link": "https://t.me/c/4394716378/12/2891"
   },
   {
-    "id": "tv_0626",
+    "id": "tv_0628",
     "title": "Frammenti Di Lei (Stagione 01-01)",
     "rawTitle": "Frammenti Di Lei (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6886,7 +6908,7 @@
     "link": "https://t.me/c/4394716378/12/6697"
   },
   {
-    "id": "tv_0627",
+    "id": "tv_0629",
     "title": "Friday Night Lights (Stagioni 01-05)",
     "rawTitle": "Friday Night Lights (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6897,7 +6919,7 @@
     "link": "https://t.me/c/4394716378/12/4204"
   },
   {
-    "id": "tv_0628",
+    "id": "tv_0630",
     "title": "Gangs of Milano Le Nuove Storie Del Blocco (Stagione 01-01)",
     "rawTitle": "Gangs of Milano Le Nuove Storie Del Blocco (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6908,7 +6930,7 @@
     "link": "https://t.me/c/4394716378/14/2420"
   },
   {
-    "id": "tv_0629",
+    "id": "tv_0631",
     "title": "Girl Taken (Stagione 01-01)",
     "rawTitle": "Girl Taken (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6919,7 +6941,7 @@
     "link": "https://t.me/c/4394716378/14/5999"
   },
   {
-    "id": "tv_0630",
+    "id": "tv_0632",
     "title": "Gli Orologi Del Diavolo (Stagione 01-01)",
     "rawTitle": "Gli Orologi Del Diavolo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6930,7 +6952,7 @@
     "link": "https://t.me/c/4394716378/14/5235"
   },
   {
-    "id": "tv_0631",
+    "id": "tv_0633",
     "title": "Good Trouble (Stagioni 01-05)",
     "rawTitle": "Good Trouble (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -6941,7 +6963,7 @@
     "link": "https://t.me/c/4394716378/14/4025"
   },
   {
-    "id": "tv_0632",
+    "id": "tv_0634",
     "title": "Gossip Girl (Stagioni 01-06)",
     "rawTitle": "Gossip Girl (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6952,7 +6974,7 @@
     "link": "https://t.me/c/4394716378/14/2976"
   },
   {
-    "id": "tv_0633",
+    "id": "tv_0635",
     "title": "Half Man (Stagione 01-01)",
     "rawTitle": "Half Man (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6963,7 +6985,7 @@
     "link": "https://t.me/c/4394716378/16/4770"
   },
   {
-    "id": "tv_0634",
+    "id": "tv_0636",
     "title": "His e Hers (Stagione 01-01)",
     "rawTitle": "His e Hers (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -6974,7 +6996,7 @@
     "link": "https://t.me/c/4394716378/16/5984"
   },
   {
-    "id": "tv_0635",
+    "id": "tv_0637",
     "title": "Homeland Caccia Alla Spia (Stagioni 01-08)",
     "rawTitle": "Homeland Caccia Alla Spia (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -6985,7 +7007,7 @@
     "link": "https://t.me/c/4394716378/16/494"
   },
   {
-    "id": "tv_0636",
+    "id": "tv_0638",
     "title": "House of Cards (Stagioni 01-06)",
     "rawTitle": "House of Cards (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -6996,7 +7018,7 @@
     "link": "https://t.me/c/4394716378/16/841"
   },
   {
-    "id": "tv_0637",
+    "id": "tv_0639",
     "title": "I Fantastici 5 (Stagione 01-01)",
     "rawTitle": "I Fantastici 5 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7007,7 +7029,7 @@
     "link": "https://t.me/c/4394716378/18/5979"
   },
   {
-    "id": "tv_0638",
+    "id": "tv_0640",
     "title": "I Soprano (Stagioni 01-06)",
     "rawTitle": "I Soprano (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7018,7 +7040,7 @@
     "link": "https://t.me/c/4394716378/18/3832"
   },
   {
-    "id": "tv_0639",
+    "id": "tv_0641",
     "title": "Il Molo Rosso (Stagioni 01-02)",
     "rawTitle": "Il Molo Rosso (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7029,7 +7051,7 @@
     "link": "https://t.me/c/4394716378/18/4693"
   },
   {
-    "id": "tv_0640",
+    "id": "tv_0642",
     "title": "Il Re (Stagioni 01-02)",
     "rawTitle": "Il Re (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7040,7 +7062,7 @@
     "link": "https://t.me/c/4394716378/18/2816"
   },
   {
-    "id": "tv_0641",
+    "id": "tv_0643",
     "title": "Industry (Stagioni 01-04)",
     "rawTitle": "Industry (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7051,7 +7073,7 @@
     "link": "https://t.me/c/4394716378/18/6093"
   },
   {
-    "id": "tv_0642",
+    "id": "tv_0644",
     "title": "Jack Ryan (Stagioni 01-04)",
     "rawTitle": "Jack Ryan (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7062,7 +7084,7 @@
     "link": "https://t.me/c/4394716378/2291/2292"
   },
   {
-    "id": "tv_0643",
+    "id": "tv_0645",
     "title": "Killing Eve (Stagioni 01-04)",
     "rawTitle": "Killing Eve (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7073,7 +7095,7 @@
     "link": "https://t.me/c/4394716378/48/1405"
   },
   {
-    "id": "tv_0644",
+    "id": "tv_0646",
     "title": "La Mafia Uccide Solo D'estate (Stagioni 01-02)",
     "rawTitle": "La Mafia Uccide Solo D'estate (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7084,7 +7106,7 @@
     "link": "https://t.me/c/4394716378/20/3620"
   },
   {
-    "id": "tv_0645",
+    "id": "tv_0647",
     "title": "La Sposa (Stagione 01-01)",
     "rawTitle": "La Sposa (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7095,7 +7117,7 @@
     "link": "https://t.me/c/4394716378/20/5192"
   },
   {
-    "id": "tv_0646",
+    "id": "tv_0648",
     "title": "La Voce Che Hai Dentro (Stagione 01-01)",
     "rawTitle": "La Voce Che Hai Dentro (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7106,7 +7128,7 @@
     "link": "https://t.me/c/4394716378/20/5968"
   },
   {
-    "id": "tv_0647",
+    "id": "tv_0649",
     "title": "L'Amica Geniale (Stagioni 01-04)",
     "rawTitle": "L'Amica Geniale (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7117,7 +7139,7 @@
     "link": "https://t.me/c/4394716378/20/53"
   },
   {
-    "id": "tv_0648",
+    "id": "tv_0650",
     "title": "Le Fate Ignoranti (Stagione 01-01)",
     "rawTitle": "Le Fate Ignoranti (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7128,7 +7150,7 @@
     "link": "https://t.me/c/4394716378/20/2274"
   },
   {
-    "id": "tv_0649",
+    "id": "tv_0651",
     "title": "Le Ragazze Del Centralino (Stagioni 01-05)",
     "rawTitle": "Le Ragazze Del Centralino (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7139,7 +7161,7 @@
     "link": "https://t.me/c/4394716378/20/4947"
   },
   {
-    "id": "tv_0650",
+    "id": "tv_0652",
     "title": "Le Regole Del Delitto Perfetto (Stagioni 01-06)",
     "rawTitle": "Le Regole Del Delitto Perfetto (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7150,7 +7172,7 @@
     "link": "https://t.me/c/4394716378/20/1314"
   },
   {
-    "id": "tv_0651",
+    "id": "tv_0653",
     "title": "Lea Un Nuovo Giorno (Stagioni 01-02)",
     "rawTitle": "Lea Un Nuovo Giorno (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7161,7 +7183,7 @@
     "link": "https://t.me/c/4394716378/20/5203"
   },
   {
-    "id": "tv_0652",
+    "id": "tv_0654",
     "title": "Liberi Sognatori (Stagione 01-01)",
     "rawTitle": "Liberi Sognatori (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7172,7 +7194,7 @@
     "link": "https://t.me/c/4394716378/20/5974"
   },
   {
-    "id": "tv_0653",
+    "id": "tv_0655",
     "title": "L'isola Di Pietro (Stagioni 01-03)",
     "rawTitle": "L'isola Di Pietro (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7183,7 +7205,7 @@
     "link": "https://t.me/c/4394716378/20/5872"
   },
   {
-    "id": "tv_0654",
+    "id": "tv_0656",
     "title": "L'Onore e il Rispetto (Stagioni 01-05)",
     "rawTitle": "L'Onore e il Rispetto (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7194,7 +7216,7 @@
     "link": "https://t.me/c/4394716378/20/4736"
   },
   {
-    "id": "tv_0655",
+    "id": "tv_0657",
     "title": "Luce Dei Tuoi Occhi (Stagione 01-02)",
     "rawTitle": "Luce Dei Tuoi Occhi (Stagione 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7205,7 +7227,7 @@
     "link": "https://t.me/c/4394716378/20/4912"
   },
   {
-    "id": "tv_0656",
+    "id": "tv_0658",
     "title": "Lucky (Stagioni 01-01)",
     "rawTitle": "Lucky (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7216,7 +7238,7 @@
     "link": "https://t.me/c/4394716378/20/6042"
   },
   {
-    "id": "tv_0657",
+    "id": "tv_0659",
     "title": "M. Il Figlio Del Secolo (Stagione 01-01)",
     "rawTitle": "M. Il Figlio Del Secolo (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7227,7 +7249,7 @@
     "link": "https://t.me/c/4394716378/22/3645"
   },
   {
-    "id": "tv_0658",
+    "id": "tv_0660",
     "title": "Mad Men (Stagioni 01-07)",
     "rawTitle": "Mad Men (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7238,7 +7260,7 @@
     "link": "https://t.me/c/4394716378/22/591"
   },
   {
-    "id": "tv_0659",
+    "id": "tv_0661",
     "title": "Manifest (Stagioni 01-04)",
     "rawTitle": "Manifest (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7249,7 +7271,7 @@
     "link": "https://t.me/c/4394716378/22/133"
   },
   {
-    "id": "tv_0660",
+    "id": "tv_0662",
     "title": "Maria Corleone (Stagioni 01-02)",
     "rawTitle": "Maria Corleone (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7260,7 +7282,7 @@
     "link": "https://t.me/c/4394716378/22/3588"
   },
   {
-    "id": "tv_0661",
+    "id": "tv_0663",
     "title": "Mindhunter (Stagioni 01-2)",
     "rawTitle": "Mindhunter (Stagioni 01-2)",
     "category": "THRILLER DRAMMATICO",
@@ -7271,7 +7293,7 @@
     "link": "https://t.me/c/4394716378/22/1523"
   },
   {
-    "id": "tv_0662",
+    "id": "tv_0664",
     "title": "Minerva La Scuola (Stagione 01-01)",
     "rawTitle": "Minerva La Scuola (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7282,7 +7304,7 @@
     "link": "https://t.me/c/4394716378/22/6142"
   },
   {
-    "id": "tv_0663",
+    "id": "tv_0665",
     "title": "Nancy Drew (Stagioni 01-04)",
     "rawTitle": "Nancy Drew (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7293,7 +7315,7 @@
     "link": "https://t.me/c/4394716378/24/6619"
   },
   {
-    "id": "tv_0664",
+    "id": "tv_0666",
     "title": "Neve alle Azzore (Stagione 01-01)",
     "rawTitle": "Neve alle Azzore (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7304,7 +7326,7 @@
     "link": "https://t.me/c/4394716378/24/6682"
   },
   {
-    "id": "tv_0665",
+    "id": "tv_0667",
     "title": "Nip Tuck (Stagioni 01-06)",
     "rawTitle": "Nip Tuck (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7315,7 +7337,7 @@
     "link": "https://t.me/c/4394716378/24/5252"
   },
   {
-    "id": "tv_0666",
+    "id": "tv_0668",
     "title": "Noi (Stagione 01-01)",
     "rawTitle": "Noi (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7326,7 +7348,7 @@
     "link": "https://t.me/c/4394716378/24/5166"
   },
   {
-    "id": "tv_0667",
+    "id": "tv_0669",
     "title": "Non Mentire (Stagione 01-01)",
     "rawTitle": "Non Mentire (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7337,7 +7359,7 @@
     "link": "https://t.me/c/4394716378/24/6690"
   },
   {
-    "id": "tv_0668",
+    "id": "tv_0670",
     "title": "Occupied (Stagioni 01-02",
     "rawTitle": "Occupied (Stagioni 01-02",
     "category": "THRILLER DRAMMATICO",
@@ -7348,7 +7370,7 @@
     "link": "https://t.me/c/4394716378/26/6269"
   },
   {
-    "id": "tv_0669",
+    "id": "tv_0671",
     "title": "Omicidio a Easttown (Stagione 01-01)",
     "rawTitle": "Omicidio a Easttown (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7359,7 +7381,7 @@
     "link": "https://t.me/c/4394716378/26/2283"
   },
   {
-    "id": "tv_0670",
+    "id": "tv_0672",
     "title": "Oz (Stagioni 01-06)",
     "rawTitle": "Oz (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7370,7 +7392,7 @@
     "link": "https://t.me/c/4394716378/26/5702"
   },
   {
-    "id": "tv_0671",
+    "id": "tv_0673",
     "title": "Ozark (Stagioni 01-04)",
     "rawTitle": "Ozark (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7381,7 +7403,7 @@
     "link": "https://t.me/c/4394716378/26/1543"
   },
   {
-    "id": "tv_0672",
+    "id": "tv_0674",
     "title": "Parenthood (Stagioni 01-06)",
     "rawTitle": "Parenthood (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7392,7 +7414,7 @@
     "link": "https://t.me/c/4394716378/28/4281"
   },
   {
-    "id": "tv_0673",
+    "id": "tv_0675",
     "title": "Peaky Blinders (Stagioni 01-06)",
     "rawTitle": "Peaky Blinders (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7403,7 +7425,7 @@
     "link": "https://t.me/c/4394716378/28/237"
   },
   {
-    "id": "tv_0674",
+    "id": "tv_0676",
     "title": "Portobello (Stagione 01-01)",
     "rawTitle": "Portobello (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7414,7 +7436,7 @@
     "link": "https://t.me/c/4394716378/28/6026"
   },
   {
-    "id": "tv_0675",
+    "id": "tv_0677",
     "title": "Pretty Little Liars (Stagioni 01-07)",
     "rawTitle": "Pretty Little Liars (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7425,7 +7447,7 @@
     "link": "https://t.me/c/4394716378/28/3191"
   },
   {
-    "id": "tv_0676",
+    "id": "tv_0678",
     "title": "Pretty Little Liars Original Sin (Stagioni 01-02)",
     "rawTitle": "Pretty Little Liars Original Sin (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7436,7 +7458,7 @@
     "link": "https://t.me/c/4394716378/28/3352"
   },
   {
-    "id": "tv_0677",
+    "id": "tv_0679",
     "title": "Pretty Little Liars The Perfectionists (Stagione 01-01)",
     "rawTitle": "Pretty Little Liars The Perfectionists (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7447,7 +7469,7 @@
     "link": "https://t.me/c/4394716378/28/3371"
   },
   {
-    "id": "tv_0678",
+    "id": "tv_0680",
     "title": "Prisma (Stagioni 01-01)",
     "rawTitle": "Prisma (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7458,7 +7480,7 @@
     "link": "https://t.me/c/4394716378/28/5140"
   },
   {
-    "id": "tv_0679",
+    "id": "tv_0681",
     "title": "Prodigal Son (Stagioni 01-02)",
     "rawTitle": "Prodigal Son (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7469,7 +7491,7 @@
     "link": "https://t.me/c/4394716378/28/6235"
   },
   {
-    "id": "tv_0680",
+    "id": "tv_0682",
     "title": "Revenge (Stagioni 01-04)",
     "rawTitle": "Revenge (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7480,7 +7502,7 @@
     "link": "https://t.me/c/4394716378/32/1964"
   },
   {
-    "id": "tv_0681",
+    "id": "tv_0683",
     "title": "Riverdale (Stagioni 01-07)",
     "rawTitle": "Riverdale (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7491,7 +7513,7 @@
     "link": "https://t.me/c/4394716378/32/1176"
   },
   {
-    "id": "tv_0682",
+    "id": "tv_0684",
     "title": "Rosy Abate La Serie (Stagioni 01-2)",
     "rawTitle": "Rosy Abate La Serie (Stagioni 01-2)",
     "category": "THRILLER DRAMMATICO",
@@ -7502,7 +7524,7 @@
     "link": "https://t.me/c/4394716378/32/2245"
   },
   {
-    "id": "tv_0683",
+    "id": "tv_0685",
     "title": "Russian Doll (Stagioni 01-02)",
     "rawTitle": "Russian Doll (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7513,7 +7535,7 @@
     "link": "https://t.me/c/4394716378/32/2523"
   },
   {
-    "id": "tv_0684",
+    "id": "tv_0686",
     "title": "Scandal (Stagioni 01-07)",
     "rawTitle": "Scandal (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7524,7 +7546,7 @@
     "link": "https://t.me/c/4394716378/34/1051"
   },
   {
-    "id": "tv_0685",
+    "id": "tv_0687",
     "title": "Scrubs Medici Ai Primi Ferri (Stagioni 01-10)",
     "rawTitle": "Scrubs Medici Ai Primi Ferri (Stagioni 01-10)",
     "category": "THRILLER DRAMMATICO",
@@ -7535,7 +7557,7 @@
     "link": "https://t.me/c/4394716378/34/1772"
   },
   {
-    "id": "tv_0686",
+    "id": "tv_0688",
     "title": "Sharp Objects (Stagione 01-01)",
     "rawTitle": "Sharp Objects (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7546,7 +7568,7 @@
     "link": "https://t.me/c/4394716378/34/2453"
   },
   {
-    "id": "tv_0687",
+    "id": "tv_0689",
     "title": "Siviglia 1992 (Stagione 01-01)",
     "rawTitle": "Siviglia 1992 (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7557,7 +7579,7 @@
     "link": "https://t.me/c/4394716378/34/4907"
   },
   {
-    "id": "tv_0688",
+    "id": "tv_0690",
     "title": "Six Feet Under (Stagioni 01-05)",
     "rawTitle": "Six Feet Under (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7568,7 +7590,7 @@
     "link": "https://t.me/c/4394716378/34/4552"
   },
   {
-    "id": "tv_0689",
+    "id": "tv_0691",
     "title": "Sopravvissuti (Stagione 01-01)",
     "rawTitle": "Sopravvissuti (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7579,7 +7601,7 @@
     "link": "https://t.me/c/4394716378/34/5179"
   },
   {
-    "id": "tv_0690",
+    "id": "tv_0692",
     "title": "Squid Game (Stagioni 01-03)",
     "rawTitle": "Squid Game (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7590,7 +7612,7 @@
     "link": "https://t.me/c/4394716378/34/2323"
   },
   {
-    "id": "tv_0691",
+    "id": "tv_0693",
     "title": "Stalk (Stagioni 01-03)",
     "rawTitle": "Stalk (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7601,7 +7623,7 @@
     "link": "https://t.me/c/4394716378/34/6062"
   },
   {
-    "id": "tv_0692",
+    "id": "tv_0694",
     "title": "Storia Di Una Famiglia Perbene (Stagioni 01-02)",
     "rawTitle": "Storia Di Una Famiglia Perbene (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7612,7 +7634,7 @@
     "link": "https://t.me/c/4394716378/34/5891"
   },
   {
-    "id": "tv_0693",
+    "id": "tv_0695",
     "title": "Studio Battaglia (Stagioni 01-02)",
     "rawTitle": "Studio Battaglia (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7623,7 +7645,7 @@
     "link": "https://t.me/c/4394716378/34/5220"
   },
   {
-    "id": "tv_0694",
+    "id": "tv_0696",
     "title": "Succession (Stagioni 01-04)",
     "rawTitle": "Succession (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7634,7 +7656,7 @@
     "link": "https://t.me/c/4394716378/34/196"
   },
   {
-    "id": "tv_0695",
+    "id": "tv_0697",
     "title": "Suits (Stagioni 01-09)",
     "rawTitle": "Suits (Stagioni 01-09)",
     "category": "THRILLER DRAMMATICO",
@@ -7645,7 +7667,7 @@
     "link": "https://t.me/c/4394716378/34/915"
   },
   {
-    "id": "tv_0696",
+    "id": "tv_0698",
     "title": "Summertime (Stagioni 01-03)",
     "rawTitle": "Summertime (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7656,7 +7678,7 @@
     "link": "https://t.me/c/4394716378/34/108"
   },
   {
-    "id": "tv_0697",
+    "id": "tv_0699",
     "title": "Supersex (Stagione 01-01)",
     "rawTitle": "Supersex (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7667,7 +7689,7 @@
     "link": "https://t.me/c/4394716378/34/2346"
   },
   {
-    "id": "tv_0698",
+    "id": "tv_0700",
     "title": "Switched At Birth (Stagioni 01-04)",
     "rawTitle": "Switched At Birth (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7678,7 +7700,7 @@
     "link": "https://t.me/c/4394716378/34/3401"
   },
   {
-    "id": "tv_0699",
+    "id": "tv_0701",
     "title": "Terminal List (Stagione 01-01)",
     "rawTitle": "Terminal List (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7689,7 +7711,7 @@
     "link": "https://t.me/c/4394716378/36/2506"
   },
   {
-    "id": "tv_0700",
+    "id": "tv_0702",
     "title": "The Altruists (Stagione 01-01)",
     "rawTitle": "The Altruists (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7700,7 +7722,7 @@
     "link": "https://t.me/c/4394716378/36/6133"
   },
   {
-    "id": "tv_0701",
+    "id": "tv_0703",
     "title": "The Americans (Stagioni 01-06)",
     "rawTitle": "The Americans (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7711,7 +7733,7 @@
     "link": "https://t.me/c/4394716378/36/6159"
   },
   {
-    "id": "tv_0702",
+    "id": "tv_0704",
     "title": "The Family (Stagioni 01-02)",
     "rawTitle": "The Family (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7722,7 +7744,7 @@
     "link": "https://t.me/c/4394716378/36/6354"
   },
   {
-    "id": "tv_0703",
+    "id": "tv_0705",
     "title": "The Fosters (Stagioni 01-05)",
     "rawTitle": "The Fosters (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -7733,7 +7755,7 @@
     "link": "https://t.me/c/4394716378/36/3919"
   },
   {
-    "id": "tv_0704",
+    "id": "tv_0706",
     "title": "The Good Daughter (Stagione 01-01)",
     "rawTitle": "The Good Daughter (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7744,7 +7766,7 @@
     "link": "https://t.me/c/4394716378/36/6126"
   },
   {
-    "id": "tv_0705",
+    "id": "tv_0707",
     "title": "The Good Fight (Stagioni 01-06)",
     "rawTitle": "The Good Fight (Stagioni 01-06)",
     "category": "THRILLER DRAMMATICO",
@@ -7755,7 +7777,7 @@
     "link": "https://t.me/c/4394716378/36/1588"
   },
   {
-    "id": "tv_0706",
+    "id": "tv_0708",
     "title": "The Good Wife (Stagioni 01-07)",
     "rawTitle": "The Good Wife (Stagioni 01-07)",
     "category": "THRILLER DRAMMATICO",
@@ -7766,7 +7788,7 @@
     "link": "https://t.me/c/4394716378/36/684"
   },
   {
-    "id": "tv_0707",
+    "id": "tv_0709",
     "title": "The Night Agent (Stagioni 01-03)",
     "rawTitle": "The Night Agent (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7777,7 +7799,7 @@
     "link": "https://t.me/c/4394716378/36/2475"
   },
   {
-    "id": "tv_0708",
+    "id": "tv_0710",
     "title": "The Night Of (Stagione 01-01)",
     "rawTitle": "The Night Of (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7788,7 +7810,7 @@
     "link": "https://t.me/c/4394716378/36/2833"
   },
   {
-    "id": "tv_0709",
+    "id": "tv_0711",
     "title": "The OC (Stagioni 01-04)",
     "rawTitle": "The OC (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7799,7 +7821,7 @@
     "link": "https://t.me/c/4394716378/36/3098"
   },
   {
-    "id": "tv_0710",
+    "id": "tv_0712",
     "title": "The Perfect Couple (Stagione 01-01)",
     "rawTitle": "The Perfect Couple (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7810,7 +7832,7 @@
     "link": "https://t.me/c/4394716378/36/6347"
   },
   {
-    "id": "tv_0711",
+    "id": "tv_0713",
     "title": "The Practice Professione Avvocati (Stagioni 01-08)",
     "rawTitle": "The Practice Professione Avvocati (Stagioni 01-08)",
     "category": "THRILLER DRAMMATICO",
@@ -7821,7 +7843,7 @@
     "link": "https://t.me/c/4394716378/36/6450"
   },
   {
-    "id": "tv_0712",
+    "id": "tv_0714",
     "title": "The Terminal List Lupo Nero (Stagioni 01-01)",
     "rawTitle": "The Terminal List Lupo Nero (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7832,7 +7854,7 @@
     "link": "https://t.me/c/4394716378/36/2515"
   },
   {
-    "id": "tv_0713",
+    "id": "tv_0715",
     "title": "The Undoing (Stagioni 01-01)",
     "rawTitle": "The Undoing (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7843,7 +7865,7 @@
     "link": "https://t.me/c/4394716378/36/2576"
   },
   {
-    "id": "tv_0714",
+    "id": "tv_0716",
     "title": "The Veil (Stagione 01-01)",
     "rawTitle": "The Veil (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7854,7 +7876,7 @@
     "link": "https://t.me/c/4394716378/36/6340"
   },
   {
-    "id": "tv_0715",
+    "id": "tv_0717",
     "title": "Toy Boy (Stagioni 01-02)",
     "rawTitle": "Toy Boy (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7865,7 +7887,7 @@
     "link": "https://t.me/c/4394716378/36/4925"
   },
   {
-    "id": "tv_0716",
+    "id": "tv_0718",
     "title": "Trinity 2026 (Stagioni 01-01)",
     "rawTitle": "Trinity 2026 (Stagioni 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7876,7 +7898,7 @@
     "link": "https://t.me/c/4394716378/36/6151"
   },
   {
-    "id": "tv_0717",
+    "id": "tv_0719",
     "title": "Tulsa King (Stagioni 01-03)",
     "rawTitle": "Tulsa King (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7887,7 +7909,7 @@
     "link": "https://t.me/c/4394716378/36/2539"
   },
   {
-    "id": "tv_0718",
+    "id": "tv_0720",
     "title": "Twin Peaks (Stagioni 01-03)",
     "rawTitle": "Twin Peaks (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -7898,7 +7920,7 @@
     "link": "https://t.me/c/4394716378/36/2196"
   },
   {
-    "id": "tv_0719",
+    "id": "tv_0721",
     "title": "Unbelievable (Stagione 01-01)",
     "rawTitle": "Unbelievable (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7909,7 +7931,7 @@
     "link": "https://t.me/c/4394716378/38/2444"
   },
   {
-    "id": "tv_0720",
+    "id": "tv_0722",
     "title": "Under Salt Marsh (Stagione 01-01)",
     "rawTitle": "Under Salt Marsh (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7920,7 +7942,7 @@
     "link": "https://t.me/c/4394716378/38/5991"
   },
   {
-    "id": "tv_0721",
+    "id": "tv_0723",
     "title": "Un'estate Fa (Stagione 01-01)",
     "rawTitle": "Un'estate Fa (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7931,7 +7953,7 @@
     "link": "https://t.me/c/4394716378/38/5157"
   },
   {
-    "id": "tv_0722",
+    "id": "tv_0724",
     "title": "Uno Di Noi Sta Mentendo (Stagioni 01-02)",
     "rawTitle": "Uno Di Noi Sta Mentendo (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -7942,7 +7964,7 @@
     "link": "https://t.me/c/4394716378/38/6314"
   },
   {
-    "id": "tv_0723",
+    "id": "tv_0725",
     "title": "Unwanted (Stagione 01-01)",
     "rawTitle": "Unwanted (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7953,7 +7975,7 @@
     "link": "https://t.me/c/4394716378/38/6331"
   },
   {
-    "id": "tv_0724",
+    "id": "tv_0726",
     "title": "Vanished (2026 Stagione 01-01)",
     "rawTitle": "Vanished (2026 Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7964,7 +7986,7 @@
     "link": "https://t.me/c/4394716378/40/6006"
   },
   {
-    "id": "tv_0725",
+    "id": "tv_0727",
     "title": "Vanished (Stagione 01-01)",
     "rawTitle": "Vanished (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7975,7 +7997,7 @@
     "link": "https://t.me/c/4394716378/40/6011"
   },
   {
-    "id": "tv_0726",
+    "id": "tv_0728",
     "title": "Veleno (Stagione 01-01)",
     "rawTitle": "Veleno (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -7986,7 +8008,7 @@
     "link": "https://t.me/c/4394716378/40/6308"
   },
   {
-    "id": "tv_0727",
+    "id": "tv_0729",
     "title": "Velvet (Stagioni 01-04)",
     "rawTitle": "Velvet (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -7997,7 +8019,7 @@
     "link": "https://t.me/c/4394716378/40/4786"
   },
   {
-    "id": "tv_0728",
+    "id": "tv_0730",
     "title": "Velvet Collection (Stagioni 01-02)",
     "rawTitle": "Velvet Collection (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -8008,7 +8030,7 @@
     "link": "https://t.me/c/4394716378/40/4842"
   },
   {
-    "id": "tv_0729",
+    "id": "tv_0731",
     "title": "Vincenzo Malinconico Avvocato D'insuccesso (Stagioni 01-02)",
     "rawTitle": "Vincenzo Malinconico Avvocato D'insuccesso (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -8019,7 +8041,7 @@
     "link": "https://t.me/c/4394716378/40/5905"
   },
   {
-    "id": "tv_0730",
+    "id": "tv_0732",
     "title": "Vis a Vis Il Prezzo Del Riscatto (Stagioni 01-04)",
     "rawTitle": "Vis a Vis Il Prezzo Del Riscatto (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -8030,7 +8052,7 @@
     "link": "https://t.me/c/4394716378/40/4643"
   },
   {
-    "id": "tv_0731",
+    "id": "tv_0733",
     "title": "Vis a Vis L'Oasis (Stagione 01-01)",
     "rawTitle": "Vis a Vis L'Oasis (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8041,7 +8063,7 @@
     "link": "https://t.me/c/4394716378/40/4684"
   },
   {
-    "id": "tv_0732",
+    "id": "tv_0734",
     "title": "Vladimir (Stagione 01-01)",
     "rawTitle": "Vladimir (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8052,7 +8074,7 @@
     "link": "https://t.me/c/4394716378/40/6033"
   },
   {
-    "id": "tv_0733",
+    "id": "tv_0735",
     "title": "You (Stagioni 01-05)",
     "rawTitle": "You (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -8063,7 +8085,7 @@
     "link": "https://t.me/c/4394716378/46/2104"
   },
   {
-    "id": "tv_0734",
+    "id": "tv_0736",
     "title": "Young Royals (Stagioni 01-03)",
     "rawTitle": "Young Royals (Stagioni 01-03)",
     "category": "THRILLER DRAMMATICO",
@@ -8074,7 +8096,7 @@
     "link": "https://t.me/c/4394716378/46/6288"
   },
   {
-    "id": "tv_0735",
+    "id": "tv_0737",
     "title": "ZeroZeroZero (Stagione 01-01)",
     "rawTitle": "ZeroZeroZero (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8085,7 +8107,7 @@
     "link": "https://t.me/c/4394716378/42/5959"
   },
   {
-    "id": "tv_0736",
+    "id": "tv_0738",
     "title": "Baby Reindeer (Stagione 01-01)",
     "rawTitle": "Baby Reindeer (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8096,7 +8118,7 @@
     "link": "https://t.me/c/4394716378/4/7042"
   },
   {
-    "id": "tv_0737",
+    "id": "tv_0739",
     "title": "Bodkin (Stagione 01-01)",
     "rawTitle": "Bodkin (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8107,7 +8129,7 @@
     "link": "https://t.me/c/4394716378/4/7050"
   },
   {
-    "id": "tv_0738",
+    "id": "tv_0740",
     "title": "Berlino Codice Rosso (Stagione 01-01)",
     "rawTitle": "Berlino Codice Rosso (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8118,7 +8140,7 @@
     "link": "https://t.me/c/4394716378/4/7058"
   },
   {
-    "id": "tv_0739",
+    "id": "tv_0741",
     "title": "Noi Ragazzi Dello Zoo Di Berlino (Stagione 01-01)",
     "rawTitle": "Noi Ragazzi Dello Zoo Di Berlino (Stagione 01-01)",
     "category": "THRILLER DRAMMATICO",
@@ -8129,7 +8151,7 @@
     "link": "https://t.me/c/4394716378/24/7067"
   },
   {
-    "id": "tv_0740",
+    "id": "tv_0742",
     "title": "Boston Legal (Stagioni 01-05)",
     "rawTitle": "Boston Legal (Stagioni 01-05)",
     "category": "THRILLER DRAMMATICO",
@@ -8140,7 +8162,7 @@
     "link": "https://t.me/c/4394716378/4/7076"
   },
   {
-    "id": "tv_0741",
+    "id": "tv_0743",
     "title": "Cardinal (Stagioni 01-04)",
     "rawTitle": "Cardinal (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -8151,7 +8173,7 @@
     "link": "https://t.me/c/4394716378/6/7361"
   },
   {
-    "id": "tv_0742",
+    "id": "tv_0744",
     "title": "The Cleaning Lady (Stagioni 01-04)",
     "rawTitle": "The Cleaning Lady (Stagioni 01-04)",
     "category": "THRILLER DRAMMATICO",
@@ -8162,7 +8184,7 @@
     "link": "https://t.me/c/4394716378/36/7386"
   },
   {
-    "id": "tv_0743",
+    "id": "tv_0745",
     "title": "Cruel Summer (Stagioni 01-02)",
     "rawTitle": "Cruel Summer (Stagioni 01-02)",
     "category": "THRILLER DRAMMATICO",
@@ -8173,7 +8195,18 @@
     "link": "https://t.me/c/4394716378/6/7433"
   },
   {
-    "id": "tv_0744",
+    "id": "tv_0746",
+    "title": "Citta In Fiamme (Stagione 01-01)",
+    "rawTitle": "Citta In Fiamme (Stagione 01-01)",
+    "category": "THRILLER DRAMMATICO",
+    "sheet": "THRILLER DRAMMATICO",
+    "episodes": 8,
+    "seasons": "1 Stagione",
+    "totalSeasons": 1,
+    "link": "https://t.me/c/4394716378/6/7454"
+  },
+  {
+    "id": "tv_0747",
     "title": "1883 (Stagione 01-10)",
     "rawTitle": "1883 (Stagione 01-10)",
     "category": "WESTERN",
@@ -8184,7 +8217,7 @@
     "link": "https://t.me/c/3876505532/50/123"
   },
   {
-    "id": "tv_0745",
+    "id": "tv_0748",
     "title": "1923 (Stagioni 01-02)",
     "rawTitle": "1923 (Stagioni 01-02)",
     "category": "WESTERN",
@@ -8195,7 +8228,7 @@
     "link": "https://t.me/c/3876505532/50/134"
   },
   {
-    "id": "tv_0746",
+    "id": "tv_0749",
     "title": "Alla Conquista Del West (Stagioni 01-03)",
     "rawTitle": "Alla Conquista Del West (Stagioni 01-03)",
     "category": "WESTERN",
@@ -8206,7 +8239,7 @@
     "link": "https://t.me/c/3876505532/2/406"
   },
   {
-    "id": "tv_0747",
+    "id": "tv_0750",
     "title": "American Primeval (Stagione 01-01)",
     "rawTitle": "American Primeval (Stagione 01-01)",
     "category": "WESTERN",
@@ -8217,7 +8250,7 @@
     "link": "https://t.me/c/3876505532/2/399"
   },
   {
-    "id": "tv_0748",
+    "id": "tv_0751",
     "title": "Deadwood (Stagioni 01-03)",
     "rawTitle": "Deadwood (Stagioni 01-03)",
     "category": "WESTERN",
@@ -8228,7 +8261,7 @@
     "link": "https://t.me/c/3876505532/8/161"
   },
   {
-    "id": "tv_0749",
+    "id": "tv_0752",
     "title": "Dutton Ranch (Stagione 01-01)",
     "rawTitle": "Dutton Ranch (Stagione 01-01)",
     "category": "WESTERN",
@@ -8239,7 +8272,7 @@
     "link": "https://t.me/c/3876505532/8/150"
   },
   {
-    "id": "tv_0750",
+    "id": "tv_0753",
     "title": "Justified (Stagioni 01-06)",
     "rawTitle": "Justified (Stagioni 01-06)",
     "category": "WESTERN",
@@ -8250,7 +8283,7 @@
     "link": "https://t.me/c/3876505532/241/242"
   },
   {
-    "id": "tv_0751",
+    "id": "tv_0754",
     "title": "Justified City Primeval (Stagioni 01-01)",
     "rawTitle": "Justified City Primeval (Stagioni 01-01)",
     "category": "WESTERN",
@@ -8261,7 +8294,7 @@
     "link": "https://t.me/c/3876505532/241/321"
   },
   {
-    "id": "tv_0752",
+    "id": "tv_0755",
     "title": "Marshals A Yellowstone Story (Stagioni 01-02)",
     "rawTitle": "Marshals A Yellowstone Story (Stagioni 01-02)",
     "category": "WESTERN",
@@ -8272,7 +8305,7 @@
     "link": "https://t.me/c/3876505532/46/106"
   },
   {
-    "id": "tv_0753",
+    "id": "tv_0756",
     "title": "Outer Range (Stagioni 01-02)",
     "rawTitle": "Outer Range (Stagioni 01-02)",
     "category": "WESTERN",
@@ -8283,7 +8316,7 @@
     "link": "https://t.me/c/3876505532/26/225"
   },
   {
-    "id": "tv_0754",
+    "id": "tv_0757",
     "title": "When Calls the Heart (Stagioni 01-06)",
     "rawTitle": "When Calls the Heart (Stagioni 01-06)",
     "category": "WESTERN",
@@ -8294,7 +8327,7 @@
     "link": "https://t.me/c/3876505532/198/330"
   },
   {
-    "id": "tv_0755",
+    "id": "tv_0758",
     "title": "Wynonna Earp (Stagioni 01-02)",
     "rawTitle": "Wynonna Earp (Stagioni 01-02)",
     "category": "WESTERN",
@@ -8305,7 +8338,7 @@
     "link": "https://t.me/c/3876505532/198/199"
   },
   {
-    "id": "tv_0756",
+    "id": "tv_0759",
     "title": "Yellowstone (Stagioni 01-05)",
     "rawTitle": "Yellowstone (Stagioni 01-05)",
     "category": "WESTERN",
